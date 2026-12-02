@@ -16,13 +16,14 @@
 
 /**
  * Bash terminal:
- * gcc-16 -O2 -c monocypher.c -o monocypher.o
+ * g++-16 -O2 -c monocypher.c -o monocypher.o
  * g++-16 -std=c++17 -O2 -I . cryptoMonoDudect.cpp monocypher.o -lm -o dudect_encrypt_gcc
  * timeout 300s ./dudect_encrypt_gcc 2>&1 | tee results_gcc_O2.txt
  * 
- * clang-23 -O2 -c monocypher.c -o monocypher.o
- * clang++-23 -std=c++17 -O2 -I . dudect_monocypher.cpp monocypher.o -lm -o dudect_encrypt_clang
- * timeout 300s ./dudect_encrypt_clang 2>&1 | tee results_clang_O2.txt
+ * clang-21 -O2 -c monocypher.c -o monocypher.o
+ * clang++-21 -std=c++17 -O2 -I . cryptoMonoDudect.cpp monocypher.o -lm -o dudect_encrypt_clang
+ * timeout 300s ./dudect_encrypt_gcc 2>&1 | tee results_gcc_O2.txt
+ * timeout 300s ./dudect_encrypt_clang 2>&1 | tee res_clang_O2.txt
  * 
  */
 static const uint8_t plain_text [TEXT_SIZE] = "Lorem ipsum";
