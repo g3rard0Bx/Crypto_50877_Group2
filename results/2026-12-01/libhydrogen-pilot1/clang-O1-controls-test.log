@@ -1,0 +1,5 @@
+$ build/clang-23.1.0/x86_64-unknown-linux-gnu/O1/controls-test
+Started UTC: 2026-12-02T00:27:07.448533+00:00
+PASS: both control targets match expected results for all 256 selector bytes.
+
+Exit: 0

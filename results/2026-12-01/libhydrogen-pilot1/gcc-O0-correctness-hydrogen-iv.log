@@ -1,0 +1,5 @@
+$ build/gcc-16.2.0/x86_64-pc-linux-gnu/O0/correctness-hydrogen-iv
+Started UTC: 2026-12-02T00:26:35.690712+00:00
+PASS: explicit-IV determinism, round trips, header/payload tamper and wrong-key rejection.
+
+Exit: 0

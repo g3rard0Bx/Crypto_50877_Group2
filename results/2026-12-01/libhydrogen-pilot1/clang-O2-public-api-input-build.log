@@ -1,0 +1,4 @@
+$ /home/jack/opt/llvm-23.1.0/bin/clang++ -O2 -g -Wall -Wextra -Ithird_party/libhydrogen -Ithird_party/dudect -Isupport /tmp/hydrogen-pilot-preflight-xulu5ey8/clang-O2-public-api.cpp build/clang-23.1.0/x86_64-unknown-linux-gnu/O2/third_party/libhydrogen/hydrogen.o -Wl,--wrap=hydro_secretbox_encrypt -lm -o /tmp/hydrogen-pilot-preflight-xulu5ey8/clang-O2-public-api
+Started UTC: 2026-12-02T00:26:58.183581+00:00
+
+Exit: 0

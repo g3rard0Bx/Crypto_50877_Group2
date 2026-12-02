@@ -1,0 +1,450 @@
+[
+  {
+    "compiler": "clang",
+    "optimization": "O0",
+    "mode": "explicit-iv",
+    "runs": 5,
+    "findings": 0,
+    "largest_printed_absolute_t": 3.53,
+    "generated_samples_per_run": [
+      1000000
+    ],
+    "uncropped_samples_per_run": [
+      977511
+    ]
+  },
+  {
+    "compiler": "clang",
+    "optimization": "O0",
+    "mode": "fixed-work",
+    "runs": 5,
+    "findings": 0,
+    "largest_printed_absolute_t": 3.01,
+    "generated_samples_per_run": [
+      1000000
+    ],
+    "uncropped_samples_per_run": [
+      977511
+    ]
+  },
+  {
+    "compiler": "clang",
+    "optimization": "O0",
+    "mode": "leaky",
+    "runs": 5,
+    "findings": 5,
+    "largest_printed_absolute_t": 153.45,
+    "generated_samples_per_run": [
+      11000
+    ],
+    "uncropped_samples_per_run": [
+      10269
+    ]
+  },
+  {
+    "compiler": "clang",
+    "optimization": "O0",
+    "mode": "public-api",
+    "runs": 5,
+    "findings": 0,
+    "largest_printed_absolute_t": 2.82,
+    "generated_samples_per_run": [
+      1000000
+    ],
+    "uncropped_samples_per_run": [
+      977511
+    ]
+  },
+  {
+    "compiler": "clang",
+    "optimization": "O1",
+    "mode": "explicit-iv",
+    "runs": 5,
+    "findings": 0,
+    "largest_printed_absolute_t": 4.22,
+    "generated_samples_per_run": [
+      1000000
+    ],
+    "uncropped_samples_per_run": [
+      977511
+    ]
+  },
+  {
+    "compiler": "clang",
+    "optimization": "O1",
+    "mode": "fixed-work",
+    "runs": 5,
+    "findings": 0,
+    "largest_printed_absolute_t": 3.02,
+    "generated_samples_per_run": [
+      1000000
+    ],
+    "uncropped_samples_per_run": [
+      977511
+    ]
+  },
+  {
+    "compiler": "clang",
+    "optimization": "O1",
+    "mode": "leaky",
+    "runs": 5,
+    "findings": 5,
+    "largest_printed_absolute_t": 117.32,
+    "generated_samples_per_run": [
+      11000
+    ],
+    "uncropped_samples_per_run": [
+      10269
+    ]
+  },
+  {
+    "compiler": "clang",
+    "optimization": "O1",
+    "mode": "public-api",
+    "runs": 5,
+    "findings": 0,
+    "largest_printed_absolute_t": 3.5,
+    "generated_samples_per_run": [
+      1000000
+    ],
+    "uncropped_samples_per_run": [
+      977511
+    ]
+  },
+  {
+    "compiler": "clang",
+    "optimization": "O2",
+    "mode": "explicit-iv",
+    "runs": 5,
+    "findings": 0,
+    "largest_printed_absolute_t": 3.37,
+    "generated_samples_per_run": [
+      1000000
+    ],
+    "uncropped_samples_per_run": [
+      977511
+    ]
+  },
+  {
+    "compiler": "clang",
+    "optimization": "O2",
+    "mode": "fixed-work",
+    "runs": 5,
+    "findings": 0,
+    "largest_printed_absolute_t": 2.63,
+    "generated_samples_per_run": [
+      1000000
+    ],
+    "uncropped_samples_per_run": [
+      977511
+    ]
+  },
+  {
+    "compiler": "clang",
+    "optimization": "O2",
+    "mode": "leaky",
+    "runs": 5,
+    "findings": 5,
+    "largest_printed_absolute_t": 259.67,
+    "generated_samples_per_run": [
+      11000
+    ],
+    "uncropped_samples_per_run": [
+      10269
+    ]
+  },
+  {
+    "compiler": "clang",
+    "optimization": "O2",
+    "mode": "public-api",
+    "runs": 5,
+    "findings": 0,
+    "largest_printed_absolute_t": 3.21,
+    "generated_samples_per_run": [
+      1000000
+    ],
+    "uncropped_samples_per_run": [
+      977511
+    ]
+  },
+  {
+    "compiler": "clang",
+    "optimization": "O3",
+    "mode": "explicit-iv",
+    "runs": 5,
+    "findings": 0,
+    "largest_printed_absolute_t": 2.72,
+    "generated_samples_per_run": [
+      1000000
+    ],
+    "uncropped_samples_per_run": [
+      977511
+    ]
+  },
+  {
+    "compiler": "clang",
+    "optimization": "O3",
+    "mode": "fixed-work",
+    "runs": 5,
+    "findings": 0,
+    "largest_printed_absolute_t": 2.96,
+    "generated_samples_per_run": [
+      1000000
+    ],
+    "uncropped_samples_per_run": [
+      977511
+    ]
+  },
+  {
+    "compiler": "clang",
+    "optimization": "O3",
+    "mode": "leaky",
+    "runs": 5,
+    "findings": 5,
+    "largest_printed_absolute_t": 134.26,
+    "generated_samples_per_run": [
+      11000
+    ],
+    "uncropped_samples_per_run": [
+      10269
+    ]
+  },
+  {
+    "compiler": "clang",
+    "optimization": "O3",
+    "mode": "public-api",
+    "runs": 5,
+    "findings": 0,
+    "largest_printed_absolute_t": 3.39,
+    "generated_samples_per_run": [
+      1000000
+    ],
+    "uncropped_samples_per_run": [
+      977511
+    ]
+  },
+  {
+    "compiler": "gcc",
+    "optimization": "O0",
+    "mode": "explicit-iv",
+    "runs": 5,
+    "findings": 0,
+    "largest_printed_absolute_t": 3.6,
+    "generated_samples_per_run": [
+      1000000
+    ],
+    "uncropped_samples_per_run": [
+      977511
+    ]
+  },
+  {
+    "compiler": "gcc",
+    "optimization": "O0",
+    "mode": "fixed-work",
+    "runs": 5,
+    "findings": 0,
+    "largest_printed_absolute_t": 3.4,
+    "generated_samples_per_run": [
+      1000000
+    ],
+    "uncropped_samples_per_run": [
+      977511
+    ]
+  },
+  {
+    "compiler": "gcc",
+    "optimization": "O0",
+    "mode": "leaky",
+    "runs": 5,
+    "findings": 5,
+    "largest_printed_absolute_t": 172.47,
+    "generated_samples_per_run": [
+      11000
+    ],
+    "uncropped_samples_per_run": [
+      10269
+    ]
+  },
+  {
+    "compiler": "gcc",
+    "optimization": "O0",
+    "mode": "public-api",
+    "runs": 5,
+    "findings": 0,
+    "largest_printed_absolute_t": 3.08,
+    "generated_samples_per_run": [
+      1000000
+    ],
+    "uncropped_samples_per_run": [
+      977511
+    ]
+  },
+  {
+    "compiler": "gcc",
+    "optimization": "O1",
+    "mode": "explicit-iv",
+    "runs": 5,
+    "findings": 0,
+    "largest_printed_absolute_t": 4.09,
+    "generated_samples_per_run": [
+      1000000
+    ],
+    "uncropped_samples_per_run": [
+      977511
+    ]
+  },
+  {
+    "compiler": "gcc",
+    "optimization": "O1",
+    "mode": "fixed-work",
+    "runs": 5,
+    "findings": 0,
+    "largest_printed_absolute_t": 2.58,
+    "generated_samples_per_run": [
+      1000000
+    ],
+    "uncropped_samples_per_run": [
+      977511
+    ]
+  },
+  {
+    "compiler": "gcc",
+    "optimization": "O1",
+    "mode": "leaky",
+    "runs": 5,
+    "findings": 5,
+    "largest_printed_absolute_t": 149.51,
+    "generated_samples_per_run": [
+      11000
+    ],
+    "uncropped_samples_per_run": [
+      10269
+    ]
+  },
+  {
+    "compiler": "gcc",
+    "optimization": "O1",
+    "mode": "public-api",
+    "runs": 5,
+    "findings": 0,
+    "largest_printed_absolute_t": 3.53,
+    "generated_samples_per_run": [
+      1000000
+    ],
+    "uncropped_samples_per_run": [
+      977511
+    ]
+  },
+  {
+    "compiler": "gcc",
+    "optimization": "O2",
+    "mode": "explicit-iv",
+    "runs": 5,
+    "findings": 0,
+    "largest_printed_absolute_t": 4.03,
+    "generated_samples_per_run": [
+      1000000
+    ],
+    "uncropped_samples_per_run": [
+      977511
+    ]
+  },
+  {
+    "compiler": "gcc",
+    "optimization": "O2",
+    "mode": "fixed-work",
+    "runs": 5,
+    "findings": 0,
+    "largest_printed_absolute_t": 3.39,
+    "generated_samples_per_run": [
+      1000000
+    ],
+    "uncropped_samples_per_run": [
+      977511
+    ]
+  },
+  {
+    "compiler": "gcc",
+    "optimization": "O2",
+    "mode": "leaky",
+    "runs": 5,
+    "findings": 5,
+    "largest_printed_absolute_t": 208.77,
+    "generated_samples_per_run": [
+      11000
+    ],
+    "uncropped_samples_per_run": [
+      10269
+    ]
+  },
+  {
+    "compiler": "gcc",
+    "optimization": "O2",
+    "mode": "public-api",
+    "runs": 5,
+    "findings": 0,
+    "largest_printed_absolute_t": 2.98,
+    "generated_samples_per_run": [
+      1000000
+    ],
+    "uncropped_samples_per_run": [
+      977511
+    ]
+  },
+  {
+    "compiler": "gcc",
+    "optimization": "O3",
+    "mode": "explicit-iv",
+    "runs": 5,
+    "findings": 0,
+    "largest_printed_absolute_t": 3.26,
+    "generated_samples_per_run": [
+      1000000
+    ],
+    "uncropped_samples_per_run": [
+      977511
+    ]
+  },
+  {
+    "compiler": "gcc",
+    "optimization": "O3",
+    "mode": "fixed-work",
+    "runs": 5,
+    "findings": 0,
+    "largest_printed_absolute_t": 3.65,
+    "generated_samples_per_run": [
+      1000000
+    ],
+    "uncropped_samples_per_run": [
+      977511
+    ]
+  },
+  {
+    "compiler": "gcc",
+    "optimization": "O3",
+    "mode": "leaky",
+    "runs": 5,
+    "findings": 5,
+    "largest_printed_absolute_t": 207.77,
+    "generated_samples_per_run": [
+      11000
+    ],
+    "uncropped_samples_per_run": [
+      10269
+    ]
+  },
+  {
+    "compiler": "gcc",
+    "optimization": "O3",
+    "mode": "public-api",
+    "runs": 5,
+    "findings": 0,
+    "largest_printed_absolute_t": 3.0,
+    "generated_samples_per_run": [
+      1000000
+    ],
+    "uncropped_samples_per_run": [
+      977511
+    ]
+  }
+]

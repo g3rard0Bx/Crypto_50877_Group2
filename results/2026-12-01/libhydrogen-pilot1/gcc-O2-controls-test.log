@@ -1,0 +1,5 @@
+$ build/gcc-16.2.0/x86_64-pc-linux-gnu/O2/controls-test
+Started UTC: 2026-12-02T00:26:30.214733+00:00
+PASS: both control targets match expected results for all 256 selector bytes.
+
+Exit: 0

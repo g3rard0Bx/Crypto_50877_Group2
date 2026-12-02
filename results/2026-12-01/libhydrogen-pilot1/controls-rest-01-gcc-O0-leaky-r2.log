@@ -1,0 +1,28 @@
+$ taskset -c 0 build/gcc-16.2.0/x86_64-pc-linux-gnu/O0/controls-timing leaky 2000
+Started UTC: 2026-12-02T00:28:50.638290+00:00
+Control=leaky; max_batches=2000; samples_per_batch=500; iterations=64/4096; controls not yet validated.
+meas:    0.00 M, not enough measurements (9511 still to go).
+meas:    0.00 M, not enough measurements (9022 still to go).
+meas:    0.00 M, not enough measurements (8533 still to go).
+meas:    0.00 M, not enough measurements (8044 still to go).
+meas:    0.00 M, not enough measurements (7555 still to go).
+meas:    0.00 M, not enough measurements (7066 still to go).
+meas:    0.00 M, not enough measurements (6577 still to go).
+meas:    0.00 M, not enough measurements (6088 still to go).
+meas:    0.00 M, not enough measurements (5599 still to go).
+meas:    0.00 M, not enough measurements (5110 still to go).
+meas:    0.01 M, not enough measurements (4621 still to go).
+meas:    0.01 M, not enough measurements (4132 still to go).
+meas:    0.01 M, not enough measurements (3643 still to go).
+meas:    0.01 M, not enough measurements (3154 still to go).
+meas:    0.01 M, not enough measurements (2665 still to go).
+meas:    0.01 M, not enough measurements (2176 still to go).
+meas:    0.01 M, not enough measurements (1687 still to go).
+meas:    0.01 M, not enough measurements (1198 still to go).
+meas:    0.01 M, not enough measurements (709 still to go).
+meas:    0.01 M, not enough measurements (220 still to go).
+meas:    0.01 M, max t: +137.97, max tau: 1.36e+00, (5/tau)^2: 1.35e+01. Probably not constant time.
+Completed batches=22; generated classes=5563/5437; uncropped analyzed classes=5215/5054.
+Finding reported; repeat and validate before drawing conclusions.
+
+Exit: 3

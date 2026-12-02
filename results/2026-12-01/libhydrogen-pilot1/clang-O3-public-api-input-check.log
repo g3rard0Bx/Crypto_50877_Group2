@@ -1,0 +1,5 @@
+$ /tmp/hydrogen-pilot-preflight-xulu5ey8/clang-O3-public-api
+Started UTC: 2026-12-02T00:27:14.883073+00:00
+PASS: 1000 actual samples; class counts=499/501; public inputs, keys, round trips, callback checksum/sink and tamper/wrong-key rejection.
+
+Exit: 0

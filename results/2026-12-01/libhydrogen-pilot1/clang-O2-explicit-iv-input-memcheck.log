@@ -1,0 +1,19 @@
+$ valgrind --tool=memcheck --error-exitcode=99 /tmp/hydrogen-pilot-preflight-xulu5ey8/clang-O2-explicit-iv
+Started UTC: 2026-12-02T00:26:59.271971+00:00
+==459== Memcheck, a memory error detector
+==459== Copyright (C) 2002-2024, and GNU GPL'd, by Julian Seward et al.
+==459== Using Valgrind-3.26.0 and LibVEX; rerun with -h for copyright info
+==459== Command: /tmp/hydrogen-pilot-preflight-xulu5ey8/clang-O2-explicit-iv
+==459== 
+PASS: 1000 actual samples; class counts=493/507; public inputs, keys, round trips, callback checksum/sink and tamper/wrong-key rejection.
+==459== 
+==459== HEAP SUMMARY:
+==459==     in use at exit: 0 bytes in 0 blocks
+==459==   total heap usage: 2 allocs, 2 frees, 77,824 bytes allocated
+==459== 
+==459== All heap blocks were freed -- no leaks are possible
+==459== 
+==459== For lists of detected and suppressed errors, rerun with: -s
+==459== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)
+
+Exit: 0

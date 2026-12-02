@@ -1,0 +1,19 @@
+$ valgrind --tool=memcheck --error-exitcode=99 /tmp/hydrogen-pilot-preflight-xulu5ey8/gcc-O2-public-api
+Started UTC: 2026-12-02T00:26:32.194984+00:00
+==104== Memcheck, a memory error detector
+==104== Copyright (C) 2002-2024, and GNU GPL'd, by Julian Seward et al.
+==104== Using Valgrind-3.26.0 and LibVEX; rerun with -h for copyright info
+==104== Command: /tmp/hydrogen-pilot-preflight-xulu5ey8/gcc-O2-public-api
+==104== 
+PASS: 1000 actual samples; class counts=494/506; public inputs, keys, round trips, callback checksum/sink and tamper/wrong-key rejection.
+==104== 
+==104== HEAP SUMMARY:
+==104==     in use at exit: 0 bytes in 0 blocks
+==104==   total heap usage: 2 allocs, 2 frees, 77,824 bytes allocated
+==104== 
+==104== All heap blocks were freed -- no leaks are possible
+==104== 
+==104== For lists of detected and suppressed errors, rerun with: -s
+==104== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)
+
+Exit: 0

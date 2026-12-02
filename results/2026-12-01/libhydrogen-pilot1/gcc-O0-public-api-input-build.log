@@ -1,0 +1,4 @@
+$ /home/jack/opt/gcc-16.2.0/bin/g++ -O0 -g -Wall -Wextra -Ithird_party/libhydrogen -Ithird_party/dudect -Isupport /tmp/hydrogen-pilot-preflight-xulu5ey8/gcc-O0-public-api.cpp build/gcc-16.2.0/x86_64-pc-linux-gnu/O0/third_party/libhydrogen/hydrogen.o -Wl,--wrap=hydro_secretbox_encrypt -lm -o /tmp/hydrogen-pilot-preflight-xulu5ey8/gcc-O0-public-api
+Started UTC: 2026-12-02T00:26:37.502939+00:00
+
+Exit: 0

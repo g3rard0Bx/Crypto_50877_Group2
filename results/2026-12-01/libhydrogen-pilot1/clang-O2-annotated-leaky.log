@@ -1,0 +1,33 @@
+$ valgrind --tool=memcheck --track-origins=yes --error-exitcode=99 build/clang-23.1.0/x86_64-unknown-linux-gnu/O2/controls-test leaky
+Started UTC: 2026-12-02T00:26:57.307728+00:00
+==447== Memcheck, a memory error detector
+==447== Copyright (C) 2002-2024, and GNU GPL'd, by Julian Seward et al.
+==447== Using Valgrind-3.26.0 and LibVEX; rerun with -h for copyright info
+==447== Command: build/clang-23.1.0/x86_64-unknown-linux-gnu/O2/controls-test leaky
+==447== 
+==447== Conditional jump or move depends on uninitialised value(s)
+==447==    at 0x4001567: workload (controls/targets.c:9)
+==447==    by 0x4001567: control_leaky (???:21)
+==447==    by 0x40012BB: main (controls/correctness_memcheck.cpp:46)
+==447==  Uninitialised value was created by a client request
+==447==    at 0x400129F: main (controls/correctness_memcheck.cpp:45)
+==447== 
+==447== Conditional jump or move depends on uninitialised value(s)
+==447==    at 0x4001567: workload (controls/targets.c:9)
+==447==    by 0x4001567: control_leaky (???:21)
+==447==    by 0x40013EF: main (controls/correctness_memcheck.cpp:46)
+==447==  Uninitialised value was created by a client request
+==447==    at 0x40013D3: main (controls/correctness_memcheck.cpp:45)
+==447== 
+Annotated target calls completed for both selector bits; inspect Memcheck reports.
+==447== 
+==447== HEAP SUMMARY:
+==447==     in use at exit: 0 bytes in 0 blocks
+==447==   total heap usage: 2 allocs, 2 frees, 77,824 bytes allocated
+==447== 
+==447== All heap blocks were freed -- no leaks are possible
+==447== 
+==447== For lists of detected and suppressed errors, rerun with: -s
+==447== ERROR SUMMARY: 1040 errors from 2 contexts (suppressed: 0 from 0)
+
+Exit: 99
