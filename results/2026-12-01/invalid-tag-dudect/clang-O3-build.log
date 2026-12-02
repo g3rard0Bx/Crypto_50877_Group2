@@ -1,0 +1,7 @@
+$ make CC=/home/jack/opt/llvm-23.1.0/bin/clang CXX=/home/jack/opt/llvm-23.1.0/bin/clang++ OPT=O3 CFLAGS=-g -Wall -Wextra CXXFLAGS=-g -Wall -Wextra LDFLAGS= LDLIBS= -j2 build/clang-23.1.0/x86_64-unknown-linux-gnu/O3/timing-hydrogen-invalid-tag build/clang-23.1.0/x86_64-unknown-linux-gnu/O3/controls-timing
+Started UTC: 2026-12-02T01:54:25.119021+00:00
+/home/jack/opt/llvm-23.1.0/bin/clang++ -g -Wall -Wextra -O3  build/clang-23.1.0/x86_64-unknown-linux-gnu/O3/controls/timing.o build/clang-23.1.0/x86_64-unknown-linux-gnu/O3/controls/targets.o  -lm -o build/clang-23.1.0/x86_64-unknown-linux-gnu/O3/controls-timing
+/home/jack/opt/llvm-23.1.0/bin/clang++ -Ithird_party/libhydrogen -Ithird_party/monocypher -Ithird_party/dudect -Icontrols -Isupport -g -Wall -Wextra -O3 -MMD -MP -c harnesses/timing/libhydrogen_invalid_tag.cpp -o build/clang-23.1.0/x86_64-unknown-linux-gnu/O3/harnesses/timing/libhydrogen_invalid_tag.o
+/home/jack/opt/llvm-23.1.0/bin/clang++ -g -Wall -Wextra -O3  build/clang-23.1.0/x86_64-unknown-linux-gnu/O3/harnesses/timing/libhydrogen_invalid_tag.o build/clang-23.1.0/x86_64-unknown-linux-gnu/O3/third_party/libhydrogen/hydrogen.o  -lm -o build/clang-23.1.0/x86_64-unknown-linux-gnu/O3/timing-hydrogen-invalid-tag
+
+Exit: 0

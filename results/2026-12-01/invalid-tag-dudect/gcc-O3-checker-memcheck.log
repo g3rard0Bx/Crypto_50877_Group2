@@ -1,0 +1,19 @@
+$ valgrind --tool=memcheck --track-origins=yes --error-exitcode=99 /tmp/invalid-tag-preflight-jrsj31fd/gcc-O3-checker
+Started UTC: 2026-12-02T01:54:20.293459+00:00
+==90== Memcheck, a memory error detector
+==90== Copyright (C) 2002-2024, and GNU GPL'd, by Julian Seward et al.
+==90== Using Valgrind-3.26.0 and LibVEX; rerun with -h for copyright info
+==90== Command: /tmp/invalid-tag-preflight-jrsj31fd/gcc-O3-checker
+==90== 
+PASS: all four comparisons, 4000 actual prepared samples, exact mutation/public matching, identical rejection, cleared output, callback/sink.
+==90== 
+==90== HEAP SUMMARY:
+==90==     in use at exit: 0 bytes in 0 blocks
+==90==   total heap usage: 2 allocs, 2 frees, 77,824 bytes allocated
+==90== 
+==90== All heap blocks were freed -- no leaks are possible
+==90== 
+==90== For lists of detected and suppressed errors, rerun with: -s
+==90== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)
+
+Exit: 0

@@ -1,0 +1,4 @@
+$ /home/jack/opt/gcc-16.2.0/bin/g++ -O3 -g -Wall -Wextra -Ithird_party/libhydrogen -Ithird_party/dudect /tmp/invalid-tag-preflight-jrsj31fd/checker.cpp build/gcc-16.2.0/x86_64-pc-linux-gnu/O3/third_party/libhydrogen/hydrogen.o -lm -o /tmp/invalid-tag-preflight-jrsj31fd/gcc-O3-checker
+Started UTC: 2026-12-02T01:54:19.642795+00:00
+
+Exit: 0

@@ -1,0 +1,8 @@
+$ build/clang-23.1.0/x86_64-unknown-linux-gnu/O1/timing-hydrogen-invalid-tag 0 2
+Started UTC: 2026-12-02T01:54:22.634120+00:00
+Libhydrogen invalid tags: word 0 vs word 0; both reject; fixed zero key; plaintext_bytes=5; max_batches=2; samples_per_batch=500.
+meas:    0.00 M, not enough measurements (9511 still to go).
+Completed batches=2; generated classes=471/529; uncropped analyzed classes=238/251.
+Budget exhausted without a finding; not proof of constant time.
+
+Exit: 0

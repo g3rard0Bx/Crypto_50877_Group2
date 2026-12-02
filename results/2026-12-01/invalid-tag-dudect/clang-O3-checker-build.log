@@ -1,0 +1,4 @@
+$ /home/jack/opt/llvm-23.1.0/bin/clang++ -O3 -g -Wall -Wextra -Ithird_party/libhydrogen -Ithird_party/dudect /tmp/invalid-tag-preflight-jrsj31fd/checker.cpp build/clang-23.1.0/x86_64-unknown-linux-gnu/O3/third_party/libhydrogen/hydrogen.o -lm -o /tmp/invalid-tag-preflight-jrsj31fd/clang-O3-checker
+Started UTC: 2026-12-02T01:54:25.496517+00:00
+
+Exit: 0
