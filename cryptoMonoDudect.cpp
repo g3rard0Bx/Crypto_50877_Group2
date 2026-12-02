@@ -4,7 +4,7 @@
 
 #include <sys/random.h>
 
-#include "monocypher.h"
+#include "third_party/monocypher/monocypher.h"
 #define DUDECT_IMPLEMENTATION
 #include "dudect.h"
 

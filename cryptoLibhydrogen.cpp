@@ -7,7 +7,7 @@
 #include <string.h>
 #include <valgrind/memcheck.h>
 
-#include "hydrogen.h"
+#include "third_party/libhydrogen/hydrogen.h"
 
 #define CONTEXT "Example"
 #define MESSAGE "test"

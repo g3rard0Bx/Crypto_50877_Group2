@@ -12,7 +12,7 @@
 #include <vector>
 
 
-#include "monocypher.h"
+#include "third_party/monocypher/monocypher.h"
 #include <assert.h>
 
 #define CONTEXT "Example"
