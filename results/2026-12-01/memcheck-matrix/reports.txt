@@ -1,0 +1,946 @@
+Reports decoded from saved Valgrind XML; this is a derived review index, not a new run.
+
+gcc-O0-hydrogen: source-level final authentication success/failure decision
+exit=99, contexts=1, occurrences=1
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x403DE0 hydro_secretbox_decrypt secretbox.h:231
+  0x401744 valgrind_phase(unsigned char*) libhydrogen.cpp:51
+  0x401970 main libhydrogen.cpp:90
+  0x401710 valgrind_phase(unsigned char*) libhydrogen.cpp:48
+  0x401970 main libhydrogen.cpp:90
+  Origin: {'ip': '0x401710', 'obj': '/home/jack/Projects/Crypto_50877_Group2/build/gcc-16.2.0/x86_64-pc-linux-gnu/O0/memcheck-hydrogen', 'fn': 'valgrind_phase(unsigned char*)', 'dir': '/home/jack/Projects/Crypto_50877_Group2/harnesses/memcheck', 'file': 'libhydrogen.cpp', 'line': '48'}
+
+gcc-O0-hydrogen-correctness: ordinary correctness: clean
+exit=0, contexts=0, occurrences=0
+
+gcc-O0-monocypher: source-level final authentication success/failure decision
+exit=99, contexts=1, occurrences=1
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x4129A4 crypto_aead_read monocypher.c:2953
+  0x412B1D crypto_aead_unlock monocypher.c:2980
+  0x40164F valgrind_impl() monocypher.cpp:38
+  0x401887 main monocypher.cpp:68
+  0x4014FA valgrind_impl() monocypher.cpp:30
+  0x401887 main monocypher.cpp:68
+  Origin: {'ip': '0x4014FA', 'obj': '/home/jack/Projects/Crypto_50877_Group2/build/gcc-16.2.0/x86_64-pc-linux-gnu/O0/memcheck-monocypher', 'fn': 'valgrind_impl()', 'dir': '/home/jack/Projects/Crypto_50877_Group2/harnesses/memcheck', 'file': 'monocypher.cpp', 'line': '30'}
+
+gcc-O0-monocypher-correctness: ordinary correctness: clean
+exit=0, contexts=0, occurrences=0
+
+gcc-O0-control-leaky: expected synthetic positive control
+exit=99, contexts=1, occurrences=2
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x401729 control_leaky targets.c:20
+  0x4015DD main correctness_memcheck.cpp:46
+  0x4015BE main correctness_memcheck.cpp:45
+  Origin: {'ip': '0x4015BE', 'obj': '/home/jack/Projects/Crypto_50877_Group2/build/gcc-16.2.0/x86_64-pc-linux-gnu/O0/controls-test', 'fn': 'main', 'dir': '/home/jack/Projects/Crypto_50877_Group2/controls', 'file': 'correctness_memcheck.cpp', 'line': '45'}
+
+gcc-O0-control-fixed-work: negative control: clean
+exit=0, contexts=0, occurrences=0
+
+gcc-O1-hydrogen: source-level final authentication success/failure decision
+exit=99, contexts=1, occurrences=1
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x404C1A hydro_secretbox_decrypt secretbox.h:231
+  0x4014E2 valgrind_phase(unsigned char*) libhydrogen.cpp:51
+  0x4016F3 main libhydrogen.cpp:90
+  0x4014AE valgrind_phase(unsigned char*) libhydrogen.cpp:48
+  0x4016F3 main libhydrogen.cpp:90
+  Origin: {'ip': '0x4014AE', 'obj': '/home/jack/Projects/Crypto_50877_Group2/build/gcc-16.2.0/x86_64-pc-linux-gnu/O1/memcheck-hydrogen', 'fn': 'valgrind_phase(unsigned char*)', 'dir': '/home/jack/Projects/Crypto_50877_Group2/harnesses/memcheck', 'file': 'libhydrogen.cpp', 'line': '48'}
+
+gcc-O1-hydrogen-correctness: ordinary correctness: clean
+exit=0, contexts=0, occurrences=0
+
+gcc-O1-monocypher: source-level final authentication success/failure decision
+exit=99, contexts=1, occurrences=1
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x4090B4 crypto_aead_read monocypher.c:2953
+  0x4091E1 crypto_aead_unlock monocypher.c:2980
+  0x40144D valgrind_impl() monocypher.cpp:38
+  0x4016B9 main monocypher.cpp:68
+  0x40130C valgrind_impl() monocypher.cpp:30
+  0x4016B9 main monocypher.cpp:68
+  Origin: {'ip': '0x40130C', 'obj': '/home/jack/Projects/Crypto_50877_Group2/build/gcc-16.2.0/x86_64-pc-linux-gnu/O1/memcheck-monocypher', 'fn': 'valgrind_impl()', 'dir': '/home/jack/Projects/Crypto_50877_Group2/harnesses/memcheck', 'file': 'monocypher.cpp', 'line': '30'}
+
+gcc-O1-monocypher-correctness: ordinary correctness: clean
+exit=0, contexts=0, occurrences=0
+
+gcc-O1-control-leaky: expected synthetic positive control
+exit=99, contexts=1, occurrences=3
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x401511 workload targets.c:9
+  0x401511 control_leaky targets.c:21
+  0x40145E main correctness_memcheck.cpp:46
+  0x401444 main correctness_memcheck.cpp:45
+  Origin: {'ip': '0x401444', 'obj': '/home/jack/Projects/Crypto_50877_Group2/build/gcc-16.2.0/x86_64-pc-linux-gnu/O1/controls-test', 'fn': 'main', 'dir': '/home/jack/Projects/Crypto_50877_Group2/controls', 'file': 'correctness_memcheck.cpp', 'line': '45'}
+
+gcc-O1-control-fixed-work: negative control: clean
+exit=0, contexts=0, occurrences=0
+
+gcc-O2-hydrogen: source-level final authentication success/failure decision
+exit=99, contexts=1, occurrences=1
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x40529A hydro_secretbox_decrypt secretbox.h:231
+  0x4015CD valgrind_phase(unsigned char*) libhydrogen.cpp:51
+  0x4011BC main libhydrogen.cpp:90
+  0x4015A4 valgrind_phase(unsigned char*) libhydrogen.cpp:51
+  0x4011BC main libhydrogen.cpp:90
+  Origin: {'ip': '0x4015A4', 'obj': '/home/jack/Projects/Crypto_50877_Group2/build/gcc-16.2.0/x86_64-pc-linux-gnu/O2/memcheck-hydrogen', 'fn': 'valgrind_phase(unsigned char*)', 'dir': '/home/jack/Projects/Crypto_50877_Group2/harnesses/memcheck', 'file': 'libhydrogen.cpp', 'line': '51'}
+
+gcc-O2-hydrogen-correctness: ordinary correctness: clean
+exit=0, contexts=0, occurrences=0
+
+gcc-O2-monocypher: source-level final authentication success/failure decision
+exit=99, contexts=1, occurrences=1
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x40B3A0 crypto_aead_read monocypher.c:2953
+  0x40B52F crypto_aead_unlock monocypher.c:2980
+  0x40149E valgrind_impl() monocypher.cpp:38
+  0x4C88600 (below main) libc_start_call_main.h:59
+  0x401369 valgrind_impl() monocypher.cpp:30
+  0x4C88600 (below main) libc_start_call_main.h:59
+  Origin: {'ip': '0x401369', 'obj': '/home/jack/Projects/Crypto_50877_Group2/build/gcc-16.2.0/x86_64-pc-linux-gnu/O2/memcheck-monocypher', 'fn': 'valgrind_impl()', 'dir': '/home/jack/Projects/Crypto_50877_Group2/harnesses/memcheck', 'file': 'monocypher.cpp', 'line': '30'}
+
+gcc-O2-monocypher-correctness: ordinary correctness: clean
+exit=0, contexts=0, occurrences=0
+
+gcc-O2-control-leaky: expected synthetic positive control
+exit=99, contexts=1, occurrences=3
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x4014B1 workload targets.c:9
+  0x4014B1 control_leaky targets.c:21
+  0x401143 main correctness_memcheck.cpp:46
+  0x40112A main correctness_memcheck.cpp:45
+  Origin: {'ip': '0x40112A', 'obj': '/home/jack/Projects/Crypto_50877_Group2/build/gcc-16.2.0/x86_64-pc-linux-gnu/O2/controls-test', 'fn': 'main', 'dir': '/home/jack/Projects/Crypto_50877_Group2/controls', 'file': 'correctness_memcheck.cpp', 'line': '45'}
+
+gcc-O2-control-fixed-work: negative control: clean
+exit=0, contexts=0, occurrences=0
+
+gcc-O3-hydrogen: source-level final authentication success/failure decision
+exit=99, contexts=1, occurrences=1
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x409DB1 hydro_secretbox_decrypt secretbox.h:231
+  0x40156D valgrind_phase(unsigned char*) libhydrogen.cpp:51
+  0x40115C main libhydrogen.cpp:90
+  0x401544 valgrind_phase(unsigned char*) libhydrogen.cpp:51
+  0x40115C main libhydrogen.cpp:90
+  Origin: {'ip': '0x401544', 'obj': '/home/jack/Projects/Crypto_50877_Group2/build/gcc-16.2.0/x86_64-pc-linux-gnu/O3/memcheck-hydrogen', 'fn': 'valgrind_phase(unsigned char*)', 'dir': '/home/jack/Projects/Crypto_50877_Group2/harnesses/memcheck', 'file': 'libhydrogen.cpp', 'line': '51'}
+
+gcc-O3-hydrogen-correctness: ordinary correctness: clean
+exit=0, contexts=0, occurrences=0
+
+gcc-O3-monocypher: source-level final authentication success/failure decision
+exit=99, contexts=1, occurrences=1
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x40F0ED crypto_aead_read monocypher.c:2953
+  0x40F31F crypto_aead_unlock monocypher.c:2980
+  0x40149E valgrind_impl() monocypher.cpp:38
+  0x4C88600 (below main) libc_start_call_main.h:59
+  0x401369 valgrind_impl() monocypher.cpp:30
+  0x4C88600 (below main) libc_start_call_main.h:59
+  Origin: {'ip': '0x401369', 'obj': '/home/jack/Projects/Crypto_50877_Group2/build/gcc-16.2.0/x86_64-pc-linux-gnu/O3/memcheck-monocypher', 'fn': 'valgrind_impl()', 'dir': '/home/jack/Projects/Crypto_50877_Group2/harnesses/memcheck', 'file': 'monocypher.cpp', 'line': '30'}
+
+gcc-O3-monocypher-correctness: ordinary correctness: clean
+exit=0, contexts=0, occurrences=0
+
+gcc-O3-control-leaky: expected synthetic positive control
+exit=99, contexts=1, occurrences=3
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x4014B1 workload targets.c:9
+  0x4014B1 control_leaky targets.c:21
+  0x401143 main correctness_memcheck.cpp:46
+  0x40112A main correctness_memcheck.cpp:45
+  Origin: {'ip': '0x40112A', 'obj': '/home/jack/Projects/Crypto_50877_Group2/build/gcc-16.2.0/x86_64-pc-linux-gnu/O3/controls-test', 'fn': 'main', 'dir': '/home/jack/Projects/Crypto_50877_Group2/controls', 'file': 'correctness_memcheck.cpp', 'line': '45'}
+
+gcc-O3-control-fixed-work: negative control: clean
+exit=0, contexts=0, occurrences=0
+
+clang-O0-hydrogen: source-level final authentication success/failure decision
+exit=99, contexts=1, occurrences=1
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x4002F16 hydro_secretbox_decrypt secretbox.h:231
+  0x400154E valgrind_phase(unsigned char*) harnesses/memcheck/libhydrogen.cpp:51
+  0x400178B main harnesses/memcheck/libhydrogen.cpp:90
+  0x4001519 valgrind_phase(unsigned char*) harnesses/memcheck/libhydrogen.cpp:48
+  0x400178B main harnesses/memcheck/libhydrogen.cpp:90
+  Origin: {'ip': '0x4001519', 'obj': '/home/jack/Projects/Crypto_50877_Group2/build/clang-23.1.0/x86_64-unknown-linux-gnu/O0/memcheck-hydrogen', 'fn': 'valgrind_phase(unsigned char*)', 'dir': '/home/jack/Projects/Crypto_50877_Group2', 'file': 'harnesses/memcheck/libhydrogen.cpp', 'line': '48'}
+
+clang-O0-hydrogen-correctness: ordinary correctness: clean
+exit=0, contexts=0, occurrences=0
+
+clang-O0-monocypher: source-level final authentication success/failure decision
+exit=99, contexts=1, occurrences=1
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x4010A47 crypto_aead_read third_party/monocypher/monocypher.c:2953
+  0x4010BCD crypto_aead_unlock third_party/monocypher/monocypher.c:2980
+  0x40013CA valgrind_impl() harnesses/memcheck/monocypher.cpp:38
+  0x40016A3 main harnesses/memcheck/monocypher.cpp:68
+  0x400126B valgrind_impl() harnesses/memcheck/monocypher.cpp:30
+  0x40016A3 main harnesses/memcheck/monocypher.cpp:68
+  Origin: {'ip': '0x400126B', 'obj': '/home/jack/Projects/Crypto_50877_Group2/build/clang-23.1.0/x86_64-unknown-linux-gnu/O0/memcheck-monocypher', 'fn': 'valgrind_impl()', 'dir': '/home/jack/Projects/Crypto_50877_Group2', 'file': 'harnesses/memcheck/monocypher.cpp', 'line': '30'}
+
+clang-O0-monocypher-correctness: ordinary correctness: clean
+exit=0, contexts=0, occurrences=0
+
+clang-O0-control-leaky: expected synthetic positive control
+exit=99, contexts=1, occurrences=4162
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x400153B workload controls/targets.c:9
+  0x4001510 control_leaky controls/targets.c:21
+  0x40012B1 main controls/correctness_memcheck.cpp:46
+  0x4001297 main controls/correctness_memcheck.cpp:45
+  Origin: {'ip': '0x4001297', 'obj': '/home/jack/Projects/Crypto_50877_Group2/build/clang-23.1.0/x86_64-unknown-linux-gnu/O0/controls-test', 'fn': 'main', 'dir': '/home/jack/Projects/Crypto_50877_Group2', 'file': 'controls/correctness_memcheck.cpp', 'line': '45'}
+
+clang-O0-control-fixed-work: negative control: clean
+exit=0, contexts=0, occurrences=0
+
+clang-O1-hydrogen: source-level final authentication success/failure decision
+exit=99, contexts=1, occurrences=1
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x4006317 hydro_secretbox_decrypt secretbox.h:231
+  0x4001470 valgrind_phase(unsigned char*) harnesses/memcheck/libhydrogen.cpp:51
+  0x4001620 main harnesses/memcheck/libhydrogen.cpp:90
+  0x4001446 valgrind_phase(unsigned char*) harnesses/memcheck/libhydrogen.cpp:48
+  0x4001620 main harnesses/memcheck/libhydrogen.cpp:90
+  Origin: {'ip': '0x4001446', 'obj': '/home/jack/Projects/Crypto_50877_Group2/build/clang-23.1.0/x86_64-unknown-linux-gnu/O1/memcheck-hydrogen', 'fn': 'valgrind_phase(unsigned char*)', 'dir': '/home/jack/Projects/Crypto_50877_Group2', 'file': 'harnesses/memcheck/libhydrogen.cpp', 'line': '48'}
+
+clang-O1-hydrogen-correctness: ordinary correctness: clean
+exit=0, contexts=0, occurrences=0
+
+clang-O1-monocypher: source-level final authentication success/failure decision
+exit=99, contexts=1, occurrences=1
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x400B3C7 crypto_aead_read third_party/monocypher/monocypher.c:2953
+  0x400B5B2 crypto_aead_unlock third_party/monocypher/monocypher.c:2980
+  0x40013BF valgrind_impl() harnesses/memcheck/monocypher.cpp:38
+  0x4C9A600 (below main) libc_start_call_main.h:59
+  0x40012B8 valgrind_impl() harnesses/memcheck/monocypher.cpp:30
+  0x4C9A600 (below main) libc_start_call_main.h:59
+  Origin: {'ip': '0x40012B8', 'obj': '/home/jack/Projects/Crypto_50877_Group2/build/clang-23.1.0/x86_64-unknown-linux-gnu/O1/memcheck-monocypher', 'fn': 'valgrind_impl()', 'dir': '/home/jack/Projects/Crypto_50877_Group2', 'file': 'harnesses/memcheck/monocypher.cpp', 'line': '30'}
+
+clang-O1-monocypher-correctness: ordinary correctness: clean
+exit=0, contexts=0, occurrences=0
+
+clang-O1-control-leaky: expected synthetic positive control
+exit=99, contexts=1, occurrences=4160
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x400141F workload controls/targets.c:9
+  0x400141F control_leaky ???:21
+  0x400137F main controls/correctness_memcheck.cpp:46
+  0x4001368 main controls/correctness_memcheck.cpp:45
+  Origin: {'ip': '0x4001368', 'obj': '/home/jack/Projects/Crypto_50877_Group2/build/clang-23.1.0/x86_64-unknown-linux-gnu/O1/controls-test', 'fn': 'main', 'dir': '/home/jack/Projects/Crypto_50877_Group2', 'file': 'controls/correctness_memcheck.cpp', 'line': '45'}
+
+clang-O1-control-fixed-work: negative control: clean
+exit=0, contexts=0, occurrences=0
+
+clang-O2-hydrogen: compiler-introduced per-word authentication short-circuit; potential decryption timing leak
+exit=99, contexts=4, occurrences=4
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x4006C08 hydro_secretbox_decrypt secretbox.h:231
+  0x4001470 valgrind_phase(unsigned char*) harnesses/memcheck/libhydrogen.cpp:51
+  0x4001620 main harnesses/memcheck/libhydrogen.cpp:90
+  0x4001446 valgrind_phase(unsigned char*) harnesses/memcheck/libhydrogen.cpp:48
+  0x4001620 main harnesses/memcheck/libhydrogen.cpp:90
+  Origin: {'ip': '0x4001446', 'obj': '/home/jack/Projects/Crypto_50877_Group2/build/clang-23.1.0/x86_64-unknown-linux-gnu/O2/memcheck-hydrogen', 'fn': 'valgrind_phase(unsigned char*)', 'dir': '/home/jack/Projects/Crypto_50877_Group2', 'file': 'harnesses/memcheck/libhydrogen.cpp', 'line': '48'}
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x4006C0E hydro_secretbox_decrypt secretbox.h:231
+  0x4001470 valgrind_phase(unsigned char*) harnesses/memcheck/libhydrogen.cpp:51
+  0x4001620 main harnesses/memcheck/libhydrogen.cpp:90
+  0x4001446 valgrind_phase(unsigned char*) harnesses/memcheck/libhydrogen.cpp:48
+  0x4001620 main harnesses/memcheck/libhydrogen.cpp:90
+  Origin: {'ip': '0x4001446', 'obj': '/home/jack/Projects/Crypto_50877_Group2/build/clang-23.1.0/x86_64-unknown-linux-gnu/O2/memcheck-hydrogen', 'fn': 'valgrind_phase(unsigned char*)', 'dir': '/home/jack/Projects/Crypto_50877_Group2', 'file': 'harnesses/memcheck/libhydrogen.cpp', 'line': '48'}
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x4006C14 hydro_secretbox_decrypt secretbox.h:231
+  0x4001470 valgrind_phase(unsigned char*) harnesses/memcheck/libhydrogen.cpp:51
+  0x4001620 main harnesses/memcheck/libhydrogen.cpp:90
+  0x4001446 valgrind_phase(unsigned char*) harnesses/memcheck/libhydrogen.cpp:48
+  0x4001620 main harnesses/memcheck/libhydrogen.cpp:90
+  Origin: {'ip': '0x4001446', 'obj': '/home/jack/Projects/Crypto_50877_Group2/build/clang-23.1.0/x86_64-unknown-linux-gnu/O2/memcheck-hydrogen', 'fn': 'valgrind_phase(unsigned char*)', 'dir': '/home/jack/Projects/Crypto_50877_Group2', 'file': 'harnesses/memcheck/libhydrogen.cpp', 'line': '48'}
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x4006C1C hydro_secretbox_decrypt secretbox.h:231
+  0x4001470 valgrind_phase(unsigned char*) harnesses/memcheck/libhydrogen.cpp:51
+  0x4001620 main harnesses/memcheck/libhydrogen.cpp:90
+  0x4001446 valgrind_phase(unsigned char*) harnesses/memcheck/libhydrogen.cpp:48
+  0x4001620 main harnesses/memcheck/libhydrogen.cpp:90
+  Origin: {'ip': '0x4001446', 'obj': '/home/jack/Projects/Crypto_50877_Group2/build/clang-23.1.0/x86_64-unknown-linux-gnu/O2/memcheck-hydrogen', 'fn': 'valgrind_phase(unsigned char*)', 'dir': '/home/jack/Projects/Crypto_50877_Group2', 'file': 'harnesses/memcheck/libhydrogen.cpp', 'line': '48'}
+
+clang-O2-hydrogen-correctness: ordinary correctness: clean
+exit=0, contexts=0, occurrences=0
+
+clang-O2-monocypher: source-level final authentication success/failure decision
+exit=99, contexts=1, occurrences=1
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x4011AC7 crypto_aead_read third_party/monocypher/monocypher.c:2953
+  0x4011EF5 crypto_aead_unlock third_party/monocypher/monocypher.c:2980
+  0x40013BB valgrind_impl() harnesses/memcheck/monocypher.cpp:38
+  0x4CA0600 (below main) libc_start_call_main.h:59
+  0x40012B4 valgrind_impl() harnesses/memcheck/monocypher.cpp:30
+  0x4CA0600 (below main) libc_start_call_main.h:59
+  Origin: {'ip': '0x40012B4', 'obj': '/home/jack/Projects/Crypto_50877_Group2/build/clang-23.1.0/x86_64-unknown-linux-gnu/O2/memcheck-monocypher', 'fn': 'valgrind_impl()', 'dir': '/home/jack/Projects/Crypto_50877_Group2', 'file': 'harnesses/memcheck/monocypher.cpp', 'line': '30'}
+
+clang-O2-monocypher-correctness: ordinary correctness: clean
+exit=0, contexts=0, occurrences=0
+
+clang-O2-control-leaky: expected synthetic positive control
+exit=99, contexts=2, occurrences=1040
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x4001567 workload controls/targets.c:9
+  0x4001567 control_leaky ???:21
+  0x40012BB main controls/correctness_memcheck.cpp:46
+  0x400129F main controls/correctness_memcheck.cpp:45
+  Origin: {'ip': '0x400129F', 'obj': '/home/jack/Projects/Crypto_50877_Group2/build/clang-23.1.0/x86_64-unknown-linux-gnu/O2/controls-test', 'fn': 'main', 'dir': '/home/jack/Projects/Crypto_50877_Group2', 'file': 'controls/correctness_memcheck.cpp', 'line': '45'}
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x4001567 workload controls/targets.c:9
+  0x4001567 control_leaky ???:21
+  0x40013EF main controls/correctness_memcheck.cpp:46
+  0x40013D3 main controls/correctness_memcheck.cpp:45
+  Origin: {'ip': '0x40013D3', 'obj': '/home/jack/Projects/Crypto_50877_Group2/build/clang-23.1.0/x86_64-unknown-linux-gnu/O2/controls-test', 'fn': 'main', 'dir': '/home/jack/Projects/Crypto_50877_Group2', 'file': 'controls/correctness_memcheck.cpp', 'line': '45'}
+
+clang-O2-control-fixed-work: negative control: clean
+exit=0, contexts=0, occurrences=0
+
+clang-O3-hydrogen: compiler-introduced per-word authentication short-circuit; potential decryption timing leak
+exit=99, contexts=4, occurrences=4
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x4006F18 hydro_secretbox_decrypt secretbox.h:231
+  0x4001470 valgrind_phase(unsigned char*) harnesses/memcheck/libhydrogen.cpp:51
+  0x4001620 main harnesses/memcheck/libhydrogen.cpp:90
+  0x4001446 valgrind_phase(unsigned char*) harnesses/memcheck/libhydrogen.cpp:48
+  0x4001620 main harnesses/memcheck/libhydrogen.cpp:90
+  Origin: {'ip': '0x4001446', 'obj': '/home/jack/Projects/Crypto_50877_Group2/build/clang-23.1.0/x86_64-unknown-linux-gnu/O3/memcheck-hydrogen', 'fn': 'valgrind_phase(unsigned char*)', 'dir': '/home/jack/Projects/Crypto_50877_Group2', 'file': 'harnesses/memcheck/libhydrogen.cpp', 'line': '48'}
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x4006F1E hydro_secretbox_decrypt secretbox.h:231
+  0x4001470 valgrind_phase(unsigned char*) harnesses/memcheck/libhydrogen.cpp:51
+  0x4001620 main harnesses/memcheck/libhydrogen.cpp:90
+  0x4001446 valgrind_phase(unsigned char*) harnesses/memcheck/libhydrogen.cpp:48
+  0x4001620 main harnesses/memcheck/libhydrogen.cpp:90
+  Origin: {'ip': '0x4001446', 'obj': '/home/jack/Projects/Crypto_50877_Group2/build/clang-23.1.0/x86_64-unknown-linux-gnu/O3/memcheck-hydrogen', 'fn': 'valgrind_phase(unsigned char*)', 'dir': '/home/jack/Projects/Crypto_50877_Group2', 'file': 'harnesses/memcheck/libhydrogen.cpp', 'line': '48'}
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x4006F24 hydro_secretbox_decrypt secretbox.h:231
+  0x4001470 valgrind_phase(unsigned char*) harnesses/memcheck/libhydrogen.cpp:51
+  0x4001620 main harnesses/memcheck/libhydrogen.cpp:90
+  0x4001446 valgrind_phase(unsigned char*) harnesses/memcheck/libhydrogen.cpp:48
+  0x4001620 main harnesses/memcheck/libhydrogen.cpp:90
+  Origin: {'ip': '0x4001446', 'obj': '/home/jack/Projects/Crypto_50877_Group2/build/clang-23.1.0/x86_64-unknown-linux-gnu/O3/memcheck-hydrogen', 'fn': 'valgrind_phase(unsigned char*)', 'dir': '/home/jack/Projects/Crypto_50877_Group2', 'file': 'harnesses/memcheck/libhydrogen.cpp', 'line': '48'}
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x4006F2C hydro_secretbox_decrypt secretbox.h:231
+  0x4001470 valgrind_phase(unsigned char*) harnesses/memcheck/libhydrogen.cpp:51
+  0x4001620 main harnesses/memcheck/libhydrogen.cpp:90
+  0x4001446 valgrind_phase(unsigned char*) harnesses/memcheck/libhydrogen.cpp:48
+  0x4001620 main harnesses/memcheck/libhydrogen.cpp:90
+  Origin: {'ip': '0x4001446', 'obj': '/home/jack/Projects/Crypto_50877_Group2/build/clang-23.1.0/x86_64-unknown-linux-gnu/O3/memcheck-hydrogen', 'fn': 'valgrind_phase(unsigned char*)', 'dir': '/home/jack/Projects/Crypto_50877_Group2', 'file': 'harnesses/memcheck/libhydrogen.cpp', 'line': '48'}
+
+clang-O3-hydrogen-correctness: ordinary correctness: clean
+exit=0, contexts=0, occurrences=0
+
+clang-O3-monocypher: source-level final authentication success/failure decision
+exit=99, contexts=1, occurrences=1
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x4013D47 crypto_aead_read third_party/monocypher/monocypher.c:2953
+  0x40140BE crypto_aead_unlock third_party/monocypher/monocypher.c:2980
+  0x40013BB valgrind_impl() harnesses/memcheck/monocypher.cpp:38
+  0x4CA2600 (below main) libc_start_call_main.h:59
+  0x40012B4 valgrind_impl() harnesses/memcheck/monocypher.cpp:30
+  0x4CA2600 (below main) libc_start_call_main.h:59
+  Origin: {'ip': '0x40012B4', 'obj': '/home/jack/Projects/Crypto_50877_Group2/build/clang-23.1.0/x86_64-unknown-linux-gnu/O3/memcheck-monocypher', 'fn': 'valgrind_impl()', 'dir': '/home/jack/Projects/Crypto_50877_Group2', 'file': 'harnesses/memcheck/monocypher.cpp', 'line': '30'}
+
+clang-O3-monocypher-correctness: ordinary correctness: clean
+exit=0, contexts=0, occurrences=0
+
+clang-O3-control-leaky: expected synthetic positive control
+exit=99, contexts=2, occurrences=1040
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x40017A7 workload controls/targets.c:9
+  0x40017A7 control_leaky ???:21
+  0x4001505 main controls/correctness_memcheck.cpp:46
+  0x40014F6 main controls/correctness_memcheck.cpp:45
+  Origin: {'ip': '0x40014F6', 'obj': '/home/jack/Projects/Crypto_50877_Group2/build/clang-23.1.0/x86_64-unknown-linux-gnu/O3/controls-test', 'fn': 'main', 'dir': '/home/jack/Projects/Crypto_50877_Group2', 'file': 'controls/correctness_memcheck.cpp', 'line': '45'}
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x40017A7 workload controls/targets.c:9
+  0x40017A7 control_leaky ???:21
+  0x4001630 main controls/correctness_memcheck.cpp:46
+  0x4001621 main controls/correctness_memcheck.cpp:45
+  Origin: {'ip': '0x4001621', 'obj': '/home/jack/Projects/Crypto_50877_Group2/build/clang-23.1.0/x86_64-unknown-linux-gnu/O3/controls-test', 'fn': 'main', 'dir': '/home/jack/Projects/Crypto_50877_Group2', 'file': 'controls/correctness_memcheck.cpp', 'line': '45'}
+
+clang-O3-control-fixed-work: negative control: clean
+exit=0, contexts=0, occurrences=0
+
+gcc-O0-hydrogen-key-only: source-level final authentication success/failure decision
+exit=99, contexts=1, occurrences=1
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x403D6C hydro_secretbox_decrypt secretbox.h:231
+  0x4016D6 valgrind_phase(unsigned char*) gcc-O0-hydrogen-key-only.cpp:51
+  0x4018FC main gcc-O0-hydrogen-key-only.cpp:90
+  0x4016A2 valgrind_phase(unsigned char*) gcc-O0-hydrogen-key-only.cpp:48
+  0x4018FC main gcc-O0-hydrogen-key-only.cpp:90
+  Origin: {'ip': '0x4016A2', 'obj': '/tmp/memcheck-diagnostics-520kyf0a/gcc-O0-hydrogen-key-only', 'fn': 'valgrind_phase(unsigned char*)', 'dir': '/tmp/memcheck-diagnostics-520kyf0a', 'file': 'gcc-O0-hydrogen-key-only.cpp', 'line': '48'}
+
+gcc-O0-hydrogen-encryption-only-taint: encryption-tainted path: no reports; decryption key explicitly defined
+exit=0, contexts=0, occurrences=0
+
+gcc-O0-monocypher-encryption-only-taint: encryption-tainted path: no reports; decryption key explicitly defined
+exit=0, contexts=0, occurrences=0
+
+gcc-O0-hydrogen-mac-word--1: source-level final authentication success/failure decision
+exit=99, contexts=1, occurrences=1
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x403BCE hydro_secretbox_decrypt secretbox.h:231
+  0x4015B1 main mac_word_probe.cpp:21
+  0x40157F main mac_word_probe.cpp:20
+  Origin: {'ip': '0x40157F', 'obj': '/tmp/memcheck-diagnostics-520kyf0a/gcc-O0-mac-word-probe', 'fn': 'main', 'dir': '/tmp/memcheck-diagnostics-520kyf0a', 'file': 'mac_word_probe.cpp', 'line': '20'}
+
+gcc-O0-hydrogen-mac-word-0: source-level final authentication success/failure decision
+exit=99, contexts=1, occurrences=1
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x403BCE hydro_secretbox_decrypt secretbox.h:231
+  0x4015B1 main mac_word_probe.cpp:21
+  0x40157F main mac_word_probe.cpp:20
+  Origin: {'ip': '0x40157F', 'obj': '/tmp/memcheck-diagnostics-520kyf0a/gcc-O0-mac-word-probe', 'fn': 'main', 'dir': '/tmp/memcheck-diagnostics-520kyf0a', 'file': 'mac_word_probe.cpp', 'line': '20'}
+
+gcc-O0-hydrogen-mac-word-1: source-level final authentication success/failure decision
+exit=99, contexts=1, occurrences=1
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x403BCE hydro_secretbox_decrypt secretbox.h:231
+  0x4015B1 main mac_word_probe.cpp:21
+  0x40157F main mac_word_probe.cpp:20
+  Origin: {'ip': '0x40157F', 'obj': '/tmp/memcheck-diagnostics-520kyf0a/gcc-O0-mac-word-probe', 'fn': 'main', 'dir': '/tmp/memcheck-diagnostics-520kyf0a', 'file': 'mac_word_probe.cpp', 'line': '20'}
+
+gcc-O0-hydrogen-mac-word-2: source-level final authentication success/failure decision
+exit=99, contexts=1, occurrences=1
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x403BCE hydro_secretbox_decrypt secretbox.h:231
+  0x4015B1 main mac_word_probe.cpp:21
+  0x40157F main mac_word_probe.cpp:20
+  Origin: {'ip': '0x40157F', 'obj': '/tmp/memcheck-diagnostics-520kyf0a/gcc-O0-mac-word-probe', 'fn': 'main', 'dir': '/tmp/memcheck-diagnostics-520kyf0a', 'file': 'mac_word_probe.cpp', 'line': '20'}
+
+gcc-O0-hydrogen-mac-word-3: source-level final authentication success/failure decision
+exit=99, contexts=1, occurrences=1
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x403BCE hydro_secretbox_decrypt secretbox.h:231
+  0x4015B1 main mac_word_probe.cpp:21
+  0x40157F main mac_word_probe.cpp:20
+  Origin: {'ip': '0x40157F', 'obj': '/tmp/memcheck-diagnostics-520kyf0a/gcc-O0-mac-word-probe', 'fn': 'main', 'dir': '/tmp/memcheck-diagnostics-520kyf0a', 'file': 'mac_word_probe.cpp', 'line': '20'}
+
+gcc-O1-hydrogen-key-only: source-level final authentication success/failure decision
+exit=99, contexts=1, occurrences=1
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x404B9A hydro_secretbox_decrypt secretbox.h:231
+  0x40146C valgrind_phase(unsigned char*) gcc-O1-hydrogen-key-only.cpp:51
+  0x40167D main gcc-O1-hydrogen-key-only.cpp:90
+  0x401438 valgrind_phase(unsigned char*) gcc-O1-hydrogen-key-only.cpp:48
+  0x40167D main gcc-O1-hydrogen-key-only.cpp:90
+  Origin: {'ip': '0x401438', 'obj': '/tmp/memcheck-diagnostics-520kyf0a/gcc-O1-hydrogen-key-only', 'fn': 'valgrind_phase(unsigned char*)', 'dir': '/tmp/memcheck-diagnostics-520kyf0a', 'file': 'gcc-O1-hydrogen-key-only.cpp', 'line': '48'}
+
+gcc-O1-hydrogen-encryption-only-taint: encryption-tainted path: no reports; decryption key explicitly defined
+exit=0, contexts=0, occurrences=0
+
+gcc-O1-monocypher-encryption-only-taint: encryption-tainted path: no reports; decryption key explicitly defined
+exit=0, contexts=0, occurrences=0
+
+gcc-O1-hydrogen-mac-word--1: source-level final authentication success/failure decision
+exit=99, contexts=1, occurrences=1
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x404A9A hydro_secretbox_decrypt secretbox.h:231
+  0x4013C8 main mac_word_probe.cpp:21
+  0x401392 main mac_word_probe.cpp:20
+  Origin: {'ip': '0x401392', 'obj': '/tmp/memcheck-diagnostics-520kyf0a/gcc-O1-mac-word-probe', 'fn': 'main', 'dir': '/tmp/memcheck-diagnostics-520kyf0a', 'file': 'mac_word_probe.cpp', 'line': '20'}
+
+gcc-O1-hydrogen-mac-word-0: source-level final authentication success/failure decision
+exit=99, contexts=1, occurrences=1
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x404A9A hydro_secretbox_decrypt secretbox.h:231
+  0x4013C8 main mac_word_probe.cpp:21
+  0x401392 main mac_word_probe.cpp:20
+  Origin: {'ip': '0x401392', 'obj': '/tmp/memcheck-diagnostics-520kyf0a/gcc-O1-mac-word-probe', 'fn': 'main', 'dir': '/tmp/memcheck-diagnostics-520kyf0a', 'file': 'mac_word_probe.cpp', 'line': '20'}
+
+gcc-O1-hydrogen-mac-word-1: source-level final authentication success/failure decision
+exit=99, contexts=1, occurrences=1
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x404A9A hydro_secretbox_decrypt secretbox.h:231
+  0x4013C8 main mac_word_probe.cpp:21
+  0x401392 main mac_word_probe.cpp:20
+  Origin: {'ip': '0x401392', 'obj': '/tmp/memcheck-diagnostics-520kyf0a/gcc-O1-mac-word-probe', 'fn': 'main', 'dir': '/tmp/memcheck-diagnostics-520kyf0a', 'file': 'mac_word_probe.cpp', 'line': '20'}
+
+gcc-O1-hydrogen-mac-word-2: source-level final authentication success/failure decision
+exit=99, contexts=1, occurrences=1
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x404A9A hydro_secretbox_decrypt secretbox.h:231
+  0x4013C8 main mac_word_probe.cpp:21
+  0x401392 main mac_word_probe.cpp:20
+  Origin: {'ip': '0x401392', 'obj': '/tmp/memcheck-diagnostics-520kyf0a/gcc-O1-mac-word-probe', 'fn': 'main', 'dir': '/tmp/memcheck-diagnostics-520kyf0a', 'file': 'mac_word_probe.cpp', 'line': '20'}
+
+gcc-O1-hydrogen-mac-word-3: source-level final authentication success/failure decision
+exit=99, contexts=1, occurrences=1
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x404A9A hydro_secretbox_decrypt secretbox.h:231
+  0x4013C8 main mac_word_probe.cpp:21
+  0x401392 main mac_word_probe.cpp:20
+  Origin: {'ip': '0x401392', 'obj': '/tmp/memcheck-diagnostics-520kyf0a/gcc-O1-mac-word-probe', 'fn': 'main', 'dir': '/tmp/memcheck-diagnostics-520kyf0a', 'file': 'mac_word_probe.cpp', 'line': '20'}
+
+gcc-O2-hydrogen-key-only: source-level final authentication success/failure decision
+exit=99, contexts=1, occurrences=1
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x40525A hydro_secretbox_decrypt secretbox.h:231
+  0x401562 valgrind_phase(unsigned char*) gcc-O2-hydrogen-key-only.cpp:51
+  0x4011BC main gcc-O2-hydrogen-key-only.cpp:90
+  0x401539 valgrind_phase(unsigned char*) gcc-O2-hydrogen-key-only.cpp:51
+  0x4011BC main gcc-O2-hydrogen-key-only.cpp:90
+  Origin: {'ip': '0x401539', 'obj': '/tmp/memcheck-diagnostics-520kyf0a/gcc-O2-hydrogen-key-only', 'fn': 'valgrind_phase(unsigned char*)', 'dir': '/tmp/memcheck-diagnostics-520kyf0a', 'file': 'gcc-O2-hydrogen-key-only.cpp', 'line': '51'}
+
+gcc-O2-hydrogen-encryption-only-taint: encryption-tainted path: no reports; decryption key explicitly defined
+exit=0, contexts=0, occurrences=0
+
+gcc-O2-monocypher-encryption-only-taint: encryption-tainted path: no reports; decryption key explicitly defined
+exit=0, contexts=0, occurrences=0
+
+gcc-O2-hydrogen-mac-word--1: source-level final authentication success/failure decision
+exit=99, contexts=1, occurrences=1
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x40505A hydro_secretbox_decrypt secretbox.h:231
+  0x4012E8 main mac_word_probe.cpp:21
+  0x4012C4 main mac_word_probe.cpp:21
+  Origin: {'ip': '0x4012C4', 'obj': '/tmp/memcheck-diagnostics-520kyf0a/gcc-O2-mac-word-probe', 'fn': 'main', 'dir': '/tmp/memcheck-diagnostics-520kyf0a', 'file': 'mac_word_probe.cpp', 'line': '21'}
+
+gcc-O2-hydrogen-mac-word-0: source-level final authentication success/failure decision
+exit=99, contexts=1, occurrences=1
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x40505A hydro_secretbox_decrypt secretbox.h:231
+  0x4012E8 main mac_word_probe.cpp:21
+  0x4012C4 main mac_word_probe.cpp:21
+  Origin: {'ip': '0x4012C4', 'obj': '/tmp/memcheck-diagnostics-520kyf0a/gcc-O2-mac-word-probe', 'fn': 'main', 'dir': '/tmp/memcheck-diagnostics-520kyf0a', 'file': 'mac_word_probe.cpp', 'line': '21'}
+
+gcc-O2-hydrogen-mac-word-1: source-level final authentication success/failure decision
+exit=99, contexts=1, occurrences=1
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x40505A hydro_secretbox_decrypt secretbox.h:231
+  0x4012E8 main mac_word_probe.cpp:21
+  0x4012C4 main mac_word_probe.cpp:21
+  Origin: {'ip': '0x4012C4', 'obj': '/tmp/memcheck-diagnostics-520kyf0a/gcc-O2-mac-word-probe', 'fn': 'main', 'dir': '/tmp/memcheck-diagnostics-520kyf0a', 'file': 'mac_word_probe.cpp', 'line': '21'}
+
+gcc-O2-hydrogen-mac-word-2: source-level final authentication success/failure decision
+exit=99, contexts=1, occurrences=1
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x40505A hydro_secretbox_decrypt secretbox.h:231
+  0x4012E8 main mac_word_probe.cpp:21
+  0x4012C4 main mac_word_probe.cpp:21
+  Origin: {'ip': '0x4012C4', 'obj': '/tmp/memcheck-diagnostics-520kyf0a/gcc-O2-mac-word-probe', 'fn': 'main', 'dir': '/tmp/memcheck-diagnostics-520kyf0a', 'file': 'mac_word_probe.cpp', 'line': '21'}
+
+gcc-O2-hydrogen-mac-word-3: source-level final authentication success/failure decision
+exit=99, contexts=1, occurrences=1
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x40505A hydro_secretbox_decrypt secretbox.h:231
+  0x4012E8 main mac_word_probe.cpp:21
+  0x4012C4 main mac_word_probe.cpp:21
+  Origin: {'ip': '0x4012C4', 'obj': '/tmp/memcheck-diagnostics-520kyf0a/gcc-O2-mac-word-probe', 'fn': 'main', 'dir': '/tmp/memcheck-diagnostics-520kyf0a', 'file': 'mac_word_probe.cpp', 'line': '21'}
+
+gcc-O3-hydrogen-key-only: source-level final authentication success/failure decision
+exit=99, contexts=1, occurrences=1
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x409D31 hydro_secretbox_decrypt secretbox.h:231
+  0x401502 valgrind_phase(unsigned char*) gcc-O3-hydrogen-key-only.cpp:51
+  0x40115C main gcc-O3-hydrogen-key-only.cpp:90
+  0x4014D9 valgrind_phase(unsigned char*) gcc-O3-hydrogen-key-only.cpp:51
+  0x40115C main gcc-O3-hydrogen-key-only.cpp:90
+  Origin: {'ip': '0x4014D9', 'obj': '/tmp/memcheck-diagnostics-520kyf0a/gcc-O3-hydrogen-key-only', 'fn': 'valgrind_phase(unsigned char*)', 'dir': '/tmp/memcheck-diagnostics-520kyf0a', 'file': 'gcc-O3-hydrogen-key-only.cpp', 'line': '51'}
+
+gcc-O3-hydrogen-encryption-only-taint: encryption-tainted path: no reports; decryption key explicitly defined
+exit=0, contexts=0, occurrences=0
+
+gcc-O3-monocypher-encryption-only-taint: encryption-tainted path: no reports; decryption key explicitly defined
+exit=0, contexts=0, occurrences=0
+
+gcc-O3-hydrogen-mac-word--1: source-level final authentication success/failure decision
+exit=99, contexts=1, occurrences=1
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x409B71 hydro_secretbox_decrypt secretbox.h:231
+  0x401288 main mac_word_probe.cpp:21
+  0x401264 main mac_word_probe.cpp:21
+  Origin: {'ip': '0x401264', 'obj': '/tmp/memcheck-diagnostics-520kyf0a/gcc-O3-mac-word-probe', 'fn': 'main', 'dir': '/tmp/memcheck-diagnostics-520kyf0a', 'file': 'mac_word_probe.cpp', 'line': '21'}
+
+gcc-O3-hydrogen-mac-word-0: source-level final authentication success/failure decision
+exit=99, contexts=1, occurrences=1
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x409B71 hydro_secretbox_decrypt secretbox.h:231
+  0x401288 main mac_word_probe.cpp:21
+  0x401264 main mac_word_probe.cpp:21
+  Origin: {'ip': '0x401264', 'obj': '/tmp/memcheck-diagnostics-520kyf0a/gcc-O3-mac-word-probe', 'fn': 'main', 'dir': '/tmp/memcheck-diagnostics-520kyf0a', 'file': 'mac_word_probe.cpp', 'line': '21'}
+
+gcc-O3-hydrogen-mac-word-1: source-level final authentication success/failure decision
+exit=99, contexts=1, occurrences=1
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x409B71 hydro_secretbox_decrypt secretbox.h:231
+  0x401288 main mac_word_probe.cpp:21
+  0x401264 main mac_word_probe.cpp:21
+  Origin: {'ip': '0x401264', 'obj': '/tmp/memcheck-diagnostics-520kyf0a/gcc-O3-mac-word-probe', 'fn': 'main', 'dir': '/tmp/memcheck-diagnostics-520kyf0a', 'file': 'mac_word_probe.cpp', 'line': '21'}
+
+gcc-O3-hydrogen-mac-word-2: source-level final authentication success/failure decision
+exit=99, contexts=1, occurrences=1
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x409B71 hydro_secretbox_decrypt secretbox.h:231
+  0x401288 main mac_word_probe.cpp:21
+  0x401264 main mac_word_probe.cpp:21
+  Origin: {'ip': '0x401264', 'obj': '/tmp/memcheck-diagnostics-520kyf0a/gcc-O3-mac-word-probe', 'fn': 'main', 'dir': '/tmp/memcheck-diagnostics-520kyf0a', 'file': 'mac_word_probe.cpp', 'line': '21'}
+
+gcc-O3-hydrogen-mac-word-3: source-level final authentication success/failure decision
+exit=99, contexts=1, occurrences=1
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x409B71 hydro_secretbox_decrypt secretbox.h:231
+  0x401288 main mac_word_probe.cpp:21
+  0x401264 main mac_word_probe.cpp:21
+  Origin: {'ip': '0x401264', 'obj': '/tmp/memcheck-diagnostics-520kyf0a/gcc-O3-mac-word-probe', 'fn': 'main', 'dir': '/tmp/memcheck-diagnostics-520kyf0a', 'file': 'mac_word_probe.cpp', 'line': '21'}
+
+clang-O0-hydrogen-key-only: source-level final authentication success/failure decision
+exit=99, contexts=1, occurrences=1
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x4002EA6 hydro_secretbox_decrypt secretbox.h:231
+  0x40014D9 valgrind_phase(unsigned char*) /tmp/memcheck-diagnostics-520kyf0a/clang-O0-hydrogen-key-only.cpp:51
+  0x400171B main /tmp/memcheck-diagnostics-520kyf0a/clang-O0-hydrogen-key-only.cpp:90
+  0x40014A4 valgrind_phase(unsigned char*) /tmp/memcheck-diagnostics-520kyf0a/clang-O0-hydrogen-key-only.cpp:48
+  0x400171B main /tmp/memcheck-diagnostics-520kyf0a/clang-O0-hydrogen-key-only.cpp:90
+  Origin: {'ip': '0x40014A4', 'obj': '/tmp/memcheck-diagnostics-520kyf0a/clang-O0-hydrogen-key-only', 'fn': 'valgrind_phase(unsigned char*)', 'dir': '/home/jack/Projects/Crypto_50877_Group2', 'file': '/tmp/memcheck-diagnostics-520kyf0a/clang-O0-hydrogen-key-only.cpp', 'line': '48'}
+
+clang-O0-hydrogen-encryption-only-taint: encryption-tainted path: no reports; decryption key explicitly defined
+exit=0, contexts=0, occurrences=0
+
+clang-O0-monocypher-encryption-only-taint: encryption-tainted path: no reports; decryption key explicitly defined
+exit=0, contexts=0, occurrences=0
+
+clang-O0-hydrogen-mac-word--1: source-level final authentication success/failure decision
+exit=99, contexts=1, occurrences=1
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x4002CC6 hydro_secretbox_decrypt secretbox.h:231
+  0x4001378 main /tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp:21
+  0x4001346 main /tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp:20
+  Origin: {'ip': '0x4001346', 'obj': '/tmp/memcheck-diagnostics-520kyf0a/clang-O0-mac-word-probe', 'fn': 'main', 'dir': '/home/jack/Projects/Crypto_50877_Group2', 'file': '/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp', 'line': '20'}
+
+clang-O0-hydrogen-mac-word-0: source-level final authentication success/failure decision
+exit=99, contexts=1, occurrences=1
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x4002CC6 hydro_secretbox_decrypt secretbox.h:231
+  0x4001378 main /tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp:21
+  0x4001346 main /tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp:20
+  Origin: {'ip': '0x4001346', 'obj': '/tmp/memcheck-diagnostics-520kyf0a/clang-O0-mac-word-probe', 'fn': 'main', 'dir': '/home/jack/Projects/Crypto_50877_Group2', 'file': '/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp', 'line': '20'}
+
+clang-O0-hydrogen-mac-word-1: source-level final authentication success/failure decision
+exit=99, contexts=1, occurrences=1
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x4002CC6 hydro_secretbox_decrypt secretbox.h:231
+  0x4001378 main /tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp:21
+  0x4001346 main /tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp:20
+  Origin: {'ip': '0x4001346', 'obj': '/tmp/memcheck-diagnostics-520kyf0a/clang-O0-mac-word-probe', 'fn': 'main', 'dir': '/home/jack/Projects/Crypto_50877_Group2', 'file': '/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp', 'line': '20'}
+
+clang-O0-hydrogen-mac-word-2: source-level final authentication success/failure decision
+exit=99, contexts=1, occurrences=1
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x4002CC6 hydro_secretbox_decrypt secretbox.h:231
+  0x4001378 main /tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp:21
+  0x4001346 main /tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp:20
+  Origin: {'ip': '0x4001346', 'obj': '/tmp/memcheck-diagnostics-520kyf0a/clang-O0-mac-word-probe', 'fn': 'main', 'dir': '/home/jack/Projects/Crypto_50877_Group2', 'file': '/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp', 'line': '20'}
+
+clang-O0-hydrogen-mac-word-3: source-level final authentication success/failure decision
+exit=99, contexts=1, occurrences=1
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x4002CC6 hydro_secretbox_decrypt secretbox.h:231
+  0x4001378 main /tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp:21
+  0x4001346 main /tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp:20
+  Origin: {'ip': '0x4001346', 'obj': '/tmp/memcheck-diagnostics-520kyf0a/clang-O0-mac-word-probe', 'fn': 'main', 'dir': '/home/jack/Projects/Crypto_50877_Group2', 'file': '/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp', 'line': '20'}
+
+clang-O1-hydrogen-key-only: source-level final authentication success/failure decision
+exit=99, contexts=1, occurrences=1
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x40062C7 hydro_secretbox_decrypt secretbox.h:231
+  0x400141A valgrind_phase(unsigned char*) /tmp/memcheck-diagnostics-520kyf0a/clang-O1-hydrogen-key-only.cpp:51
+  0x40015D0 main /tmp/memcheck-diagnostics-520kyf0a/clang-O1-hydrogen-key-only.cpp:90
+  0x40013F0 valgrind_phase(unsigned char*) /tmp/memcheck-diagnostics-520kyf0a/clang-O1-hydrogen-key-only.cpp:48
+  0x40015D0 main /tmp/memcheck-diagnostics-520kyf0a/clang-O1-hydrogen-key-only.cpp:90
+  Origin: {'ip': '0x40013F0', 'obj': '/tmp/memcheck-diagnostics-520kyf0a/clang-O1-hydrogen-key-only', 'fn': 'valgrind_phase(unsigned char*)', 'dir': '/home/jack/Projects/Crypto_50877_Group2', 'file': '/tmp/memcheck-diagnostics-520kyf0a/clang-O1-hydrogen-key-only.cpp', 'line': '48'}
+
+clang-O1-hydrogen-encryption-only-taint: encryption-tainted path: no reports; decryption key explicitly defined
+exit=0, contexts=0, occurrences=0
+
+clang-O1-monocypher-encryption-only-taint: encryption-tainted path: no reports; decryption key explicitly defined
+exit=0, contexts=0, occurrences=0
+
+clang-O1-hydrogen-mac-word--1: source-level final authentication success/failure decision
+exit=99, contexts=1, occurrences=1
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x4006177 hydro_secretbox_decrypt secretbox.h:231
+  0x4001330 main /tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp:21
+  0x4001303 main /tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp:20
+  Origin: {'ip': '0x4001303', 'obj': '/tmp/memcheck-diagnostics-520kyf0a/clang-O1-mac-word-probe', 'fn': 'main', 'dir': '/home/jack/Projects/Crypto_50877_Group2', 'file': '/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp', 'line': '20'}
+
+clang-O1-hydrogen-mac-word-0: source-level final authentication success/failure decision
+exit=99, contexts=1, occurrences=1
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x4006177 hydro_secretbox_decrypt secretbox.h:231
+  0x4001330 main /tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp:21
+  0x4001303 main /tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp:20
+  Origin: {'ip': '0x4001303', 'obj': '/tmp/memcheck-diagnostics-520kyf0a/clang-O1-mac-word-probe', 'fn': 'main', 'dir': '/home/jack/Projects/Crypto_50877_Group2', 'file': '/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp', 'line': '20'}
+
+clang-O1-hydrogen-mac-word-1: source-level final authentication success/failure decision
+exit=99, contexts=1, occurrences=1
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x4006177 hydro_secretbox_decrypt secretbox.h:231
+  0x4001330 main /tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp:21
+  0x4001303 main /tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp:20
+  Origin: {'ip': '0x4001303', 'obj': '/tmp/memcheck-diagnostics-520kyf0a/clang-O1-mac-word-probe', 'fn': 'main', 'dir': '/home/jack/Projects/Crypto_50877_Group2', 'file': '/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp', 'line': '20'}
+
+clang-O1-hydrogen-mac-word-2: source-level final authentication success/failure decision
+exit=99, contexts=1, occurrences=1
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x4006177 hydro_secretbox_decrypt secretbox.h:231
+  0x4001330 main /tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp:21
+  0x4001303 main /tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp:20
+  Origin: {'ip': '0x4001303', 'obj': '/tmp/memcheck-diagnostics-520kyf0a/clang-O1-mac-word-probe', 'fn': 'main', 'dir': '/home/jack/Projects/Crypto_50877_Group2', 'file': '/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp', 'line': '20'}
+
+clang-O1-hydrogen-mac-word-3: source-level final authentication success/failure decision
+exit=99, contexts=1, occurrences=1
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x4006177 hydro_secretbox_decrypt secretbox.h:231
+  0x4001330 main /tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp:21
+  0x4001303 main /tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp:20
+  Origin: {'ip': '0x4001303', 'obj': '/tmp/memcheck-diagnostics-520kyf0a/clang-O1-mac-word-probe', 'fn': 'main', 'dir': '/home/jack/Projects/Crypto_50877_Group2', 'file': '/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp', 'line': '20'}
+
+clang-O2-hydrogen-key-only: compiler-introduced per-word authentication short-circuit; potential decryption timing leak
+exit=99, contexts=4, occurrences=4
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x4006BB8 hydro_secretbox_decrypt secretbox.h:231
+  0x400141A valgrind_phase(unsigned char*) /tmp/memcheck-diagnostics-520kyf0a/clang-O2-hydrogen-key-only.cpp:51
+  0x40015D0 main /tmp/memcheck-diagnostics-520kyf0a/clang-O2-hydrogen-key-only.cpp:90
+  0x40013F0 valgrind_phase(unsigned char*) /tmp/memcheck-diagnostics-520kyf0a/clang-O2-hydrogen-key-only.cpp:48
+  0x40015D0 main /tmp/memcheck-diagnostics-520kyf0a/clang-O2-hydrogen-key-only.cpp:90
+  Origin: {'ip': '0x40013F0', 'obj': '/tmp/memcheck-diagnostics-520kyf0a/clang-O2-hydrogen-key-only', 'fn': 'valgrind_phase(unsigned char*)', 'dir': '/home/jack/Projects/Crypto_50877_Group2', 'file': '/tmp/memcheck-diagnostics-520kyf0a/clang-O2-hydrogen-key-only.cpp', 'line': '48'}
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x4006BBE hydro_secretbox_decrypt secretbox.h:231
+  0x400141A valgrind_phase(unsigned char*) /tmp/memcheck-diagnostics-520kyf0a/clang-O2-hydrogen-key-only.cpp:51
+  0x40015D0 main /tmp/memcheck-diagnostics-520kyf0a/clang-O2-hydrogen-key-only.cpp:90
+  0x40013F0 valgrind_phase(unsigned char*) /tmp/memcheck-diagnostics-520kyf0a/clang-O2-hydrogen-key-only.cpp:48
+  0x40015D0 main /tmp/memcheck-diagnostics-520kyf0a/clang-O2-hydrogen-key-only.cpp:90
+  Origin: {'ip': '0x40013F0', 'obj': '/tmp/memcheck-diagnostics-520kyf0a/clang-O2-hydrogen-key-only', 'fn': 'valgrind_phase(unsigned char*)', 'dir': '/home/jack/Projects/Crypto_50877_Group2', 'file': '/tmp/memcheck-diagnostics-520kyf0a/clang-O2-hydrogen-key-only.cpp', 'line': '48'}
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x4006BC4 hydro_secretbox_decrypt secretbox.h:231
+  0x400141A valgrind_phase(unsigned char*) /tmp/memcheck-diagnostics-520kyf0a/clang-O2-hydrogen-key-only.cpp:51
+  0x40015D0 main /tmp/memcheck-diagnostics-520kyf0a/clang-O2-hydrogen-key-only.cpp:90
+  0x40013F0 valgrind_phase(unsigned char*) /tmp/memcheck-diagnostics-520kyf0a/clang-O2-hydrogen-key-only.cpp:48
+  0x40015D0 main /tmp/memcheck-diagnostics-520kyf0a/clang-O2-hydrogen-key-only.cpp:90
+  Origin: {'ip': '0x40013F0', 'obj': '/tmp/memcheck-diagnostics-520kyf0a/clang-O2-hydrogen-key-only', 'fn': 'valgrind_phase(unsigned char*)', 'dir': '/home/jack/Projects/Crypto_50877_Group2', 'file': '/tmp/memcheck-diagnostics-520kyf0a/clang-O2-hydrogen-key-only.cpp', 'line': '48'}
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x4006BCC hydro_secretbox_decrypt secretbox.h:231
+  0x400141A valgrind_phase(unsigned char*) /tmp/memcheck-diagnostics-520kyf0a/clang-O2-hydrogen-key-only.cpp:51
+  0x40015D0 main /tmp/memcheck-diagnostics-520kyf0a/clang-O2-hydrogen-key-only.cpp:90
+  0x40013F0 valgrind_phase(unsigned char*) /tmp/memcheck-diagnostics-520kyf0a/clang-O2-hydrogen-key-only.cpp:48
+  0x40015D0 main /tmp/memcheck-diagnostics-520kyf0a/clang-O2-hydrogen-key-only.cpp:90
+  Origin: {'ip': '0x40013F0', 'obj': '/tmp/memcheck-diagnostics-520kyf0a/clang-O2-hydrogen-key-only', 'fn': 'valgrind_phase(unsigned char*)', 'dir': '/home/jack/Projects/Crypto_50877_Group2', 'file': '/tmp/memcheck-diagnostics-520kyf0a/clang-O2-hydrogen-key-only.cpp', 'line': '48'}
+
+clang-O2-hydrogen-encryption-only-taint: encryption-tainted path: no reports; decryption key explicitly defined
+exit=0, contexts=0, occurrences=0
+
+clang-O2-monocypher-encryption-only-taint: encryption-tainted path: no reports; decryption key explicitly defined
+exit=0, contexts=0, occurrences=0
+
+clang-O2-hydrogen-mac-word--1: compiler-introduced per-word authentication short-circuit; potential decryption timing leak
+exit=99, contexts=4, occurrences=4
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x4006A48 hydro_secretbox_decrypt secretbox.h:231
+  0x400132E main /tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp:21
+  0x4001303 main /tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp:20
+  Origin: {'ip': '0x4001303', 'obj': '/tmp/memcheck-diagnostics-520kyf0a/clang-O2-mac-word-probe', 'fn': 'main', 'dir': '/home/jack/Projects/Crypto_50877_Group2', 'file': '/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp', 'line': '20'}
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x4006A4E hydro_secretbox_decrypt secretbox.h:231
+  0x400132E main /tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp:21
+  0x4001303 main /tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp:20
+  Origin: {'ip': '0x4001303', 'obj': '/tmp/memcheck-diagnostics-520kyf0a/clang-O2-mac-word-probe', 'fn': 'main', 'dir': '/home/jack/Projects/Crypto_50877_Group2', 'file': '/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp', 'line': '20'}
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x4006A54 hydro_secretbox_decrypt secretbox.h:231
+  0x400132E main /tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp:21
+  0x4001303 main /tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp:20
+  Origin: {'ip': '0x4001303', 'obj': '/tmp/memcheck-diagnostics-520kyf0a/clang-O2-mac-word-probe', 'fn': 'main', 'dir': '/home/jack/Projects/Crypto_50877_Group2', 'file': '/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp', 'line': '20'}
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x4006A5C hydro_secretbox_decrypt secretbox.h:231
+  0x400132E main /tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp:21
+  0x4001303 main /tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp:20
+  Origin: {'ip': '0x4001303', 'obj': '/tmp/memcheck-diagnostics-520kyf0a/clang-O2-mac-word-probe', 'fn': 'main', 'dir': '/home/jack/Projects/Crypto_50877_Group2', 'file': '/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp', 'line': '20'}
+
+clang-O2-hydrogen-mac-word-0: compiler-introduced per-word authentication short-circuit; potential decryption timing leak
+exit=99, contexts=1, occurrences=1
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x4006A48 hydro_secretbox_decrypt secretbox.h:231
+  0x400132E main /tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp:21
+  0x4001303 main /tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp:20
+  Origin: {'ip': '0x4001303', 'obj': '/tmp/memcheck-diagnostics-520kyf0a/clang-O2-mac-word-probe', 'fn': 'main', 'dir': '/home/jack/Projects/Crypto_50877_Group2', 'file': '/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp', 'line': '20'}
+
+clang-O2-hydrogen-mac-word-1: compiler-introduced per-word authentication short-circuit; potential decryption timing leak
+exit=99, contexts=2, occurrences=2
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x4006A48 hydro_secretbox_decrypt secretbox.h:231
+  0x400132E main /tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp:21
+  0x4001303 main /tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp:20
+  Origin: {'ip': '0x4001303', 'obj': '/tmp/memcheck-diagnostics-520kyf0a/clang-O2-mac-word-probe', 'fn': 'main', 'dir': '/home/jack/Projects/Crypto_50877_Group2', 'file': '/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp', 'line': '20'}
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x4006A4E hydro_secretbox_decrypt secretbox.h:231
+  0x400132E main /tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp:21
+  0x4001303 main /tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp:20
+  Origin: {'ip': '0x4001303', 'obj': '/tmp/memcheck-diagnostics-520kyf0a/clang-O2-mac-word-probe', 'fn': 'main', 'dir': '/home/jack/Projects/Crypto_50877_Group2', 'file': '/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp', 'line': '20'}
+
+clang-O2-hydrogen-mac-word-2: compiler-introduced per-word authentication short-circuit; potential decryption timing leak
+exit=99, contexts=3, occurrences=3
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x4006A48 hydro_secretbox_decrypt secretbox.h:231
+  0x400132E main /tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp:21
+  0x4001303 main /tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp:20
+  Origin: {'ip': '0x4001303', 'obj': '/tmp/memcheck-diagnostics-520kyf0a/clang-O2-mac-word-probe', 'fn': 'main', 'dir': '/home/jack/Projects/Crypto_50877_Group2', 'file': '/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp', 'line': '20'}
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x4006A4E hydro_secretbox_decrypt secretbox.h:231
+  0x400132E main /tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp:21
+  0x4001303 main /tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp:20
+  Origin: {'ip': '0x4001303', 'obj': '/tmp/memcheck-diagnostics-520kyf0a/clang-O2-mac-word-probe', 'fn': 'main', 'dir': '/home/jack/Projects/Crypto_50877_Group2', 'file': '/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp', 'line': '20'}
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x4006A54 hydro_secretbox_decrypt secretbox.h:231
+  0x400132E main /tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp:21
+  0x4001303 main /tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp:20
+  Origin: {'ip': '0x4001303', 'obj': '/tmp/memcheck-diagnostics-520kyf0a/clang-O2-mac-word-probe', 'fn': 'main', 'dir': '/home/jack/Projects/Crypto_50877_Group2', 'file': '/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp', 'line': '20'}
+
+clang-O2-hydrogen-mac-word-3: compiler-introduced per-word authentication short-circuit; potential decryption timing leak
+exit=99, contexts=4, occurrences=4
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x4006A48 hydro_secretbox_decrypt secretbox.h:231
+  0x400132E main /tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp:21
+  0x4001303 main /tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp:20
+  Origin: {'ip': '0x4001303', 'obj': '/tmp/memcheck-diagnostics-520kyf0a/clang-O2-mac-word-probe', 'fn': 'main', 'dir': '/home/jack/Projects/Crypto_50877_Group2', 'file': '/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp', 'line': '20'}
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x4006A4E hydro_secretbox_decrypt secretbox.h:231
+  0x400132E main /tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp:21
+  0x4001303 main /tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp:20
+  Origin: {'ip': '0x4001303', 'obj': '/tmp/memcheck-diagnostics-520kyf0a/clang-O2-mac-word-probe', 'fn': 'main', 'dir': '/home/jack/Projects/Crypto_50877_Group2', 'file': '/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp', 'line': '20'}
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x4006A54 hydro_secretbox_decrypt secretbox.h:231
+  0x400132E main /tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp:21
+  0x4001303 main /tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp:20
+  Origin: {'ip': '0x4001303', 'obj': '/tmp/memcheck-diagnostics-520kyf0a/clang-O2-mac-word-probe', 'fn': 'main', 'dir': '/home/jack/Projects/Crypto_50877_Group2', 'file': '/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp', 'line': '20'}
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x4006A5C hydro_secretbox_decrypt secretbox.h:231
+  0x400132E main /tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp:21
+  0x4001303 main /tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp:20
+  Origin: {'ip': '0x4001303', 'obj': '/tmp/memcheck-diagnostics-520kyf0a/clang-O2-mac-word-probe', 'fn': 'main', 'dir': '/home/jack/Projects/Crypto_50877_Group2', 'file': '/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp', 'line': '20'}
+
+clang-O3-hydrogen-key-only: compiler-introduced per-word authentication short-circuit; potential decryption timing leak
+exit=99, contexts=4, occurrences=4
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x4006EC8 hydro_secretbox_decrypt secretbox.h:231
+  0x400141A valgrind_phase(unsigned char*) /tmp/memcheck-diagnostics-520kyf0a/clang-O3-hydrogen-key-only.cpp:51
+  0x40015D0 main /tmp/memcheck-diagnostics-520kyf0a/clang-O3-hydrogen-key-only.cpp:90
+  0x40013F0 valgrind_phase(unsigned char*) /tmp/memcheck-diagnostics-520kyf0a/clang-O3-hydrogen-key-only.cpp:48
+  0x40015D0 main /tmp/memcheck-diagnostics-520kyf0a/clang-O3-hydrogen-key-only.cpp:90
+  Origin: {'ip': '0x40013F0', 'obj': '/tmp/memcheck-diagnostics-520kyf0a/clang-O3-hydrogen-key-only', 'fn': 'valgrind_phase(unsigned char*)', 'dir': '/home/jack/Projects/Crypto_50877_Group2', 'file': '/tmp/memcheck-diagnostics-520kyf0a/clang-O3-hydrogen-key-only.cpp', 'line': '48'}
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x4006ECE hydro_secretbox_decrypt secretbox.h:231
+  0x400141A valgrind_phase(unsigned char*) /tmp/memcheck-diagnostics-520kyf0a/clang-O3-hydrogen-key-only.cpp:51
+  0x40015D0 main /tmp/memcheck-diagnostics-520kyf0a/clang-O3-hydrogen-key-only.cpp:90
+  0x40013F0 valgrind_phase(unsigned char*) /tmp/memcheck-diagnostics-520kyf0a/clang-O3-hydrogen-key-only.cpp:48
+  0x40015D0 main /tmp/memcheck-diagnostics-520kyf0a/clang-O3-hydrogen-key-only.cpp:90
+  Origin: {'ip': '0x40013F0', 'obj': '/tmp/memcheck-diagnostics-520kyf0a/clang-O3-hydrogen-key-only', 'fn': 'valgrind_phase(unsigned char*)', 'dir': '/home/jack/Projects/Crypto_50877_Group2', 'file': '/tmp/memcheck-diagnostics-520kyf0a/clang-O3-hydrogen-key-only.cpp', 'line': '48'}
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x4006ED4 hydro_secretbox_decrypt secretbox.h:231
+  0x400141A valgrind_phase(unsigned char*) /tmp/memcheck-diagnostics-520kyf0a/clang-O3-hydrogen-key-only.cpp:51
+  0x40015D0 main /tmp/memcheck-diagnostics-520kyf0a/clang-O3-hydrogen-key-only.cpp:90
+  0x40013F0 valgrind_phase(unsigned char*) /tmp/memcheck-diagnostics-520kyf0a/clang-O3-hydrogen-key-only.cpp:48
+  0x40015D0 main /tmp/memcheck-diagnostics-520kyf0a/clang-O3-hydrogen-key-only.cpp:90
+  Origin: {'ip': '0x40013F0', 'obj': '/tmp/memcheck-diagnostics-520kyf0a/clang-O3-hydrogen-key-only', 'fn': 'valgrind_phase(unsigned char*)', 'dir': '/home/jack/Projects/Crypto_50877_Group2', 'file': '/tmp/memcheck-diagnostics-520kyf0a/clang-O3-hydrogen-key-only.cpp', 'line': '48'}
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x4006EDC hydro_secretbox_decrypt secretbox.h:231
+  0x400141A valgrind_phase(unsigned char*) /tmp/memcheck-diagnostics-520kyf0a/clang-O3-hydrogen-key-only.cpp:51
+  0x40015D0 main /tmp/memcheck-diagnostics-520kyf0a/clang-O3-hydrogen-key-only.cpp:90
+  0x40013F0 valgrind_phase(unsigned char*) /tmp/memcheck-diagnostics-520kyf0a/clang-O3-hydrogen-key-only.cpp:48
+  0x40015D0 main /tmp/memcheck-diagnostics-520kyf0a/clang-O3-hydrogen-key-only.cpp:90
+  Origin: {'ip': '0x40013F0', 'obj': '/tmp/memcheck-diagnostics-520kyf0a/clang-O3-hydrogen-key-only', 'fn': 'valgrind_phase(unsigned char*)', 'dir': '/home/jack/Projects/Crypto_50877_Group2', 'file': '/tmp/memcheck-diagnostics-520kyf0a/clang-O3-hydrogen-key-only.cpp', 'line': '48'}
+
+clang-O3-hydrogen-encryption-only-taint: encryption-tainted path: no reports; decryption key explicitly defined
+exit=0, contexts=0, occurrences=0
+
+clang-O3-monocypher-encryption-only-taint: encryption-tainted path: no reports; decryption key explicitly defined
+exit=0, contexts=0, occurrences=0
+
+clang-O3-hydrogen-mac-word--1: compiler-introduced per-word authentication short-circuit; potential decryption timing leak
+exit=99, contexts=4, occurrences=4
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x4006D48 hydro_secretbox_decrypt secretbox.h:231
+  0x400132E main /tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp:21
+  0x4001303 main /tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp:20
+  Origin: {'ip': '0x4001303', 'obj': '/tmp/memcheck-diagnostics-520kyf0a/clang-O3-mac-word-probe', 'fn': 'main', 'dir': '/home/jack/Projects/Crypto_50877_Group2', 'file': '/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp', 'line': '20'}
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x4006D4E hydro_secretbox_decrypt secretbox.h:231
+  0x400132E main /tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp:21
+  0x4001303 main /tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp:20
+  Origin: {'ip': '0x4001303', 'obj': '/tmp/memcheck-diagnostics-520kyf0a/clang-O3-mac-word-probe', 'fn': 'main', 'dir': '/home/jack/Projects/Crypto_50877_Group2', 'file': '/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp', 'line': '20'}
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x4006D54 hydro_secretbox_decrypt secretbox.h:231
+  0x400132E main /tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp:21
+  0x4001303 main /tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp:20
+  Origin: {'ip': '0x4001303', 'obj': '/tmp/memcheck-diagnostics-520kyf0a/clang-O3-mac-word-probe', 'fn': 'main', 'dir': '/home/jack/Projects/Crypto_50877_Group2', 'file': '/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp', 'line': '20'}
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x4006D5C hydro_secretbox_decrypt secretbox.h:231
+  0x400132E main /tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp:21
+  0x4001303 main /tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp:20
+  Origin: {'ip': '0x4001303', 'obj': '/tmp/memcheck-diagnostics-520kyf0a/clang-O3-mac-word-probe', 'fn': 'main', 'dir': '/home/jack/Projects/Crypto_50877_Group2', 'file': '/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp', 'line': '20'}
+
+clang-O3-hydrogen-mac-word-0: compiler-introduced per-word authentication short-circuit; potential decryption timing leak
+exit=99, contexts=1, occurrences=1
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x4006D48 hydro_secretbox_decrypt secretbox.h:231
+  0x400132E main /tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp:21
+  0x4001303 main /tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp:20
+  Origin: {'ip': '0x4001303', 'obj': '/tmp/memcheck-diagnostics-520kyf0a/clang-O3-mac-word-probe', 'fn': 'main', 'dir': '/home/jack/Projects/Crypto_50877_Group2', 'file': '/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp', 'line': '20'}
+
+clang-O3-hydrogen-mac-word-1: compiler-introduced per-word authentication short-circuit; potential decryption timing leak
+exit=99, contexts=2, occurrences=2
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x4006D48 hydro_secretbox_decrypt secretbox.h:231
+  0x400132E main /tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp:21
+  0x4001303 main /tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp:20
+  Origin: {'ip': '0x4001303', 'obj': '/tmp/memcheck-diagnostics-520kyf0a/clang-O3-mac-word-probe', 'fn': 'main', 'dir': '/home/jack/Projects/Crypto_50877_Group2', 'file': '/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp', 'line': '20'}
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x4006D4E hydro_secretbox_decrypt secretbox.h:231
+  0x400132E main /tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp:21
+  0x4001303 main /tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp:20
+  Origin: {'ip': '0x4001303', 'obj': '/tmp/memcheck-diagnostics-520kyf0a/clang-O3-mac-word-probe', 'fn': 'main', 'dir': '/home/jack/Projects/Crypto_50877_Group2', 'file': '/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp', 'line': '20'}
+
+clang-O3-hydrogen-mac-word-2: compiler-introduced per-word authentication short-circuit; potential decryption timing leak
+exit=99, contexts=3, occurrences=3
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x4006D48 hydro_secretbox_decrypt secretbox.h:231
+  0x400132E main /tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp:21
+  0x4001303 main /tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp:20
+  Origin: {'ip': '0x4001303', 'obj': '/tmp/memcheck-diagnostics-520kyf0a/clang-O3-mac-word-probe', 'fn': 'main', 'dir': '/home/jack/Projects/Crypto_50877_Group2', 'file': '/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp', 'line': '20'}
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x4006D4E hydro_secretbox_decrypt secretbox.h:231
+  0x400132E main /tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp:21
+  0x4001303 main /tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp:20
+  Origin: {'ip': '0x4001303', 'obj': '/tmp/memcheck-diagnostics-520kyf0a/clang-O3-mac-word-probe', 'fn': 'main', 'dir': '/home/jack/Projects/Crypto_50877_Group2', 'file': '/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp', 'line': '20'}
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x4006D54 hydro_secretbox_decrypt secretbox.h:231
+  0x400132E main /tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp:21
+  0x4001303 main /tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp:20
+  Origin: {'ip': '0x4001303', 'obj': '/tmp/memcheck-diagnostics-520kyf0a/clang-O3-mac-word-probe', 'fn': 'main', 'dir': '/home/jack/Projects/Crypto_50877_Group2', 'file': '/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp', 'line': '20'}
+
+clang-O3-hydrogen-mac-word-3: compiler-introduced per-word authentication short-circuit; potential decryption timing leak
+exit=99, contexts=4, occurrences=4
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x4006D48 hydro_secretbox_decrypt secretbox.h:231
+  0x400132E main /tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp:21
+  0x4001303 main /tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp:20
+  Origin: {'ip': '0x4001303', 'obj': '/tmp/memcheck-diagnostics-520kyf0a/clang-O3-mac-word-probe', 'fn': 'main', 'dir': '/home/jack/Projects/Crypto_50877_Group2', 'file': '/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp', 'line': '20'}
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x4006D4E hydro_secretbox_decrypt secretbox.h:231
+  0x400132E main /tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp:21
+  0x4001303 main /tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp:20
+  Origin: {'ip': '0x4001303', 'obj': '/tmp/memcheck-diagnostics-520kyf0a/clang-O3-mac-word-probe', 'fn': 'main', 'dir': '/home/jack/Projects/Crypto_50877_Group2', 'file': '/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp', 'line': '20'}
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x4006D54 hydro_secretbox_decrypt secretbox.h:231
+  0x400132E main /tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp:21
+  0x4001303 main /tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp:20
+  Origin: {'ip': '0x4001303', 'obj': '/tmp/memcheck-diagnostics-520kyf0a/clang-O3-mac-word-probe', 'fn': 'main', 'dir': '/home/jack/Projects/Crypto_50877_Group2', 'file': '/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp', 'line': '20'}
+UninitCondition: Conditional jump or move depends on uninitialised value(s)
+  0x4006D5C hydro_secretbox_decrypt secretbox.h:231
+  0x400132E main /tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp:21
+  0x4001303 main /tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp:20
+  Origin: {'ip': '0x4001303', 'obj': '/tmp/memcheck-diagnostics-520kyf0a/clang-O3-mac-word-probe', 'fn': 'main', 'dir': '/home/jack/Projects/Crypto_50877_Group2', 'file': '/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp', 'line': '20'}

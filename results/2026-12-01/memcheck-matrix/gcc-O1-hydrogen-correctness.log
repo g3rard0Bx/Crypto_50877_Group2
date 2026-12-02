@@ -1,0 +1,5 @@
+$ valgrind --tool=memcheck --track-origins=yes --num-callers=20 --error-exitcode=99 --leak-check=full --show-leak-kinds=all --xml=yes --xml-file=/home/jack/Projects/Crypto_50877_Group2/logs/memcheck-matrix-20261201/gcc-O1-hydrogen-correctness.xml build/gcc-16.2.0/x86_64-pc-linux-gnu/O1/correctness-hydrogen
+Started UTC: 2026-12-02T01:34:14.217783+00:00
+Libhydrogen encryption/decryption succeeded.
+
+Exit: 0

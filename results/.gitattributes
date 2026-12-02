@@ -1,3 +1,4 @@
 # Preserve imported experimental evidence byte-for-byte, including tool output
 # whitespace and CSV line endings, rather than treating it as source formatting.
 2026-12-01/libhydrogen-pilot1/** -text -whitespace
+2026-12-01/memcheck-matrix/** -text -whitespace

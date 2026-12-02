@@ -1,0 +1,4 @@
+$ /home/jack/opt/gcc-16.2.0/bin/g++ -O3 -g -Wall -Wextra -Ithird_party/libhydrogen -Ithird_party/monocypher -Isupport /tmp/memcheck-diagnostics-520kyf0a/gcc-O3-monocypher-encryption-only-taint.cpp build/gcc-16.2.0/x86_64-pc-linux-gnu/O3/third_party/monocypher/monocypher.o -lm -o /tmp/memcheck-diagnostics-520kyf0a/gcc-O3-monocypher-encryption-only-taint
+Started UTC: 2026-12-02T01:36:30.624839+00:00
+
+Exit: 0

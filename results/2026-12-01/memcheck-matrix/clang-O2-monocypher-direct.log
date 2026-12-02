@@ -1,0 +1,5 @@
+$ build/clang-23.1.0/x86_64-unknown-linux-gnu/O2/memcheck-monocypher
+Started UTC: 2026-12-02T01:34:34.862806+00:00
+Monocypher encryption/decryption succeeded.
+
+Exit: 0

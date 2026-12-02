@@ -1,0 +1,4 @@
+$ /home/jack/opt/gcc-16.2.0/bin/g++ -O1 -g -Wall -Wextra -Ithird_party/libhydrogen /tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp build/gcc-16.2.0/x86_64-pc-linux-gnu/O1/third_party/libhydrogen/hydrogen.o -o /tmp/memcheck-diagnostics-520kyf0a/gcc-O1-mac-word-probe
+Started UTC: 2026-12-02T01:36:21.544182+00:00
+
+Exit: 0

@@ -1,0 +1,5 @@
+$ build/gcc-16.2.0/x86_64-pc-linux-gnu/O0/memcheck-monocypher
+Started UTC: 2026-12-02T01:34:11.047608+00:00
+Monocypher encryption/decryption succeeded.
+
+Exit: 0

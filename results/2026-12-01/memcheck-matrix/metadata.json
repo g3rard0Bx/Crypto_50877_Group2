@@ -1,0 +1,320 @@
+{
+  "created_utc": "2026-12-02T01:34:09.323503+00:00",
+  "commit": "0b6414da616bbc352eb40a80271c43de8fc62791",
+  "branch": "jack-dev",
+  "initial_status": " M .gitignore\n?? scripts/log-run.sh\n",
+  "environment": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+  "valgrind": "valgrind-3.26.0",
+  "scope": "Both maintained public library Memcheck harnesses; O0/O1/O3 plus fresh O2 baseline; controls and ordinary correctness separate",
+  "annotations": {
+    "hydrogen": "Encryption key and 5-byte plaintext secret; ciphertext declassified; decryption key secret",
+    "monocypher": "32-byte key secret during encryption/decryption; public 12-byte plaintext, nonce, ciphertext and supplied tag; returned status declassified after call"
+  },
+  "inputs": "Existing maintained valid round-trip paths; no new negative authentication cases or message lengths",
+  "flags": "-g -Wall -Wextra -O<level>; separate C/C++; no LTO",
+  "compilers": {
+    "gcc": {
+      "cc": "/home/jack/opt/gcc-16.2.0/bin/gcc",
+      "cxx": "/home/jack/opt/gcc-16.2.0/bin/g++",
+      "cc_version": "gcc (GCC) 16.2.0\nCopyright (C) 2026 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.\n\n",
+      "cxx_version": "g++ (GCC) 16.2.0\nCopyright (C) 2026 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.\n\n"
+    },
+    "clang": {
+      "cc": "/home/jack/opt/llvm-23.1.0/bin/clang",
+      "cxx": "/home/jack/opt/llvm-23.1.0/bin/clang++",
+      "cc_version": "clang version 23.1.0 (https://github.com/llvm/llvm-project.git ea7d852a70e8bdfaf601d6626a760f9771b2c4b4)\nTarget: x86_64-unknown-linux-gnu\nThread model: posix\nInstalledDir: /home/jack/opt/llvm-23.1.0/bin\n",
+      "cxx_version": "clang version 23.1.0 (https://github.com/llvm/llvm-project.git ea7d852a70e8bdfaf601d6626a760f9771b2c4b4)\nTarget: x86_64-unknown-linux-gnu\nThread model: posix\nInstalledDir: /home/jack/opt/llvm-23.1.0/bin\n"
+    }
+  },
+  "configurations": {
+    "gcc-O0": {
+      "bindir": "build/gcc-16.2.0/x86_64-pc-linux-gnu/O0",
+      "args": [
+        "make",
+        "CC=/home/jack/opt/gcc-16.2.0/bin/gcc",
+        "CXX=/home/jack/opt/gcc-16.2.0/bin/g++",
+        "OPT=O0",
+        "CFLAGS=-g -Wall -Wextra",
+        "CXXFLAGS=-g -Wall -Wextra",
+        "LDFLAGS=",
+        "LDLIBS="
+      ],
+      "flags": "/home/jack/opt/gcc-16.2.0/bin/gcc\n/home/jack/opt/gcc-16.2.0/bin/g++\n-Ithird_party/libhydrogen -Ithird_party/monocypher -Ithird_party/dudect -Icontrols -Isupport\n-g -Wall -Wextra\n-g -Wall -Wextra\nO0\n\n\n",
+      "binaries": {
+        "memcheck-hydrogen": {
+          "path": "build/gcc-16.2.0/x86_64-pc-linux-gnu/O0/memcheck-hydrogen",
+          "sha256": "ed0e35aa98fa77d4945390faa5d5e8b1d71de7ce0c243858f16bf3ae8e2d70a2"
+        },
+        "memcheck-monocypher": {
+          "path": "build/gcc-16.2.0/x86_64-pc-linux-gnu/O0/memcheck-monocypher",
+          "sha256": "33dee2a186cb9f1c5326f681125265c9aa0de6c6677e154703353a76ebc849c1"
+        },
+        "correctness-hydrogen": {
+          "path": "build/gcc-16.2.0/x86_64-pc-linux-gnu/O0/correctness-hydrogen",
+          "sha256": "fb402fd6ed39d3a3c943fe20ff0d677090f6af908af9633b6f7f10d324eda031"
+        },
+        "correctness-monocypher": {
+          "path": "build/gcc-16.2.0/x86_64-pc-linux-gnu/O0/correctness-monocypher",
+          "sha256": "f21e2ef585d29a60c4801cf45790c2b4c2279d97c142da6d90f121c71e1bbec9"
+        },
+        "controls-test": {
+          "path": "build/gcc-16.2.0/x86_64-pc-linux-gnu/O0/controls-test",
+          "sha256": "241638c52ef2900f2b7e27ea4de1ea9e9db07ccb33a9220cdb263ee0b1562de3"
+        }
+      }
+    },
+    "gcc-O1": {
+      "bindir": "build/gcc-16.2.0/x86_64-pc-linux-gnu/O1",
+      "args": [
+        "make",
+        "CC=/home/jack/opt/gcc-16.2.0/bin/gcc",
+        "CXX=/home/jack/opt/gcc-16.2.0/bin/g++",
+        "OPT=O1",
+        "CFLAGS=-g -Wall -Wextra",
+        "CXXFLAGS=-g -Wall -Wextra",
+        "LDFLAGS=",
+        "LDLIBS="
+      ],
+      "flags": "/home/jack/opt/gcc-16.2.0/bin/gcc\n/home/jack/opt/gcc-16.2.0/bin/g++\n-Ithird_party/libhydrogen -Ithird_party/monocypher -Ithird_party/dudect -Icontrols -Isupport\n-g -Wall -Wextra\n-g -Wall -Wextra\nO1\n\n\n",
+      "binaries": {
+        "memcheck-hydrogen": {
+          "path": "build/gcc-16.2.0/x86_64-pc-linux-gnu/O1/memcheck-hydrogen",
+          "sha256": "83bb1013b1042fcdf3993afda419f839505ed68e523920a39a4e9069cf2a06b0"
+        },
+        "memcheck-monocypher": {
+          "path": "build/gcc-16.2.0/x86_64-pc-linux-gnu/O1/memcheck-monocypher",
+          "sha256": "fef8abfe2b02b8ef6ed2e31c1c35c3ac0714fb089c0a71201c12621ae696e09f"
+        },
+        "correctness-hydrogen": {
+          "path": "build/gcc-16.2.0/x86_64-pc-linux-gnu/O1/correctness-hydrogen",
+          "sha256": "b95f895b6e6311c4b744f7deb81bfce02bad15ccdd6a54124f15a7b627246c98"
+        },
+        "correctness-monocypher": {
+          "path": "build/gcc-16.2.0/x86_64-pc-linux-gnu/O1/correctness-monocypher",
+          "sha256": "8dab4ce2ad163c258a94a09bd3955b359c26deea2d6ffd6d1cb40e8eb87b4dfe"
+        },
+        "controls-test": {
+          "path": "build/gcc-16.2.0/x86_64-pc-linux-gnu/O1/controls-test",
+          "sha256": "19c3659ccda2dba6a478b279d470ab6f0d4542a1ad9c8a1d1934358f74efa5d6"
+        }
+      }
+    },
+    "gcc-O2": {
+      "bindir": "build/gcc-16.2.0/x86_64-pc-linux-gnu/O2",
+      "args": [
+        "make",
+        "CC=/home/jack/opt/gcc-16.2.0/bin/gcc",
+        "CXX=/home/jack/opt/gcc-16.2.0/bin/g++",
+        "OPT=O2",
+        "CFLAGS=-g -Wall -Wextra",
+        "CXXFLAGS=-g -Wall -Wextra",
+        "LDFLAGS=",
+        "LDLIBS="
+      ],
+      "flags": "/home/jack/opt/gcc-16.2.0/bin/gcc\n/home/jack/opt/gcc-16.2.0/bin/g++\n-Ithird_party/libhydrogen -Ithird_party/monocypher -Ithird_party/dudect -Icontrols -Isupport\n-g -Wall -Wextra\n-g -Wall -Wextra\nO2\n\n\n",
+      "binaries": {
+        "memcheck-hydrogen": {
+          "path": "build/gcc-16.2.0/x86_64-pc-linux-gnu/O2/memcheck-hydrogen",
+          "sha256": "f6499cf1de316272d617beb368bf9b2680a4b8fbc665d5919aeed3a742ff8ce1"
+        },
+        "memcheck-monocypher": {
+          "path": "build/gcc-16.2.0/x86_64-pc-linux-gnu/O2/memcheck-monocypher",
+          "sha256": "84b2e1e9dcb36f6bfd843099f9708fa089cfcb2f8965be4221ee62aa5e67d568"
+        },
+        "correctness-hydrogen": {
+          "path": "build/gcc-16.2.0/x86_64-pc-linux-gnu/O2/correctness-hydrogen",
+          "sha256": "a91101d0bdcea8b9397c8da4c2bc5262e60d4b5396d18e410d1d6d74128cb913"
+        },
+        "correctness-monocypher": {
+          "path": "build/gcc-16.2.0/x86_64-pc-linux-gnu/O2/correctness-monocypher",
+          "sha256": "113dcb92c59debb75663e6e7e6656edcdab69b95f9642ffc1b3a97e3a41a3e98"
+        },
+        "controls-test": {
+          "path": "build/gcc-16.2.0/x86_64-pc-linux-gnu/O2/controls-test",
+          "sha256": "7098417c26d7e5af8df42cbd4703bf04d6f1b230ee1272a95f20d9585c8e45c9"
+        }
+      }
+    },
+    "gcc-O3": {
+      "bindir": "build/gcc-16.2.0/x86_64-pc-linux-gnu/O3",
+      "args": [
+        "make",
+        "CC=/home/jack/opt/gcc-16.2.0/bin/gcc",
+        "CXX=/home/jack/opt/gcc-16.2.0/bin/g++",
+        "OPT=O3",
+        "CFLAGS=-g -Wall -Wextra",
+        "CXXFLAGS=-g -Wall -Wextra",
+        "LDFLAGS=",
+        "LDLIBS="
+      ],
+      "flags": "/home/jack/opt/gcc-16.2.0/bin/gcc\n/home/jack/opt/gcc-16.2.0/bin/g++\n-Ithird_party/libhydrogen -Ithird_party/monocypher -Ithird_party/dudect -Icontrols -Isupport\n-g -Wall -Wextra\n-g -Wall -Wextra\nO3\n\n\n",
+      "binaries": {
+        "memcheck-hydrogen": {
+          "path": "build/gcc-16.2.0/x86_64-pc-linux-gnu/O3/memcheck-hydrogen",
+          "sha256": "e78c87fea0603633d385d2fe853ad4db7e2aa467b7c7d742a50c9035d4df6b77"
+        },
+        "memcheck-monocypher": {
+          "path": "build/gcc-16.2.0/x86_64-pc-linux-gnu/O3/memcheck-monocypher",
+          "sha256": "9582c3f69aca34d3552c921bcd7b499a7025ce0b4967cfb1f1ed95df456d9c4f"
+        },
+        "correctness-hydrogen": {
+          "path": "build/gcc-16.2.0/x86_64-pc-linux-gnu/O3/correctness-hydrogen",
+          "sha256": "52585db7b62cade80381db4cf94bb0620803db417c75041e904eeb59fa67b746"
+        },
+        "correctness-monocypher": {
+          "path": "build/gcc-16.2.0/x86_64-pc-linux-gnu/O3/correctness-monocypher",
+          "sha256": "f8924363ec38840a302c407a1b29d706ff003de04cd8873113791be5f15e7325"
+        },
+        "controls-test": {
+          "path": "build/gcc-16.2.0/x86_64-pc-linux-gnu/O3/controls-test",
+          "sha256": "3d39f1c171f5103b4f8d7d260cfa52f1e9f2a8c593087a2b803a1dc472615a8e"
+        }
+      }
+    },
+    "clang-O0": {
+      "bindir": "build/clang-23.1.0/x86_64-unknown-linux-gnu/O0",
+      "args": [
+        "make",
+        "CC=/home/jack/opt/llvm-23.1.0/bin/clang",
+        "CXX=/home/jack/opt/llvm-23.1.0/bin/clang++",
+        "OPT=O0",
+        "CFLAGS=-g -Wall -Wextra",
+        "CXXFLAGS=-g -Wall -Wextra",
+        "LDFLAGS=",
+        "LDLIBS="
+      ],
+      "flags": "/home/jack/opt/llvm-23.1.0/bin/clang\n/home/jack/opt/llvm-23.1.0/bin/clang++\n-Ithird_party/libhydrogen -Ithird_party/monocypher -Ithird_party/dudect -Icontrols -Isupport\n-g -Wall -Wextra\n-g -Wall -Wextra\nO0\n\n\n",
+      "binaries": {
+        "memcheck-hydrogen": {
+          "path": "build/clang-23.1.0/x86_64-unknown-linux-gnu/O0/memcheck-hydrogen",
+          "sha256": "ae3ef11b7a77bb1f013f092ced4861c2ba81b2dd8bea7d85baea78e07c43a7df"
+        },
+        "memcheck-monocypher": {
+          "path": "build/clang-23.1.0/x86_64-unknown-linux-gnu/O0/memcheck-monocypher",
+          "sha256": "92d261589066b44daee1d7750c09de34252359a16d01cf83a83a63af7aac8112"
+        },
+        "correctness-hydrogen": {
+          "path": "build/clang-23.1.0/x86_64-unknown-linux-gnu/O0/correctness-hydrogen",
+          "sha256": "e2c1bda4c4a75f917fe0fc34814b8d242046b808ae865ee058458d61a147a95b"
+        },
+        "correctness-monocypher": {
+          "path": "build/clang-23.1.0/x86_64-unknown-linux-gnu/O0/correctness-monocypher",
+          "sha256": "2ff2b73e96cd7f520a85718a0c9a715de79a4500b98a60202b73755a626b13a9"
+        },
+        "controls-test": {
+          "path": "build/clang-23.1.0/x86_64-unknown-linux-gnu/O0/controls-test",
+          "sha256": "108a4d1c8587176c4ed28d34c79782e7dc8b1d18c0d2f0ee2190897258a80fad"
+        }
+      }
+    },
+    "clang-O1": {
+      "bindir": "build/clang-23.1.0/x86_64-unknown-linux-gnu/O1",
+      "args": [
+        "make",
+        "CC=/home/jack/opt/llvm-23.1.0/bin/clang",
+        "CXX=/home/jack/opt/llvm-23.1.0/bin/clang++",
+        "OPT=O1",
+        "CFLAGS=-g -Wall -Wextra",
+        "CXXFLAGS=-g -Wall -Wextra",
+        "LDFLAGS=",
+        "LDLIBS="
+      ],
+      "flags": "/home/jack/opt/llvm-23.1.0/bin/clang\n/home/jack/opt/llvm-23.1.0/bin/clang++\n-Ithird_party/libhydrogen -Ithird_party/monocypher -Ithird_party/dudect -Icontrols -Isupport\n-g -Wall -Wextra\n-g -Wall -Wextra\nO1\n\n\n",
+      "binaries": {
+        "memcheck-hydrogen": {
+          "path": "build/clang-23.1.0/x86_64-unknown-linux-gnu/O1/memcheck-hydrogen",
+          "sha256": "ee88c52a4e4d7816153432618694d5b1248f66a42480035a2fbc156af76d0961"
+        },
+        "memcheck-monocypher": {
+          "path": "build/clang-23.1.0/x86_64-unknown-linux-gnu/O1/memcheck-monocypher",
+          "sha256": "c0867f6922ebabb8e0bdcbbc0b31a91df6b8ef9d23852e4cc35e9b9e7d90225f"
+        },
+        "correctness-hydrogen": {
+          "path": "build/clang-23.1.0/x86_64-unknown-linux-gnu/O1/correctness-hydrogen",
+          "sha256": "7fa05173129ac343475141608cde07ef96116c0573b779af30efbd9cde5cbb0d"
+        },
+        "correctness-monocypher": {
+          "path": "build/clang-23.1.0/x86_64-unknown-linux-gnu/O1/correctness-monocypher",
+          "sha256": "6f02633ccbaf79d18a4d8fc8bcfce41e2b3a9b207ed689eb6795d41935292a4f"
+        },
+        "controls-test": {
+          "path": "build/clang-23.1.0/x86_64-unknown-linux-gnu/O1/controls-test",
+          "sha256": "7fb7059cbd93d3084049ed499c6c1a1ba839b6e625a7b1b411d3701ad575b4e9"
+        }
+      }
+    },
+    "clang-O2": {
+      "bindir": "build/clang-23.1.0/x86_64-unknown-linux-gnu/O2",
+      "args": [
+        "make",
+        "CC=/home/jack/opt/llvm-23.1.0/bin/clang",
+        "CXX=/home/jack/opt/llvm-23.1.0/bin/clang++",
+        "OPT=O2",
+        "CFLAGS=-g -Wall -Wextra",
+        "CXXFLAGS=-g -Wall -Wextra",
+        "LDFLAGS=",
+        "LDLIBS="
+      ],
+      "flags": "/home/jack/opt/llvm-23.1.0/bin/clang\n/home/jack/opt/llvm-23.1.0/bin/clang++\n-Ithird_party/libhydrogen -Ithird_party/monocypher -Ithird_party/dudect -Icontrols -Isupport\n-g -Wall -Wextra\n-g -Wall -Wextra\nO2\n\n\n",
+      "binaries": {
+        "memcheck-hydrogen": {
+          "path": "build/clang-23.1.0/x86_64-unknown-linux-gnu/O2/memcheck-hydrogen",
+          "sha256": "46ba92b6507e63a16d26bed561e01e0bff1be8e2eb1d9c62f60e2f20543512ed"
+        },
+        "memcheck-monocypher": {
+          "path": "build/clang-23.1.0/x86_64-unknown-linux-gnu/O2/memcheck-monocypher",
+          "sha256": "d0545dd201f840487c3ba1be191da862078f83280b987ee4447185f1e4b1b907"
+        },
+        "correctness-hydrogen": {
+          "path": "build/clang-23.1.0/x86_64-unknown-linux-gnu/O2/correctness-hydrogen",
+          "sha256": "59aad9271e8b5828983e53b512ffaa560522ae16df508f6f6c6c96465a269ec0"
+        },
+        "correctness-monocypher": {
+          "path": "build/clang-23.1.0/x86_64-unknown-linux-gnu/O2/correctness-monocypher",
+          "sha256": "67dc60e063d9a5a56a84214367d9be3542044f59c72340362b198b5ecfd16d3e"
+        },
+        "controls-test": {
+          "path": "build/clang-23.1.0/x86_64-unknown-linux-gnu/O2/controls-test",
+          "sha256": "f9b55be5e02cf693abeb58de18f7a74f17224eb34b0da28ada86fb0de87c9c56"
+        }
+      }
+    },
+    "clang-O3": {
+      "bindir": "build/clang-23.1.0/x86_64-unknown-linux-gnu/O3",
+      "args": [
+        "make",
+        "CC=/home/jack/opt/llvm-23.1.0/bin/clang",
+        "CXX=/home/jack/opt/llvm-23.1.0/bin/clang++",
+        "OPT=O3",
+        "CFLAGS=-g -Wall -Wextra",
+        "CXXFLAGS=-g -Wall -Wextra",
+        "LDFLAGS=",
+        "LDLIBS="
+      ],
+      "flags": "/home/jack/opt/llvm-23.1.0/bin/clang\n/home/jack/opt/llvm-23.1.0/bin/clang++\n-Ithird_party/libhydrogen -Ithird_party/monocypher -Ithird_party/dudect -Icontrols -Isupport\n-g -Wall -Wextra\n-g -Wall -Wextra\nO3\n\n\n",
+      "binaries": {
+        "memcheck-hydrogen": {
+          "path": "build/clang-23.1.0/x86_64-unknown-linux-gnu/O3/memcheck-hydrogen",
+          "sha256": "69699a72b24de4e483aabbbdd55a80503e01f1166a2d86e1fce74d969b5b0469"
+        },
+        "memcheck-monocypher": {
+          "path": "build/clang-23.1.0/x86_64-unknown-linux-gnu/O3/memcheck-monocypher",
+          "sha256": "821c63c1671a9bd95185930616a2d7f5b7eaa28719c9e6b5a0bfffbe4a0d75a8"
+        },
+        "correctness-hydrogen": {
+          "path": "build/clang-23.1.0/x86_64-unknown-linux-gnu/O3/correctness-hydrogen",
+          "sha256": "ad76ed8f37a811d7e79deaf12dd1e00987f81b678c0dad04780152357d187f24"
+        },
+        "correctness-monocypher": {
+          "path": "build/clang-23.1.0/x86_64-unknown-linux-gnu/O3/correctness-monocypher",
+          "sha256": "46eb594caa85d12b5c3b4121554bf09235dc9806c22dcdb6c11d50211508a3f4"
+        },
+        "controls-test": {
+          "path": "build/clang-23.1.0/x86_64-unknown-linux-gnu/O3/controls-test",
+          "sha256": "47b38cb75b4e58ad4eb63c8e91e2c83dbe7ade9626c4363c52f2c11f75d6c77b"
+        }
+      }
+    }
+  },
+  "runner_sha256": "d0ad9773b4cb332be1df90c59d4069504b13011b111c24f5202708f99fc97526"
+}

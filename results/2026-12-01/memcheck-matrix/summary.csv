@@ -1,0 +1,113 @@
+id,category,compiler,optimization,exit,error_contexts,error_occurrences,classification,log,xml
+gcc-O0-hydrogen,annotated-library,gcc,O0,99,1,1,source-level final authentication success/failure decision,gcc-O0-hydrogen.log,gcc-O0-hydrogen.xml
+gcc-O0-hydrogen-correctness,ordinary-correctness,gcc,O0,0,0,0,ordinary correctness: clean,gcc-O0-hydrogen-correctness.log,gcc-O0-hydrogen-correctness.xml
+gcc-O0-monocypher,annotated-library,gcc,O0,99,1,1,source-level final authentication success/failure decision,gcc-O0-monocypher.log,gcc-O0-monocypher.xml
+gcc-O0-monocypher-correctness,ordinary-correctness,gcc,O0,0,0,0,ordinary correctness: clean,gcc-O0-monocypher-correctness.log,gcc-O0-monocypher-correctness.xml
+gcc-O0-control-leaky,control-leaky,gcc,O0,99,1,2,expected synthetic positive control,gcc-O0-control-leaky.log,gcc-O0-control-leaky.xml
+gcc-O0-control-fixed-work,control-fixed-work,gcc,O0,0,0,0,negative control: clean,gcc-O0-control-fixed-work.log,gcc-O0-control-fixed-work.xml
+gcc-O1-hydrogen,annotated-library,gcc,O1,99,1,1,source-level final authentication success/failure decision,gcc-O1-hydrogen.log,gcc-O1-hydrogen.xml
+gcc-O1-hydrogen-correctness,ordinary-correctness,gcc,O1,0,0,0,ordinary correctness: clean,gcc-O1-hydrogen-correctness.log,gcc-O1-hydrogen-correctness.xml
+gcc-O1-monocypher,annotated-library,gcc,O1,99,1,1,source-level final authentication success/failure decision,gcc-O1-monocypher.log,gcc-O1-monocypher.xml
+gcc-O1-monocypher-correctness,ordinary-correctness,gcc,O1,0,0,0,ordinary correctness: clean,gcc-O1-monocypher-correctness.log,gcc-O1-monocypher-correctness.xml
+gcc-O1-control-leaky,control-leaky,gcc,O1,99,1,3,expected synthetic positive control,gcc-O1-control-leaky.log,gcc-O1-control-leaky.xml
+gcc-O1-control-fixed-work,control-fixed-work,gcc,O1,0,0,0,negative control: clean,gcc-O1-control-fixed-work.log,gcc-O1-control-fixed-work.xml
+gcc-O2-hydrogen,annotated-library,gcc,O2,99,1,1,source-level final authentication success/failure decision,gcc-O2-hydrogen.log,gcc-O2-hydrogen.xml
+gcc-O2-hydrogen-correctness,ordinary-correctness,gcc,O2,0,0,0,ordinary correctness: clean,gcc-O2-hydrogen-correctness.log,gcc-O2-hydrogen-correctness.xml
+gcc-O2-monocypher,annotated-library,gcc,O2,99,1,1,source-level final authentication success/failure decision,gcc-O2-monocypher.log,gcc-O2-monocypher.xml
+gcc-O2-monocypher-correctness,ordinary-correctness,gcc,O2,0,0,0,ordinary correctness: clean,gcc-O2-monocypher-correctness.log,gcc-O2-monocypher-correctness.xml
+gcc-O2-control-leaky,control-leaky,gcc,O2,99,1,3,expected synthetic positive control,gcc-O2-control-leaky.log,gcc-O2-control-leaky.xml
+gcc-O2-control-fixed-work,control-fixed-work,gcc,O2,0,0,0,negative control: clean,gcc-O2-control-fixed-work.log,gcc-O2-control-fixed-work.xml
+gcc-O3-hydrogen,annotated-library,gcc,O3,99,1,1,source-level final authentication success/failure decision,gcc-O3-hydrogen.log,gcc-O3-hydrogen.xml
+gcc-O3-hydrogen-correctness,ordinary-correctness,gcc,O3,0,0,0,ordinary correctness: clean,gcc-O3-hydrogen-correctness.log,gcc-O3-hydrogen-correctness.xml
+gcc-O3-monocypher,annotated-library,gcc,O3,99,1,1,source-level final authentication success/failure decision,gcc-O3-monocypher.log,gcc-O3-monocypher.xml
+gcc-O3-monocypher-correctness,ordinary-correctness,gcc,O3,0,0,0,ordinary correctness: clean,gcc-O3-monocypher-correctness.log,gcc-O3-monocypher-correctness.xml
+gcc-O3-control-leaky,control-leaky,gcc,O3,99,1,3,expected synthetic positive control,gcc-O3-control-leaky.log,gcc-O3-control-leaky.xml
+gcc-O3-control-fixed-work,control-fixed-work,gcc,O3,0,0,0,negative control: clean,gcc-O3-control-fixed-work.log,gcc-O3-control-fixed-work.xml
+clang-O0-hydrogen,annotated-library,clang,O0,99,1,1,source-level final authentication success/failure decision,clang-O0-hydrogen.log,clang-O0-hydrogen.xml
+clang-O0-hydrogen-correctness,ordinary-correctness,clang,O0,0,0,0,ordinary correctness: clean,clang-O0-hydrogen-correctness.log,clang-O0-hydrogen-correctness.xml
+clang-O0-monocypher,annotated-library,clang,O0,99,1,1,source-level final authentication success/failure decision,clang-O0-monocypher.log,clang-O0-monocypher.xml
+clang-O0-monocypher-correctness,ordinary-correctness,clang,O0,0,0,0,ordinary correctness: clean,clang-O0-monocypher-correctness.log,clang-O0-monocypher-correctness.xml
+clang-O0-control-leaky,control-leaky,clang,O0,99,1,4162,expected synthetic positive control,clang-O0-control-leaky.log,clang-O0-control-leaky.xml
+clang-O0-control-fixed-work,control-fixed-work,clang,O0,0,0,0,negative control: clean,clang-O0-control-fixed-work.log,clang-O0-control-fixed-work.xml
+clang-O1-hydrogen,annotated-library,clang,O1,99,1,1,source-level final authentication success/failure decision,clang-O1-hydrogen.log,clang-O1-hydrogen.xml
+clang-O1-hydrogen-correctness,ordinary-correctness,clang,O1,0,0,0,ordinary correctness: clean,clang-O1-hydrogen-correctness.log,clang-O1-hydrogen-correctness.xml
+clang-O1-monocypher,annotated-library,clang,O1,99,1,1,source-level final authentication success/failure decision,clang-O1-monocypher.log,clang-O1-monocypher.xml
+clang-O1-monocypher-correctness,ordinary-correctness,clang,O1,0,0,0,ordinary correctness: clean,clang-O1-monocypher-correctness.log,clang-O1-monocypher-correctness.xml
+clang-O1-control-leaky,control-leaky,clang,O1,99,1,4160,expected synthetic positive control,clang-O1-control-leaky.log,clang-O1-control-leaky.xml
+clang-O1-control-fixed-work,control-fixed-work,clang,O1,0,0,0,negative control: clean,clang-O1-control-fixed-work.log,clang-O1-control-fixed-work.xml
+clang-O2-hydrogen,annotated-library,clang,O2,99,4,4,compiler-introduced per-word authentication short-circuit; potential decryption timing leak,clang-O2-hydrogen.log,clang-O2-hydrogen.xml
+clang-O2-hydrogen-correctness,ordinary-correctness,clang,O2,0,0,0,ordinary correctness: clean,clang-O2-hydrogen-correctness.log,clang-O2-hydrogen-correctness.xml
+clang-O2-monocypher,annotated-library,clang,O2,99,1,1,source-level final authentication success/failure decision,clang-O2-monocypher.log,clang-O2-monocypher.xml
+clang-O2-monocypher-correctness,ordinary-correctness,clang,O2,0,0,0,ordinary correctness: clean,clang-O2-monocypher-correctness.log,clang-O2-monocypher-correctness.xml
+clang-O2-control-leaky,control-leaky,clang,O2,99,2,1040,expected synthetic positive control,clang-O2-control-leaky.log,clang-O2-control-leaky.xml
+clang-O2-control-fixed-work,control-fixed-work,clang,O2,0,0,0,negative control: clean,clang-O2-control-fixed-work.log,clang-O2-control-fixed-work.xml
+clang-O3-hydrogen,annotated-library,clang,O3,99,4,4,compiler-introduced per-word authentication short-circuit; potential decryption timing leak,clang-O3-hydrogen.log,clang-O3-hydrogen.xml
+clang-O3-hydrogen-correctness,ordinary-correctness,clang,O3,0,0,0,ordinary correctness: clean,clang-O3-hydrogen-correctness.log,clang-O3-hydrogen-correctness.xml
+clang-O3-monocypher,annotated-library,clang,O3,99,1,1,source-level final authentication success/failure decision,clang-O3-monocypher.log,clang-O3-monocypher.xml
+clang-O3-monocypher-correctness,ordinary-correctness,clang,O3,0,0,0,ordinary correctness: clean,clang-O3-monocypher-correctness.log,clang-O3-monocypher-correctness.xml
+clang-O3-control-leaky,control-leaky,clang,O3,99,2,1040,expected synthetic positive control,clang-O3-control-leaky.log,clang-O3-control-leaky.xml
+clang-O3-control-fixed-work,control-fixed-work,clang,O3,0,0,0,negative control: clean,clang-O3-control-fixed-work.log,clang-O3-control-fixed-work.xml
+gcc-O0-hydrogen-key-only,diagnostic-key-only,gcc,O0,99,1,1,source-level final authentication success/failure decision,gcc-O0-hydrogen-key-only.log,gcc-O0-hydrogen-key-only.xml
+gcc-O0-hydrogen-encryption-only-taint,diagnostic-encryption-only-taint,gcc,O0,0,0,0,encryption-tainted path: no reports; decryption key explicitly defined,gcc-O0-hydrogen-encryption-only-taint.log,gcc-O0-hydrogen-encryption-only-taint.xml
+gcc-O0-monocypher-encryption-only-taint,diagnostic-encryption-only-taint,gcc,O0,0,0,0,encryption-tainted path: no reports; decryption key explicitly defined,gcc-O0-monocypher-encryption-only-taint.log,gcc-O0-monocypher-encryption-only-taint.xml
+gcc-O0-hydrogen-mac-word--1,diagnostic-mac-word,gcc,O0,99,1,1,source-level final authentication success/failure decision,gcc-O0-hydrogen-mac-word--1.log,gcc-O0-hydrogen-mac-word--1.xml
+gcc-O0-hydrogen-mac-word-0,diagnostic-mac-word,gcc,O0,99,1,1,source-level final authentication success/failure decision,gcc-O0-hydrogen-mac-word-0.log,gcc-O0-hydrogen-mac-word-0.xml
+gcc-O0-hydrogen-mac-word-1,diagnostic-mac-word,gcc,O0,99,1,1,source-level final authentication success/failure decision,gcc-O0-hydrogen-mac-word-1.log,gcc-O0-hydrogen-mac-word-1.xml
+gcc-O0-hydrogen-mac-word-2,diagnostic-mac-word,gcc,O0,99,1,1,source-level final authentication success/failure decision,gcc-O0-hydrogen-mac-word-2.log,gcc-O0-hydrogen-mac-word-2.xml
+gcc-O0-hydrogen-mac-word-3,diagnostic-mac-word,gcc,O0,99,1,1,source-level final authentication success/failure decision,gcc-O0-hydrogen-mac-word-3.log,gcc-O0-hydrogen-mac-word-3.xml
+gcc-O1-hydrogen-key-only,diagnostic-key-only,gcc,O1,99,1,1,source-level final authentication success/failure decision,gcc-O1-hydrogen-key-only.log,gcc-O1-hydrogen-key-only.xml
+gcc-O1-hydrogen-encryption-only-taint,diagnostic-encryption-only-taint,gcc,O1,0,0,0,encryption-tainted path: no reports; decryption key explicitly defined,gcc-O1-hydrogen-encryption-only-taint.log,gcc-O1-hydrogen-encryption-only-taint.xml
+gcc-O1-monocypher-encryption-only-taint,diagnostic-encryption-only-taint,gcc,O1,0,0,0,encryption-tainted path: no reports; decryption key explicitly defined,gcc-O1-monocypher-encryption-only-taint.log,gcc-O1-monocypher-encryption-only-taint.xml
+gcc-O1-hydrogen-mac-word--1,diagnostic-mac-word,gcc,O1,99,1,1,source-level final authentication success/failure decision,gcc-O1-hydrogen-mac-word--1.log,gcc-O1-hydrogen-mac-word--1.xml
+gcc-O1-hydrogen-mac-word-0,diagnostic-mac-word,gcc,O1,99,1,1,source-level final authentication success/failure decision,gcc-O1-hydrogen-mac-word-0.log,gcc-O1-hydrogen-mac-word-0.xml
+gcc-O1-hydrogen-mac-word-1,diagnostic-mac-word,gcc,O1,99,1,1,source-level final authentication success/failure decision,gcc-O1-hydrogen-mac-word-1.log,gcc-O1-hydrogen-mac-word-1.xml
+gcc-O1-hydrogen-mac-word-2,diagnostic-mac-word,gcc,O1,99,1,1,source-level final authentication success/failure decision,gcc-O1-hydrogen-mac-word-2.log,gcc-O1-hydrogen-mac-word-2.xml
+gcc-O1-hydrogen-mac-word-3,diagnostic-mac-word,gcc,O1,99,1,1,source-level final authentication success/failure decision,gcc-O1-hydrogen-mac-word-3.log,gcc-O1-hydrogen-mac-word-3.xml
+gcc-O2-hydrogen-key-only,diagnostic-key-only,gcc,O2,99,1,1,source-level final authentication success/failure decision,gcc-O2-hydrogen-key-only.log,gcc-O2-hydrogen-key-only.xml
+gcc-O2-hydrogen-encryption-only-taint,diagnostic-encryption-only-taint,gcc,O2,0,0,0,encryption-tainted path: no reports; decryption key explicitly defined,gcc-O2-hydrogen-encryption-only-taint.log,gcc-O2-hydrogen-encryption-only-taint.xml
+gcc-O2-monocypher-encryption-only-taint,diagnostic-encryption-only-taint,gcc,O2,0,0,0,encryption-tainted path: no reports; decryption key explicitly defined,gcc-O2-monocypher-encryption-only-taint.log,gcc-O2-monocypher-encryption-only-taint.xml
+gcc-O2-hydrogen-mac-word--1,diagnostic-mac-word,gcc,O2,99,1,1,source-level final authentication success/failure decision,gcc-O2-hydrogen-mac-word--1.log,gcc-O2-hydrogen-mac-word--1.xml
+gcc-O2-hydrogen-mac-word-0,diagnostic-mac-word,gcc,O2,99,1,1,source-level final authentication success/failure decision,gcc-O2-hydrogen-mac-word-0.log,gcc-O2-hydrogen-mac-word-0.xml
+gcc-O2-hydrogen-mac-word-1,diagnostic-mac-word,gcc,O2,99,1,1,source-level final authentication success/failure decision,gcc-O2-hydrogen-mac-word-1.log,gcc-O2-hydrogen-mac-word-1.xml
+gcc-O2-hydrogen-mac-word-2,diagnostic-mac-word,gcc,O2,99,1,1,source-level final authentication success/failure decision,gcc-O2-hydrogen-mac-word-2.log,gcc-O2-hydrogen-mac-word-2.xml
+gcc-O2-hydrogen-mac-word-3,diagnostic-mac-word,gcc,O2,99,1,1,source-level final authentication success/failure decision,gcc-O2-hydrogen-mac-word-3.log,gcc-O2-hydrogen-mac-word-3.xml
+gcc-O3-hydrogen-key-only,diagnostic-key-only,gcc,O3,99,1,1,source-level final authentication success/failure decision,gcc-O3-hydrogen-key-only.log,gcc-O3-hydrogen-key-only.xml
+gcc-O3-hydrogen-encryption-only-taint,diagnostic-encryption-only-taint,gcc,O3,0,0,0,encryption-tainted path: no reports; decryption key explicitly defined,gcc-O3-hydrogen-encryption-only-taint.log,gcc-O3-hydrogen-encryption-only-taint.xml
+gcc-O3-monocypher-encryption-only-taint,diagnostic-encryption-only-taint,gcc,O3,0,0,0,encryption-tainted path: no reports; decryption key explicitly defined,gcc-O3-monocypher-encryption-only-taint.log,gcc-O3-monocypher-encryption-only-taint.xml
+gcc-O3-hydrogen-mac-word--1,diagnostic-mac-word,gcc,O3,99,1,1,source-level final authentication success/failure decision,gcc-O3-hydrogen-mac-word--1.log,gcc-O3-hydrogen-mac-word--1.xml
+gcc-O3-hydrogen-mac-word-0,diagnostic-mac-word,gcc,O3,99,1,1,source-level final authentication success/failure decision,gcc-O3-hydrogen-mac-word-0.log,gcc-O3-hydrogen-mac-word-0.xml
+gcc-O3-hydrogen-mac-word-1,diagnostic-mac-word,gcc,O3,99,1,1,source-level final authentication success/failure decision,gcc-O3-hydrogen-mac-word-1.log,gcc-O3-hydrogen-mac-word-1.xml
+gcc-O3-hydrogen-mac-word-2,diagnostic-mac-word,gcc,O3,99,1,1,source-level final authentication success/failure decision,gcc-O3-hydrogen-mac-word-2.log,gcc-O3-hydrogen-mac-word-2.xml
+gcc-O3-hydrogen-mac-word-3,diagnostic-mac-word,gcc,O3,99,1,1,source-level final authentication success/failure decision,gcc-O3-hydrogen-mac-word-3.log,gcc-O3-hydrogen-mac-word-3.xml
+clang-O0-hydrogen-key-only,diagnostic-key-only,clang,O0,99,1,1,source-level final authentication success/failure decision,clang-O0-hydrogen-key-only.log,clang-O0-hydrogen-key-only.xml
+clang-O0-hydrogen-encryption-only-taint,diagnostic-encryption-only-taint,clang,O0,0,0,0,encryption-tainted path: no reports; decryption key explicitly defined,clang-O0-hydrogen-encryption-only-taint.log,clang-O0-hydrogen-encryption-only-taint.xml
+clang-O0-monocypher-encryption-only-taint,diagnostic-encryption-only-taint,clang,O0,0,0,0,encryption-tainted path: no reports; decryption key explicitly defined,clang-O0-monocypher-encryption-only-taint.log,clang-O0-monocypher-encryption-only-taint.xml
+clang-O0-hydrogen-mac-word--1,diagnostic-mac-word,clang,O0,99,1,1,source-level final authentication success/failure decision,clang-O0-hydrogen-mac-word--1.log,clang-O0-hydrogen-mac-word--1.xml
+clang-O0-hydrogen-mac-word-0,diagnostic-mac-word,clang,O0,99,1,1,source-level final authentication success/failure decision,clang-O0-hydrogen-mac-word-0.log,clang-O0-hydrogen-mac-word-0.xml
+clang-O0-hydrogen-mac-word-1,diagnostic-mac-word,clang,O0,99,1,1,source-level final authentication success/failure decision,clang-O0-hydrogen-mac-word-1.log,clang-O0-hydrogen-mac-word-1.xml
+clang-O0-hydrogen-mac-word-2,diagnostic-mac-word,clang,O0,99,1,1,source-level final authentication success/failure decision,clang-O0-hydrogen-mac-word-2.log,clang-O0-hydrogen-mac-word-2.xml
+clang-O0-hydrogen-mac-word-3,diagnostic-mac-word,clang,O0,99,1,1,source-level final authentication success/failure decision,clang-O0-hydrogen-mac-word-3.log,clang-O0-hydrogen-mac-word-3.xml
+clang-O1-hydrogen-key-only,diagnostic-key-only,clang,O1,99,1,1,source-level final authentication success/failure decision,clang-O1-hydrogen-key-only.log,clang-O1-hydrogen-key-only.xml
+clang-O1-hydrogen-encryption-only-taint,diagnostic-encryption-only-taint,clang,O1,0,0,0,encryption-tainted path: no reports; decryption key explicitly defined,clang-O1-hydrogen-encryption-only-taint.log,clang-O1-hydrogen-encryption-only-taint.xml
+clang-O1-monocypher-encryption-only-taint,diagnostic-encryption-only-taint,clang,O1,0,0,0,encryption-tainted path: no reports; decryption key explicitly defined,clang-O1-monocypher-encryption-only-taint.log,clang-O1-monocypher-encryption-only-taint.xml
+clang-O1-hydrogen-mac-word--1,diagnostic-mac-word,clang,O1,99,1,1,source-level final authentication success/failure decision,clang-O1-hydrogen-mac-word--1.log,clang-O1-hydrogen-mac-word--1.xml
+clang-O1-hydrogen-mac-word-0,diagnostic-mac-word,clang,O1,99,1,1,source-level final authentication success/failure decision,clang-O1-hydrogen-mac-word-0.log,clang-O1-hydrogen-mac-word-0.xml
+clang-O1-hydrogen-mac-word-1,diagnostic-mac-word,clang,O1,99,1,1,source-level final authentication success/failure decision,clang-O1-hydrogen-mac-word-1.log,clang-O1-hydrogen-mac-word-1.xml
+clang-O1-hydrogen-mac-word-2,diagnostic-mac-word,clang,O1,99,1,1,source-level final authentication success/failure decision,clang-O1-hydrogen-mac-word-2.log,clang-O1-hydrogen-mac-word-2.xml
+clang-O1-hydrogen-mac-word-3,diagnostic-mac-word,clang,O1,99,1,1,source-level final authentication success/failure decision,clang-O1-hydrogen-mac-word-3.log,clang-O1-hydrogen-mac-word-3.xml
+clang-O2-hydrogen-key-only,diagnostic-key-only,clang,O2,99,4,4,compiler-introduced per-word authentication short-circuit; potential decryption timing leak,clang-O2-hydrogen-key-only.log,clang-O2-hydrogen-key-only.xml
+clang-O2-hydrogen-encryption-only-taint,diagnostic-encryption-only-taint,clang,O2,0,0,0,encryption-tainted path: no reports; decryption key explicitly defined,clang-O2-hydrogen-encryption-only-taint.log,clang-O2-hydrogen-encryption-only-taint.xml
+clang-O2-monocypher-encryption-only-taint,diagnostic-encryption-only-taint,clang,O2,0,0,0,encryption-tainted path: no reports; decryption key explicitly defined,clang-O2-monocypher-encryption-only-taint.log,clang-O2-monocypher-encryption-only-taint.xml
+clang-O2-hydrogen-mac-word--1,diagnostic-mac-word,clang,O2,99,4,4,compiler-introduced per-word authentication short-circuit; potential decryption timing leak,clang-O2-hydrogen-mac-word--1.log,clang-O2-hydrogen-mac-word--1.xml
+clang-O2-hydrogen-mac-word-0,diagnostic-mac-word,clang,O2,99,1,1,compiler-introduced per-word authentication short-circuit; potential decryption timing leak,clang-O2-hydrogen-mac-word-0.log,clang-O2-hydrogen-mac-word-0.xml
+clang-O2-hydrogen-mac-word-1,diagnostic-mac-word,clang,O2,99,2,2,compiler-introduced per-word authentication short-circuit; potential decryption timing leak,clang-O2-hydrogen-mac-word-1.log,clang-O2-hydrogen-mac-word-1.xml
+clang-O2-hydrogen-mac-word-2,diagnostic-mac-word,clang,O2,99,3,3,compiler-introduced per-word authentication short-circuit; potential decryption timing leak,clang-O2-hydrogen-mac-word-2.log,clang-O2-hydrogen-mac-word-2.xml
+clang-O2-hydrogen-mac-word-3,diagnostic-mac-word,clang,O2,99,4,4,compiler-introduced per-word authentication short-circuit; potential decryption timing leak,clang-O2-hydrogen-mac-word-3.log,clang-O2-hydrogen-mac-word-3.xml
+clang-O3-hydrogen-key-only,diagnostic-key-only,clang,O3,99,4,4,compiler-introduced per-word authentication short-circuit; potential decryption timing leak,clang-O3-hydrogen-key-only.log,clang-O3-hydrogen-key-only.xml
+clang-O3-hydrogen-encryption-only-taint,diagnostic-encryption-only-taint,clang,O3,0,0,0,encryption-tainted path: no reports; decryption key explicitly defined,clang-O3-hydrogen-encryption-only-taint.log,clang-O3-hydrogen-encryption-only-taint.xml
+clang-O3-monocypher-encryption-only-taint,diagnostic-encryption-only-taint,clang,O3,0,0,0,encryption-tainted path: no reports; decryption key explicitly defined,clang-O3-monocypher-encryption-only-taint.log,clang-O3-monocypher-encryption-only-taint.xml
+clang-O3-hydrogen-mac-word--1,diagnostic-mac-word,clang,O3,99,4,4,compiler-introduced per-word authentication short-circuit; potential decryption timing leak,clang-O3-hydrogen-mac-word--1.log,clang-O3-hydrogen-mac-word--1.xml
+clang-O3-hydrogen-mac-word-0,diagnostic-mac-word,clang,O3,99,1,1,compiler-introduced per-word authentication short-circuit; potential decryption timing leak,clang-O3-hydrogen-mac-word-0.log,clang-O3-hydrogen-mac-word-0.xml
+clang-O3-hydrogen-mac-word-1,diagnostic-mac-word,clang,O3,99,2,2,compiler-introduced per-word authentication short-circuit; potential decryption timing leak,clang-O3-hydrogen-mac-word-1.log,clang-O3-hydrogen-mac-word-1.xml
+clang-O3-hydrogen-mac-word-2,diagnostic-mac-word,clang,O3,99,3,3,compiler-introduced per-word authentication short-circuit; potential decryption timing leak,clang-O3-hydrogen-mac-word-2.log,clang-O3-hydrogen-mac-word-2.xml
+clang-O3-hydrogen-mac-word-3,diagnostic-mac-word,clang,O3,99,4,4,compiler-introduced per-word authentication short-circuit; potential decryption timing leak,clang-O3-hydrogen-mac-word-3.log,clang-O3-hydrogen-mac-word-3.xml

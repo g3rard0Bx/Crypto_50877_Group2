@@ -1,0 +1,5 @@
+$ valgrind --tool=memcheck --track-origins=yes --num-callers=20 --error-exitcode=99 --leak-check=full --show-leak-kinds=all --xml=yes --xml-file=/home/jack/Projects/Crypto_50877_Group2/logs/memcheck-matrix-20261201/gcc-O2-control-fixed-work.xml build/gcc-16.2.0/x86_64-pc-linux-gnu/O2/controls-test fixed-work
+Started UTC: 2026-12-02T01:34:20.218399+00:00
+Annotated target calls completed for both selector bits; inspect Memcheck reports.
+
+Exit: 0

@@ -1,0 +1,5 @@
+$ build/gcc-16.2.0/x86_64-pc-linux-gnu/O0/memcheck-hydrogen
+Started UTC: 2026-12-02T01:34:10.016885+00:00
+Libhydrogen encryption/decryption succeeded.
+
+Exit: 0

@@ -1,0 +1,4 @@
+$ /home/jack/opt/llvm-23.1.0/bin/clang++ -O0 -g -Wall -Wextra -Ithird_party/libhydrogen -Ithird_party/monocypher -Isupport /tmp/memcheck-diagnostics-520kyf0a/clang-O0-hydrogen-key-only.cpp build/clang-23.1.0/x86_64-unknown-linux-gnu/O0/third_party/libhydrogen/hydrogen.o -lm -o /tmp/memcheck-diagnostics-520kyf0a/clang-O0-hydrogen-key-only
+Started UTC: 2026-12-02T01:36:33.815568+00:00
+
+Exit: 0

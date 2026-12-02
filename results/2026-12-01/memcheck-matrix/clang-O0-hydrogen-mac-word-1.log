@@ -1,0 +1,5 @@
+$ valgrind --tool=memcheck --track-origins=yes --num-callers=20 --error-exitcode=99 --leak-check=full --show-leak-kinds=all --xml=yes --xml-file=/home/jack/Projects/Crypto_50877_Group2/logs/memcheck-matrix-20261201/clang-O0-hydrogen-mac-word-1.xml /tmp/memcheck-diagnostics-520kyf0a/clang-O0-mac-word-probe 1
+Started UTC: 2026-12-02T01:36:36.734884+00:00
+PASS: modified MAC word=1, decryption status=-1
+
+Exit: 99
