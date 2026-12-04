@@ -1,0 +1,22 @@
+==4168== Memcheck, a memory error detector
+==4168== Copyright (C) 2002-2024, and GNU GPL'd, by Julian Seward et al.
+==4168== Using Valgrind-3.24.0 and LibVEX; rerun with -h for copyright info
+==4168== Command: ./valgrind_lib_encrypt_gcc_-O0
+==4168== 
+==4168== Conditional jump or move depends on uninitialised value(s)
+==4168==    at 0x10BF30: hydro_secretbox_decrypt (secretbox.h:231)
+==4168==    by 0x109007: valgrind_phase(unsigned char*) (in /home/admin/Crypto_50877_Group2/valgrind_lib_encrypt_gcc_-O0)
+==4168==    by 0x1091BB: main (in /home/admin/Crypto_50877_Group2/valgrind_lib_encrypt_gcc_-O0)
+==4168==  Uninitialised value was created by a client request
+==4168==    at 0x108FD8: valgrind_phase(unsigned char*) (in /home/admin/Crypto_50877_Group2/valgrind_lib_encrypt_gcc_-O0)
+==4168==    by 0x1091BB: main (in /home/admin/Crypto_50877_Group2/valgrind_lib_encrypt_gcc_-O0)
+==4168== 
+==4168== 
+==4168== HEAP SUMMARY:
+==4168==     in use at exit: 0 bytes in 0 blocks
+==4168==   total heap usage: 1 allocs, 1 frees, 73,728 bytes allocated
+==4168== 
+==4168== All heap blocks were freed -- no leaks are possible
+==4168== 
+==4168== For lists of detected and suppressed errors, rerun with: -s
+==4168== ERROR SUMMARY: 1 errors from 1 contexts (suppressed: 0 from 0)
