@@ -71,8 +71,6 @@ extern "C" {
 
 #include <stddef.h>
 #include <stdint.h>
-#include <emmintrin.h>
-#include <x86intrin.h>
 
 #ifdef DUDECT_VISIBLITY_STATIC
 #define DUDECT_VISIBILITY static
@@ -160,6 +158,15 @@ extern uint8_t do_one_computation(uint8_t *data);
 #include <stdio.h>
 #include <stdlib.h>
 #include <unistd.h>
+
+#if defined(__i386__) || defined(__x86_64__)
+#include <emmintrin.h>
+#include <x86intrin.h>
+#elif defined(__linux__) && defined(__aarch64__)
+#include <time.h>
+#else
+#error "dudect requires an x86 or Linux AArch64 timer backend"
+#endif
 
 /*
   Online Welch's t-test
@@ -266,6 +273,7 @@ uint8_t randombit(void) {
   return (ret & 1);
 }
 
+#if defined(__i386__) || defined(__x86_64__)
 /*
  Returns current CPU tick count from *T*ime *S*tamp *C*ounter.
 
@@ -278,10 +286,26 @@ uint8_t randombit(void) {
 
  Also see https://stackoverflow.com/a/12634857
 */
-static inline int64_t cpucycles(void) {
+static inline int64_t dudect_timestamp(void) {
   _mm_mfence();
   return (int64_t)__rdtsc();
 }
+#else
+/* Linux AArch64 timestamps are monotonic raw nanoseconds. */
+static inline int64_t dudect_timestamp(void) {
+  struct timespec now;
+
+  /* Complete earlier memory accesses before reading the clock. */
+  __asm__ volatile("dsb ish\n\tisb" ::: "memory");
+  if (clock_gettime(CLOCK_MONOTONIC_RAW, &now) != 0) {
+    perror("dudect: clock_gettime(CLOCK_MONOTONIC_RAW)");
+    exit(EXIT_FAILURE);
+  }
+  /* Keep the following measurement on the far side of the clock read. */
+  __asm__ volatile("isb" ::: "memory");
+  return (int64_t)now.tv_sec * INT64_C(1000000000) + now.tv_nsec;
+}
+#endif
 
 // threshold values for Welch's t-test
 #define t_threshold_bananas 500 // test failed, with overwhelming probability
@@ -290,7 +314,7 @@ static inline int64_t cpucycles(void) {
 
 static void measure(dudect_ctx_t *ctx) {
   for (size_t i = 0; i < ctx->config->number_measurements; i++) {
-    ctx->ticks[i] = cpucycles();
+    ctx->ticks[i] = dudect_timestamp();
     do_one_computation(ctx->input_data + i * ctx->config->chunk_size);
   }
 
@@ -304,7 +328,7 @@ static void update_statistics(dudect_ctx_t *ctx) {
     int64_t difference = ctx->exec_times[i];
 
     if (difference < 0) {
-      continue; // the cpu cycle counter overflowed, just throw away the measurement
+      continue; // discard measurements with nonmonotonic timestamps
     }
 
     // t-test on the execution time
