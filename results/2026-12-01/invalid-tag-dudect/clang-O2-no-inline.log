@@ -1,0 +1,7 @@
+$ /home/jack/opt/llvm-23.1.0/bin/clang -O2 -g -Wall -Wextra -fno-inline -c third_party/libhydrogen/hydrogen.c -o /home/jack/Projects/Crypto_50877_Group2/build/clang-23.1.0/x86_64-unknown-linux-gnu/O2/comparison-investigation/no-inline.o
+$ /home/jack/opt/llvm-23.1.0/bin/clang++ -O2 -g /home/jack/Projects/Crypto_50877_Group2/build/clang-23.1.0/x86_64-unknown-linux-gnu/O2/harnesses/memcheck/libhydrogen.o /home/jack/Projects/Crypto_50877_Group2/build/clang-23.1.0/x86_64-unknown-linux-gnu/O2/comparison-investigation/no-inline.o -o /home/jack/Projects/Crypto_50877_Group2/build/clang-23.1.0/x86_64-unknown-linux-gnu/O2/comparison-investigation/no-inline-memcheck
+Libhydrogen encryption/decryption succeeded.
+$ valgrind --tool=memcheck --track-origins=yes --error-exitcode=99 --xml=yes --xml-file=/home/jack/Projects/Crypto_50877_Group2/results/2026-12-01/invalid-tag-dudect/clang-O2-no-inline.xml /home/jack/Projects/Crypto_50877_Group2/build/clang-23.1.0/x86_64-unknown-linux-gnu/O2/comparison-investigation/no-inline-memcheck
+Libhydrogen encryption/decryption succeeded.
+
+Exit: 99

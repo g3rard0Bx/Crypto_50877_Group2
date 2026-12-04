@@ -1,0 +1,7 @@
+$ /home/jack/opt/llvm-23.1.0/bin/clang -O3 -g -Wall -Wextra -fno-unroll-loops -c third_party/libhydrogen/hydrogen.c -o /home/jack/Projects/Crypto_50877_Group2/build/clang-23.1.0/x86_64-unknown-linux-gnu/O3/comparison-investigation/no-unroll.o
+$ /home/jack/opt/llvm-23.1.0/bin/clang++ -O3 -g /home/jack/Projects/Crypto_50877_Group2/build/clang-23.1.0/x86_64-unknown-linux-gnu/O3/harnesses/memcheck/libhydrogen.o /home/jack/Projects/Crypto_50877_Group2/build/clang-23.1.0/x86_64-unknown-linux-gnu/O3/comparison-investigation/no-unroll.o -o /home/jack/Projects/Crypto_50877_Group2/build/clang-23.1.0/x86_64-unknown-linux-gnu/O3/comparison-investigation/no-unroll-memcheck
+Libhydrogen encryption/decryption succeeded.
+$ valgrind --tool=memcheck --track-origins=yes --error-exitcode=99 --xml=yes --xml-file=/home/jack/Projects/Crypto_50877_Group2/results/2026-12-01/invalid-tag-dudect/clang-O3-no-unroll.xml /home/jack/Projects/Crypto_50877_Group2/build/clang-23.1.0/x86_64-unknown-linux-gnu/O3/comparison-investigation/no-unroll-memcheck
+Libhydrogen encryption/decryption succeeded.
+
+Exit: 99

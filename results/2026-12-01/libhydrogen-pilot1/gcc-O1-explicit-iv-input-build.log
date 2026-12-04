@@ -1,0 +1,4 @@
+$ /home/jack/opt/gcc-16.2.0/bin/g++ -O1 -g -Wall -Wextra -Ithird_party/libhydrogen -Ithird_party/dudect -Isupport -DCHECK_EXPLICIT /tmp/hydrogen-pilot-preflight-xulu5ey8/gcc-O1-explicit-iv.cpp build/gcc-16.2.0/x86_64-pc-linux-gnu/O1/support/hydrogen_experiment.o -Wl,--wrap=hydro_experiment_encrypt_iv -lm -o /tmp/hydrogen-pilot-preflight-xulu5ey8/gcc-O1-explicit-iv
+Started UTC: 2026-12-02T00:26:45.225100+00:00
+
+Exit: 0

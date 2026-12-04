@@ -1,0 +1,5 @@
+$ build/clang-23.1.0/x86_64-unknown-linux-gnu/O3/timing-hydrogen-invalid-tag 3 100001
+Started UTC: 2026-12-02T01:54:26.360782+00:00
+Usage: build/clang-23.1.0/x86_64-unknown-linux-gnu/O3/timing-hydrogen-invalid-tag [class-1 MAC word: 0..3] [batches: 1..100000]
+
+Exit: 2

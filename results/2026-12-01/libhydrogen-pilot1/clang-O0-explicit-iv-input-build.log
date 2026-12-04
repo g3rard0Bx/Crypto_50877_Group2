@@ -1,0 +1,4 @@
+$ /home/jack/opt/llvm-23.1.0/bin/clang++ -O0 -g -Wall -Wextra -Ithird_party/libhydrogen -Ithird_party/dudect -Isupport -DCHECK_EXPLICIT /tmp/hydrogen-pilot-preflight-xulu5ey8/clang-O0-explicit-iv.cpp build/clang-23.1.0/x86_64-unknown-linux-gnu/O0/support/hydrogen_experiment.o -Wl,--wrap=hydro_experiment_encrypt_iv -lm -o /tmp/hydrogen-pilot-preflight-xulu5ey8/clang-O0-explicit-iv
+Started UTC: 2026-12-02T00:27:03.781171+00:00
+
+Exit: 0

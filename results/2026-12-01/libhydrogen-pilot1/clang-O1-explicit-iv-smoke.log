@@ -1,0 +1,7 @@
+$ build/clang-23.1.0/x86_64-unknown-linux-gnu/O1/timing-hydrogen-iv 1
+Started UTC: 2026-12-02T00:27:10.223632+00:00
+Libhydrogen encryption: mode=explicit-iv (internal API; fixed zero IV; no IV RNG); max_batches=1; samples_per_batch=500; fixed/random keys; plaintext_bytes=12.
+Completed batches=1; generated classes=267/233; uncropped analyzed classes=0/0.
+Budget exhausted without a dudect finding; inspect analyzed counts. This is not proof of constant time.
+
+Exit: 0

@@ -1,0 +1,100 @@
+  %338 = bitcast <2 x i64> %337 to <4 x i32>, !dbg !5833
+  %339 = shl <4 x i32> %338, splat (i32 2), !dbg !5833
+  %340 = xor <4 x i32> %339, %336, !dbg !5834
+  %341 = bitcast <4 x i32> %340 to <2 x i64>, !dbg !5834
+  %342 = xor <2 x i64> %341, %329, !dbg !5834
+  %343 = or <2 x i64> %317, %329, !dbg !5835
+  %344 = bitcast <2 x i64> %343 to <4 x i32>, !dbg !5838
+  %345 = shl <4 x i32> %344, splat (i32 1), !dbg !5838
+  %346 = xor <4 x i32> %345, %333, !dbg !5839
+  %347 = bitcast <4 x i32> %346 to <2 x i64>, !dbg !5839
+  %348 = xor <2 x i64> %347, %329, !dbg !5839
+  %349 = and <2 x i64> %329, %334, !dbg !5840
+  %350 = bitcast <2 x i64> %349 to <4 x i32>, !dbg !5843
+  %351 = shl <4 x i32> %350, splat (i32 3), !dbg !5843
+  %352 = xor <4 x i32> %351, %333, !dbg !5844
+  %353 = bitcast <4 x i32> %352 to <2 x i64>, !dbg !5844
+  %354 = xor <2 x i64> %317, %353, !dbg !5844
+  %355 = add nsw i64 %246, -1, !dbg !5845
+  %356 = icmp eq i64 %246, 0, !dbg !5846
+  br i1 %356, label %357, label %245, !dbg !5847, !llvm.loop !5848
+
+357:                                              ; preds = %245
+  store <2 x i64> %354, ptr %9, align 16, !dbg !5851, !tbaa !191, !DIAssignID !5852
+  store <2 x i64> %348, ptr %241, align 16, !dbg !5853, !tbaa !191, !DIAssignID !5854
+  store <2 x i64> %342, ptr %243, align 16, !dbg !5855, !tbaa !191, !DIAssignID !5856
+  call fastcc void @hydro_secretbox_final(ptr noundef %9, ptr noundef %5, i8 noundef zeroext 8), !dbg !5857
+  call void @llvm.lifetime.start.p0(ptr nonnull %8), !dbg !5858
+  store volatile ptr %241, ptr %8, align 8, !dbg !5859, !tbaa !5860, !DIAssignID !5862
+  %358 = load volatile ptr, ptr %8, align 8, !dbg !5863, !tbaa !5860
+  %359 = load volatile i32, ptr %358, align 4, !dbg !5863, !tbaa !605
+  %360 = load volatile ptr, ptr %8, align 8, !dbg !5863, !tbaa !5860
+  %361 = getelementptr inbounds nuw i8, ptr %360, i64 4, !dbg !5863
+  %362 = load volatile i32, ptr %361, align 4, !dbg !5863, !tbaa !605
+  %363 = load volatile ptr, ptr %8, align 8, !dbg !5863, !tbaa !5860
+  %364 = getelementptr inbounds nuw i8, ptr %363, i64 8, !dbg !5863
+  %365 = load volatile i32, ptr %364, align 4, !dbg !5863, !tbaa !605
+  %366 = load volatile ptr, ptr %8, align 8, !dbg !5863, !tbaa !5860
+  %367 = getelementptr inbounds nuw i8, ptr %366, i64 12, !dbg !5863
+  %368 = load volatile i32, ptr %367, align 4, !dbg !5863, !tbaa !605
+  call void @llvm.lifetime.end.p0(ptr nonnull %8), !dbg !5867
+  call void @llvm.lifetime.start.p0(ptr nonnull %7), !dbg !5879
+  store volatile ptr %9, ptr %7, align 8, !dbg !5880, !tbaa !5860, !DIAssignID !5881
+  %369 = load volatile ptr, ptr %7, align 8, !dbg !5882, !tbaa !5860
+  store volatile i32 0, ptr %369, align 4, !dbg !5886, !tbaa !605
+  %370 = load volatile ptr, ptr %7, align 8, !dbg !5882, !tbaa !5860
+  %371 = getelementptr inbounds nuw i8, ptr %370, i64 4, !dbg !5882
+  store volatile i32 0, ptr %371, align 4, !dbg !5887, !tbaa !605
+  %372 = load volatile ptr, ptr %7, align 8, !dbg !5882, !tbaa !5860
+  %373 = getelementptr inbounds nuw i8, ptr %372, i64 8, !dbg !5882
+  store volatile i32 0, ptr %373, align 4, !dbg !5888, !tbaa !605
+  %374 = load volatile ptr, ptr %7, align 8, !dbg !5882, !tbaa !5860
+  %375 = getelementptr inbounds nuw i8, ptr %374, i64 12, !dbg !5882
+  store volatile i32 0, ptr %375, align 4, !dbg !5889, !tbaa !605
+  %376 = load volatile ptr, ptr %7, align 8, !dbg !5882, !tbaa !5860
+  %377 = getelementptr inbounds nuw i8, ptr %376, i64 16, !dbg !5882
+  store volatile i32 0, ptr %377, align 4, !dbg !5890, !tbaa !605
+  %378 = load volatile ptr, ptr %7, align 8, !dbg !5882, !tbaa !5860
+  %379 = getelementptr inbounds nuw i8, ptr %378, i64 20, !dbg !5882
+  store volatile i32 0, ptr %379, align 4, !dbg !5891, !tbaa !605
+  %380 = load volatile ptr, ptr %7, align 8, !dbg !5882, !tbaa !5860
+  %381 = getelementptr inbounds nuw i8, ptr %380, i64 24, !dbg !5882
+  store volatile i32 0, ptr %381, align 4, !dbg !5892, !tbaa !605
+  %382 = load volatile ptr, ptr %7, align 8, !dbg !5882, !tbaa !5860
+  %383 = getelementptr inbounds nuw i8, ptr %382, i64 28, !dbg !5882
+  store volatile i32 0, ptr %383, align 4, !dbg !5893, !tbaa !605
+  %384 = load volatile ptr, ptr %7, align 8, !dbg !5882, !tbaa !5860
+  %385 = getelementptr inbounds nuw i8, ptr %384, i64 32, !dbg !5882
+  store volatile i32 0, ptr %385, align 4, !dbg !5894, !tbaa !605
+  %386 = load volatile ptr, ptr %7, align 8, !dbg !5882, !tbaa !5860
+  %387 = getelementptr inbounds nuw i8, ptr %386, i64 36, !dbg !5882
+  store volatile i32 0, ptr %387, align 4, !dbg !5895, !tbaa !605
+  %388 = load volatile ptr, ptr %7, align 8, !dbg !5882, !tbaa !5860
+  %389 = getelementptr inbounds nuw i8, ptr %388, i64 40, !dbg !5882
+  store volatile i32 0, ptr %389, align 4, !dbg !5896, !tbaa !605
+  %390 = load volatile ptr, ptr %7, align 8, !dbg !5882, !tbaa !5860
+  %391 = getelementptr inbounds nuw i8, ptr %390, i64 44, !dbg !5882
+  store volatile i32 0, ptr %391, align 4, !dbg !5897, !tbaa !605
+  call void @llvm.lifetime.end.p0(ptr nonnull %7), !dbg !5898
+  %392 = icmp eq i32 %17, %362, !dbg !5899
+  %393 = icmp eq i32 %15, %359, !dbg !5899
+  %394 = and i1 %393, %392, !dbg !5899
+  %395 = icmp eq i32 %19, %365, !dbg !5899
+  %396 = and i1 %394, %395, !dbg !5899
+  %397 = icmp eq i32 %21, %368, !dbg !5899
+  %398 = and i1 %396, %397, !dbg !5899
+  br i1 %398, label %402, label %399, !dbg !5901
+
+399:                                              ; preds = %357
+  %400 = icmp eq i64 %14, 0, !dbg !5905
+  br i1 %400, label %402, label %401, !dbg !5906
+
+401:                                              ; preds = %399
+  call void @llvm.memset.p0.i64(ptr align 1 %0, i8 0, i64 range(i64 0, -36) %14, i1 false), !dbg !5907, !tbaa !191
+  br label %402, !dbg !5908
+
+402:                                              ; preds = %401, %399, %357, %6
+  %403 = phi i32 [ -1, %6 ], [ 0, %357 ], [ -1, %399 ], [ -1, %401 ], !dbg !5447
+  call void @llvm.lifetime.end.p0(ptr nonnull %9) #23, !dbg !5909
+  ret i32 %403, !dbg !5910
+}

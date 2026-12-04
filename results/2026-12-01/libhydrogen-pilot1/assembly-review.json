@@ -1,0 +1,6 @@
+{
+  "scope": "Manual linked callback/target review for all eight configurations; not exhaustive library constant-time audit",
+  "library": "Correct public/explicit target calls, sticky error retention, checksum/output sink retained; explicit-IV helper excludes IV RNG",
+  "controls": "Secret-selected leaky workload; fixed-work public loop bounds/fixed stack scratch; both target calls and output sink retained",
+  "disassembly_files": "Saved complete linked disassembly for both library timing binaries and controls in every configuration"
+}

@@ -1,0 +1,742 @@
+{
+  "created_utc": "2026-12-02T01:54:16.073611+00:00",
+  "base_commit": "25502c562d5812f2259357d739c107eb6dd2d64a",
+  "initial_status": " M .gitignore\n M Makefile\n?? harnesses/timing/libhydrogen_invalid_tag.cpp\n?? scripts/log-run.sh\n",
+  "source_state": "New uncommitted invalid-tag harness and Makefile target; vendor source unchanged",
+  "source_patch": "source.patch",
+  "runner_sha256": "76312cb8173ab5415d9e5fba2ac209cbec5f585ec6641a7e11a2a9378af125dc",
+  "environment": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+  "cpu": 0,
+  "configurations": {
+    "gcc-O2": {
+      "bindir": "build/gcc-16.2.0/x86_64-pc-linux-gnu/O2",
+      "flags": "/home/jack/opt/gcc-16.2.0/bin/gcc\n/home/jack/opt/gcc-16.2.0/bin/g++\n-Ithird_party/libhydrogen -Ithird_party/monocypher -Ithird_party/dudect -Icontrols -Isupport\n-g -Wall -Wextra\n-g -Wall -Wextra\nO2\n\n\n",
+      "binaries": {
+        "timing-hydrogen-invalid-tag": {
+          "path": "build/gcc-16.2.0/x86_64-pc-linux-gnu/O2/timing-hydrogen-invalid-tag",
+          "sha256": "0326ea515149f56022048cbdcdde10b0dba812f14d361a8262e7ae7b48decc3a"
+        },
+        "controls-timing": {
+          "path": "build/gcc-16.2.0/x86_64-pc-linux-gnu/O2/controls-timing",
+          "sha256": "1be9830c8bd4131e9cd11805e45a8eeeebffcb225a42de6e69dece9a7cc0e0d2"
+        }
+      },
+      "library_object": {
+        "path": "build/gcc-16.2.0/x86_64-pc-linux-gnu/O2/third_party/libhydrogen/hydrogen.o",
+        "sha256": "398455cf8bf996a2ae63b60510442f16719c7dde160a2bf4508f78ca98877f4c"
+      }
+    },
+    "gcc-O3": {
+      "bindir": "build/gcc-16.2.0/x86_64-pc-linux-gnu/O3",
+      "flags": "/home/jack/opt/gcc-16.2.0/bin/gcc\n/home/jack/opt/gcc-16.2.0/bin/g++\n-Ithird_party/libhydrogen -Ithird_party/monocypher -Ithird_party/dudect -Icontrols -Isupport\n-g -Wall -Wextra\n-g -Wall -Wextra\nO3\n\n\n",
+      "binaries": {
+        "timing-hydrogen-invalid-tag": {
+          "path": "build/gcc-16.2.0/x86_64-pc-linux-gnu/O3/timing-hydrogen-invalid-tag",
+          "sha256": "e48e76e5e45b0eb80152a2c42b3b2135daa4156bbd867d02d432e4de2d1a79c5"
+        },
+        "controls-timing": {
+          "path": "build/gcc-16.2.0/x86_64-pc-linux-gnu/O3/controls-timing",
+          "sha256": "52efb77e0205315c6ea06f206d142eb33dbc3cf6cc87d785b99d900012be38c2"
+        }
+      },
+      "library_object": {
+        "path": "build/gcc-16.2.0/x86_64-pc-linux-gnu/O3/third_party/libhydrogen/hydrogen.o",
+        "sha256": "e7f1052e696430d0144cf844cd8e4ec9a55553142d5ccbf7b5dca48028cd8962"
+      }
+    },
+    "clang-O1": {
+      "bindir": "build/clang-23.1.0/x86_64-unknown-linux-gnu/O1",
+      "flags": "/home/jack/opt/llvm-23.1.0/bin/clang\n/home/jack/opt/llvm-23.1.0/bin/clang++\n-Ithird_party/libhydrogen -Ithird_party/monocypher -Ithird_party/dudect -Icontrols -Isupport\n-g -Wall -Wextra\n-g -Wall -Wextra\nO1\n\n\n",
+      "binaries": {
+        "timing-hydrogen-invalid-tag": {
+          "path": "build/clang-23.1.0/x86_64-unknown-linux-gnu/O1/timing-hydrogen-invalid-tag",
+          "sha256": "42878e9c3a28b295a2812dc0266c1600e98539e23be14e5d3ceb2be467dc20ec"
+        },
+        "controls-timing": {
+          "path": "build/clang-23.1.0/x86_64-unknown-linux-gnu/O1/controls-timing",
+          "sha256": "590ca4eb442b084fc73df464f89cc767226a231615626066b07b3b694789cf8a"
+        }
+      },
+      "library_object": {
+        "path": "build/clang-23.1.0/x86_64-unknown-linux-gnu/O1/third_party/libhydrogen/hydrogen.o",
+        "sha256": "b7105ad2dc65ccc76e43b2a30af3a09474fac316ec9cd585204c6395d5498ac2"
+      }
+    },
+    "clang-O2": {
+      "bindir": "build/clang-23.1.0/x86_64-unknown-linux-gnu/O2",
+      "flags": "/home/jack/opt/llvm-23.1.0/bin/clang\n/home/jack/opt/llvm-23.1.0/bin/clang++\n-Ithird_party/libhydrogen -Ithird_party/monocypher -Ithird_party/dudect -Icontrols -Isupport\n-g -Wall -Wextra\n-g -Wall -Wextra\nO2\n\n\n",
+      "binaries": {
+        "timing-hydrogen-invalid-tag": {
+          "path": "build/clang-23.1.0/x86_64-unknown-linux-gnu/O2/timing-hydrogen-invalid-tag",
+          "sha256": "6fff03d381de2c1fc3febe9b7f3c726745f7bebb0fce0184b7eb108753ba6543"
+        },
+        "controls-timing": {
+          "path": "build/clang-23.1.0/x86_64-unknown-linux-gnu/O2/controls-timing",
+          "sha256": "272ebd0adbfd973b500e60ba4cb57a12484a1806e84ad723452e53cbb4d0e116"
+        }
+      },
+      "library_object": {
+        "path": "build/clang-23.1.0/x86_64-unknown-linux-gnu/O2/third_party/libhydrogen/hydrogen.o",
+        "sha256": "9a38a76dcdecf49897dc9fbf010f3a85fd44a44924d4d91bca4b60549fcfaf33"
+      }
+    },
+    "clang-O3": {
+      "bindir": "build/clang-23.1.0/x86_64-unknown-linux-gnu/O3",
+      "flags": "/home/jack/opt/llvm-23.1.0/bin/clang\n/home/jack/opt/llvm-23.1.0/bin/clang++\n-Ithird_party/libhydrogen -Ithird_party/monocypher -Ithird_party/dudect -Icontrols -Isupport\n-g -Wall -Wextra\n-g -Wall -Wextra\nO3\n\n\n",
+      "binaries": {
+        "timing-hydrogen-invalid-tag": {
+          "path": "build/clang-23.1.0/x86_64-unknown-linux-gnu/O3/timing-hydrogen-invalid-tag",
+          "sha256": "854d2f10811e29be0427a6a8208193157518e56b9baaf03482acf55e6948c566"
+        },
+        "controls-timing": {
+          "path": "build/clang-23.1.0/x86_64-unknown-linux-gnu/O3/controls-timing",
+          "sha256": "c04f36fc325cf37da023366e450c3fe88a20b75562ea02cf2c56599f299b25c4"
+        }
+      },
+      "library_object": {
+        "path": "build/clang-23.1.0/x86_64-unknown-linux-gnu/O3/third_party/libhydrogen/hydrogen.o",
+        "sha256": "e05bac8ac884498ee4fc974f68c8f38cddd9542cc7c9745de3c276e21438af7f"
+      }
+    }
+  },
+  "compilers": {
+    "gcc": {
+      "cc": "/home/jack/opt/gcc-16.2.0/bin/gcc",
+      "cxx": "/home/jack/opt/gcc-16.2.0/bin/g++",
+      "cc_version": "gcc (GCC) 16.2.0\nCopyright (C) 2026 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.\n\n",
+      "cxx_version": "g++ (GCC) 16.2.0\nCopyright (C) 2026 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.\n\n"
+    },
+    "clang": {
+      "cc": "/home/jack/opt/llvm-23.1.0/bin/clang",
+      "cxx": "/home/jack/opt/llvm-23.1.0/bin/clang++",
+      "cc_version": "clang version 23.1.0 (https://github.com/llvm/llvm-project.git ea7d852a70e8bdfaf601d6626a760f9771b2c4b4)\nTarget: x86_64-unknown-linux-gnu\nThread model: posix\nInstalledDir: /home/jack/opt/llvm-23.1.0/bin\n",
+      "cxx_version": "clang version 23.1.0 (https://github.com/llvm/llvm-project.git ea7d852a70e8bdfaf601d6626a760f9771b2c4b4)\nTarget: x86_64-unknown-linux-gnu\nThread model: posix\nInstalledDir: /home/jack/opt/llvm-23.1.0/bin\n"
+    }
+  },
+  "seed": 2026120105,
+  "schedule": [
+    [
+      "clang",
+      "O1",
+      0,
+      4
+    ],
+    [
+      "clang",
+      "O2",
+      1,
+      3
+    ],
+    [
+      "clang",
+      "O1",
+      3,
+      4
+    ],
+    [
+      "gcc",
+      "O3",
+      3,
+      5
+    ],
+    [
+      "clang",
+      "O2",
+      0,
+      2
+    ],
+    [
+      "gcc",
+      "O3",
+      0,
+      2
+    ],
+    [
+      "clang",
+      "O1",
+      0,
+      3
+    ],
+    [
+      "gcc",
+      "O2",
+      1,
+      2
+    ],
+    [
+      "clang",
+      "O1",
+      0,
+      1
+    ],
+    [
+      "clang",
+      "O3",
+      1,
+      1
+    ],
+    [
+      "gcc",
+      "O2",
+      0,
+      4
+    ],
+    [
+      "clang",
+      "O3",
+      1,
+      3
+    ],
+    [
+      "clang",
+      "O2",
+      3,
+      2
+    ],
+    [
+      "gcc",
+      "O2",
+      3,
+      1
+    ],
+    [
+      "gcc",
+      "O2",
+      3,
+      5
+    ],
+    [
+      "clang",
+      "O2",
+      0,
+      1
+    ],
+    [
+      "clang",
+      "O3",
+      0,
+      5
+    ],
+    [
+      "clang",
+      "O3",
+      2,
+      1
+    ],
+    [
+      "clang",
+      "O2",
+      3,
+      3
+    ],
+    [
+      "clang",
+      "O1",
+      3,
+      3
+    ],
+    [
+      "clang",
+      "O1",
+      1,
+      4
+    ],
+    [
+      "clang",
+      "O1",
+      0,
+      5
+    ],
+    [
+      "gcc",
+      "O2",
+      1,
+      1
+    ],
+    [
+      "clang",
+      "O2",
+      0,
+      4
+    ],
+    [
+      "clang",
+      "O2",
+      0,
+      5
+    ],
+    [
+      "gcc",
+      "O3",
+      0,
+      1
+    ],
+    [
+      "clang",
+      "O3",
+      3,
+      1
+    ],
+    [
+      "gcc",
+      "O3",
+      0,
+      3
+    ],
+    [
+      "gcc",
+      "O3",
+      1,
+      2
+    ],
+    [
+      "gcc",
+      "O3",
+      3,
+      2
+    ],
+    [
+      "clang",
+      "O3",
+      0,
+      4
+    ],
+    [
+      "clang",
+      "O2",
+      3,
+      5
+    ],
+    [
+      "gcc",
+      "O3",
+      1,
+      3
+    ],
+    [
+      "clang",
+      "O1",
+      3,
+      5
+    ],
+    [
+      "clang",
+      "O3",
+      0,
+      2
+    ],
+    [
+      "clang",
+      "O3",
+      3,
+      3
+    ],
+    [
+      "gcc",
+      "O2",
+      1,
+      4
+    ],
+    [
+      "clang",
+      "O3",
+      2,
+      3
+    ],
+    [
+      "gcc",
+      "O3",
+      2,
+      4
+    ],
+    [
+      "gcc",
+      "O3",
+      2,
+      2
+    ],
+    [
+      "clang",
+      "O2",
+      1,
+      5
+    ],
+    [
+      "clang",
+      "O1",
+      1,
+      5
+    ],
+    [
+      "clang",
+      "O1",
+      1,
+      1
+    ],
+    [
+      "clang",
+      "O1",
+      3,
+      2
+    ],
+    [
+      "gcc",
+      "O3",
+      2,
+      1
+    ],
+    [
+      "clang",
+      "O3",
+      2,
+      4
+    ],
+    [
+      "gcc",
+      "O2",
+      0,
+      2
+    ],
+    [
+      "clang",
+      "O1",
+      0,
+      2
+    ],
+    [
+      "clang",
+      "O2",
+      1,
+      2
+    ],
+    [
+      "gcc",
+      "O2",
+      1,
+      3
+    ],
+    [
+      "gcc",
+      "O2",
+      3,
+      4
+    ],
+    [
+      "gcc",
+      "O2",
+      2,
+      3
+    ],
+    [
+      "clang",
+      "O2",
+      3,
+      1
+    ],
+    [
+      "clang",
+      "O3",
+      0,
+      3
+    ],
+    [
+      "gcc",
+      "O2",
+      2,
+      1
+    ],
+    [
+      "gcc",
+      "O2",
+      0,
+      3
+    ],
+    [
+      "clang",
+      "O2",
+      3,
+      4
+    ],
+    [
+      "clang",
+      "O1",
+      3,
+      1
+    ],
+    [
+      "gcc",
+      "O2",
+      2,
+      2
+    ],
+    [
+      "clang",
+      "O1",
+      2,
+      2
+    ],
+    [
+      "clang",
+      "O2",
+      2,
+      3
+    ],
+    [
+      "gcc",
+      "O3",
+      1,
+      1
+    ],
+    [
+      "clang",
+      "O2",
+      2,
+      1
+    ],
+    [
+      "gcc",
+      "O2",
+      2,
+      4
+    ],
+    [
+      "clang",
+      "O2",
+      2,
+      4
+    ],
+    [
+      "gcc",
+      "O2",
+      1,
+      5
+    ],
+    [
+      "clang",
+      "O1",
+      1,
+      3
+    ],
+    [
+      "clang",
+      "O1",
+      2,
+      5
+    ],
+    [
+      "clang",
+      "O1",
+      2,
+      1
+    ],
+    [
+      "gcc",
+      "O3",
+      3,
+      1
+    ],
+    [
+      "clang",
+      "O3",
+      1,
+      4
+    ],
+    [
+      "gcc",
+      "O3",
+      1,
+      5
+    ],
+    [
+      "clang",
+      "O3",
+      3,
+      4
+    ],
+    [
+      "gcc",
+      "O3",
+      0,
+      4
+    ],
+    [
+      "gcc",
+      "O3",
+      3,
+      3
+    ],
+    [
+      "gcc",
+      "O3",
+      2,
+      5
+    ],
+    [
+      "gcc",
+      "O3",
+      2,
+      3
+    ],
+    [
+      "gcc",
+      "O2",
+      0,
+      1
+    ],
+    [
+      "gcc",
+      "O2",
+      0,
+      5
+    ],
+    [
+      "gcc",
+      "O3",
+      1,
+      4
+    ],
+    [
+      "clang",
+      "O3",
+      2,
+      2
+    ],
+    [
+      "clang",
+      "O3",
+      0,
+      1
+    ],
+    [
+      "clang",
+      "O1",
+      2,
+      3
+    ],
+    [
+      "clang",
+      "O2",
+      2,
+      5
+    ],
+    [
+      "clang",
+      "O3",
+      3,
+      5
+    ],
+    [
+      "clang",
+      "O2",
+      1,
+      4
+    ],
+    [
+      "clang",
+      "O2",
+      2,
+      2
+    ],
+    [
+      "gcc",
+      "O2",
+      3,
+      2
+    ],
+    [
+      "gcc",
+      "O2",
+      2,
+      5
+    ],
+    [
+      "clang",
+      "O3",
+      3,
+      2
+    ],
+    [
+      "gcc",
+      "O3",
+      0,
+      5
+    ],
+    [
+      "clang",
+      "O3",
+      1,
+      2
+    ],
+    [
+      "clang",
+      "O3",
+      2,
+      5
+    ],
+    [
+      "clang",
+      "O3",
+      1,
+      5
+    ],
+    [
+      "gcc",
+      "O3",
+      3,
+      4
+    ],
+    [
+      "clang",
+      "O1",
+      1,
+      2
+    ],
+    [
+      "clang",
+      "O2",
+      0,
+      3
+    ],
+    [
+      "clang",
+      "O1",
+      2,
+      4
+    ],
+    [
+      "clang",
+      "O2",
+      1,
+      1
+    ],
+    [
+      "gcc",
+      "O2",
+      3,
+      3
+    ]
+  ],
+  "operation": "hydro_secretbox_decrypt; rejected MACs only",
+  "class0": "Flip bit 0 of MAC byte 0 (32-bit word 0)",
+  "class1": "Flip bit 0 of first byte of chosen word 0/1/2/3",
+  "negative_control": "word 0 in both classes: identical ciphertext bytes",
+  "primary_comparison": "word 0 vs word 3; word 1/2 pairs are additional comparisons",
+  "key": "fixed 32 zero bytes",
+  "plaintext": "test plus NUL: five bytes",
+  "context": "Example plus NUL",
+  "message_id": 0,
+  "ciphertext_policy": "one valid ciphertext generated once per process; same SIV/payload in both classes; IV RNG outside timing; natural IV differs between processes",
+  "expected_authentication_status": "-1 in both classes; any other status invalidates the run",
+  "measurement_includes": "full public decrypt, status retention, five-byte cleared-output checksum/sink",
+  "batch_size": 500,
+  "max_batches": 2000,
+  "generated_budget": 1000000,
+  "full_budget_uncropped_analyzed": 977511,
+  "repetitions_per_comparison": 5,
+  "threshold_absolute_t": 10,
+  "minimum_count_gating": "unchanged bundled dudect",
+  "timeout_seconds": 180,
+  "stopping": "first finding or budget; no replacement trials/parameter changes",
+  "positive_control": "One fresh synthetic leaky trial/configuration; prior repeated method gates preserved separately",
+  "flags": "-g -Wall -Wextra -O<level>; C library/C++ harness; no LTO"
+}

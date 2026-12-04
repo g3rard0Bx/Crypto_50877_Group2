@@ -1,0 +1,26 @@
+[
+  {
+    "optimization": "O2",
+    "additional_flag": "-fno-unroll-loops",
+    "contexts": 1,
+    "binary_sha256": "ccdd22e683918ac32c266bb0b81a6486db16bd2ca951c65c5b54fa59551d9b4d"
+  },
+  {
+    "optimization": "O2",
+    "additional_flag": "-fno-inline",
+    "contexts": 1,
+    "binary_sha256": "1bb628b9fdaf3406780b726f9d8ba4e6afb88a9cdc0d9b058a15dc117f0d210e"
+  },
+  {
+    "optimization": "O3",
+    "additional_flag": "-fno-unroll-loops",
+    "contexts": 1,
+    "binary_sha256": "68d410f2d16e83d7ccfd63e27debd2d4660c8945d97edc1a34907e6c282f4f27"
+  },
+  {
+    "optimization": "O3",
+    "additional_flag": "-fno-inline",
+    "contexts": 1,
+    "binary_sha256": "b8de2838504674b3120152a8406fe85ad9a69de81be79e1c42b466e70d1a7f61"
+  }
+]

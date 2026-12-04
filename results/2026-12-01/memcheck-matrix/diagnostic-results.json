@@ -1,0 +1,3778 @@
+[
+  {
+    "id": "gcc-O0-hydrogen-key-only",
+    "category": "diagnostic-key-only",
+    "compiler": "gcc",
+    "optimization": "O0",
+    "exit": 99,
+    "seconds": 0.5256393659992682,
+    "xml_completed": true,
+    "error_contexts": 1,
+    "error_occurrences": 1,
+    "errors": [
+      {
+        "unique": "0x0",
+        "kind": "UninitCondition",
+        "what": "Conditional jump or move depends on uninitialised value(s)",
+        "occurrences": 1,
+        "stack": [
+          {
+            "ip": "0x403D6C",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O0-hydrogen-key-only",
+            "fn": "hydro_secretbox_decrypt",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2/third_party/libhydrogen/impl",
+            "file": "secretbox.h",
+            "line": "231"
+          },
+          {
+            "ip": "0x4016D6",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O0-hydrogen-key-only",
+            "fn": "valgrind_phase(unsigned char*)",
+            "dir": "/tmp/memcheck-diagnostics-520kyf0a",
+            "file": "gcc-O0-hydrogen-key-only.cpp",
+            "line": "51"
+          },
+          {
+            "ip": "0x4018FC",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O0-hydrogen-key-only",
+            "fn": "main",
+            "dir": "/tmp/memcheck-diagnostics-520kyf0a",
+            "file": "gcc-O0-hydrogen-key-only.cpp",
+            "line": "90"
+          },
+          {
+            "ip": "0x4016A2",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O0-hydrogen-key-only",
+            "fn": "valgrind_phase(unsigned char*)",
+            "dir": "/tmp/memcheck-diagnostics-520kyf0a",
+            "file": "gcc-O0-hydrogen-key-only.cpp",
+            "line": "48"
+          },
+          {
+            "ip": "0x4018FC",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O0-hydrogen-key-only",
+            "fn": "main",
+            "dir": "/tmp/memcheck-diagnostics-520kyf0a",
+            "file": "gcc-O0-hydrogen-key-only.cpp",
+            "line": "90"
+          }
+        ],
+        "origin": []
+      }
+    ],
+    "xml": "gcc-O0-hydrogen-key-only.xml",
+    "log": "gcc-O0-hydrogen-key-only.log",
+    "binary": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O0-hydrogen-key-only",
+    "binary_sha256": "5b3f9946f849408869028add7f52ba663f448d2fd69bf36ba4db7950bb8f4371",
+    "library": "hydrogen"
+  },
+  {
+    "id": "gcc-O0-hydrogen-encryption-only-taint",
+    "category": "diagnostic-encryption-only-taint",
+    "compiler": "gcc",
+    "optimization": "O0",
+    "exit": 0,
+    "seconds": 0.5027906770001209,
+    "xml_completed": true,
+    "error_contexts": 0,
+    "error_occurrences": 0,
+    "errors": [],
+    "xml": "gcc-O0-hydrogen-encryption-only-taint.xml",
+    "log": "gcc-O0-hydrogen-encryption-only-taint.log",
+    "binary": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O0-hydrogen-encryption-only-taint",
+    "binary_sha256": "adecb8231c6e621ca8433ec0f45736f53e28e5fb3d14fa8ac7772f89bd1e7887",
+    "library": "hydrogen"
+  },
+  {
+    "id": "gcc-O0-monocypher-encryption-only-taint",
+    "category": "diagnostic-encryption-only-taint",
+    "compiler": "gcc",
+    "optimization": "O0",
+    "exit": 0,
+    "seconds": 0.49527769700034696,
+    "xml_completed": true,
+    "error_contexts": 0,
+    "error_occurrences": 0,
+    "errors": [],
+    "xml": "gcc-O0-monocypher-encryption-only-taint.xml",
+    "log": "gcc-O0-monocypher-encryption-only-taint.log",
+    "binary": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O0-monocypher-encryption-only-taint",
+    "binary_sha256": "a82109a442b9fc6760182f5242f152b5f3c2a398bfe4d95416d2b69e05d7aa6f",
+    "library": "monocypher"
+  },
+  {
+    "id": "gcc-O0-hydrogen-mac-word--1",
+    "category": "diagnostic-mac-word",
+    "compiler": "gcc",
+    "optimization": "O0",
+    "exit": 99,
+    "seconds": 0.4810858990003908,
+    "xml_completed": true,
+    "error_contexts": 1,
+    "error_occurrences": 1,
+    "errors": [
+      {
+        "unique": "0x0",
+        "kind": "UninitCondition",
+        "what": "Conditional jump or move depends on uninitialised value(s)",
+        "occurrences": 1,
+        "stack": [
+          {
+            "ip": "0x403BCE",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O0-mac-word-probe",
+            "fn": "hydro_secretbox_decrypt",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2/third_party/libhydrogen/impl",
+            "file": "secretbox.h",
+            "line": "231"
+          },
+          {
+            "ip": "0x4015B1",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O0-mac-word-probe",
+            "fn": "main",
+            "dir": "/tmp/memcheck-diagnostics-520kyf0a",
+            "file": "mac_word_probe.cpp",
+            "line": "21"
+          },
+          {
+            "ip": "0x40157F",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O0-mac-word-probe",
+            "fn": "main",
+            "dir": "/tmp/memcheck-diagnostics-520kyf0a",
+            "file": "mac_word_probe.cpp",
+            "line": "20"
+          }
+        ],
+        "origin": []
+      }
+    ],
+    "xml": "gcc-O0-hydrogen-mac-word--1.xml",
+    "log": "gcc-O0-hydrogen-mac-word--1.log",
+    "binary": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O0-mac-word-probe",
+    "binary_sha256": "a6bda98ad2ae1def7f7e47a75ce15f84cc5914cf64bc15ba845cc72f94e6a0e9",
+    "library": "hydrogen",
+    "modified_mac_word": -1
+  },
+  {
+    "id": "gcc-O0-hydrogen-mac-word-0",
+    "category": "diagnostic-mac-word",
+    "compiler": "gcc",
+    "optimization": "O0",
+    "exit": 99,
+    "seconds": 0.4915772089998427,
+    "xml_completed": true,
+    "error_contexts": 1,
+    "error_occurrences": 1,
+    "errors": [
+      {
+        "unique": "0x0",
+        "kind": "UninitCondition",
+        "what": "Conditional jump or move depends on uninitialised value(s)",
+        "occurrences": 1,
+        "stack": [
+          {
+            "ip": "0x403BCE",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O0-mac-word-probe",
+            "fn": "hydro_secretbox_decrypt",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2/third_party/libhydrogen/impl",
+            "file": "secretbox.h",
+            "line": "231"
+          },
+          {
+            "ip": "0x4015B1",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O0-mac-word-probe",
+            "fn": "main",
+            "dir": "/tmp/memcheck-diagnostics-520kyf0a",
+            "file": "mac_word_probe.cpp",
+            "line": "21"
+          },
+          {
+            "ip": "0x40157F",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O0-mac-word-probe",
+            "fn": "main",
+            "dir": "/tmp/memcheck-diagnostics-520kyf0a",
+            "file": "mac_word_probe.cpp",
+            "line": "20"
+          }
+        ],
+        "origin": []
+      }
+    ],
+    "xml": "gcc-O0-hydrogen-mac-word-0.xml",
+    "log": "gcc-O0-hydrogen-mac-word-0.log",
+    "binary": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O0-mac-word-probe",
+    "binary_sha256": "a6bda98ad2ae1def7f7e47a75ce15f84cc5914cf64bc15ba845cc72f94e6a0e9",
+    "library": "hydrogen",
+    "modified_mac_word": 0
+  },
+  {
+    "id": "gcc-O0-hydrogen-mac-word-1",
+    "category": "diagnostic-mac-word",
+    "compiler": "gcc",
+    "optimization": "O0",
+    "exit": 99,
+    "seconds": 0.4534946720004882,
+    "xml_completed": true,
+    "error_contexts": 1,
+    "error_occurrences": 1,
+    "errors": [
+      {
+        "unique": "0x0",
+        "kind": "UninitCondition",
+        "what": "Conditional jump or move depends on uninitialised value(s)",
+        "occurrences": 1,
+        "stack": [
+          {
+            "ip": "0x403BCE",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O0-mac-word-probe",
+            "fn": "hydro_secretbox_decrypt",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2/third_party/libhydrogen/impl",
+            "file": "secretbox.h",
+            "line": "231"
+          },
+          {
+            "ip": "0x4015B1",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O0-mac-word-probe",
+            "fn": "main",
+            "dir": "/tmp/memcheck-diagnostics-520kyf0a",
+            "file": "mac_word_probe.cpp",
+            "line": "21"
+          },
+          {
+            "ip": "0x40157F",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O0-mac-word-probe",
+            "fn": "main",
+            "dir": "/tmp/memcheck-diagnostics-520kyf0a",
+            "file": "mac_word_probe.cpp",
+            "line": "20"
+          }
+        ],
+        "origin": []
+      }
+    ],
+    "xml": "gcc-O0-hydrogen-mac-word-1.xml",
+    "log": "gcc-O0-hydrogen-mac-word-1.log",
+    "binary": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O0-mac-word-probe",
+    "binary_sha256": "a6bda98ad2ae1def7f7e47a75ce15f84cc5914cf64bc15ba845cc72f94e6a0e9",
+    "library": "hydrogen",
+    "modified_mac_word": 1
+  },
+  {
+    "id": "gcc-O0-hydrogen-mac-word-2",
+    "category": "diagnostic-mac-word",
+    "compiler": "gcc",
+    "optimization": "O0",
+    "exit": 99,
+    "seconds": 0.46224796699971193,
+    "xml_completed": true,
+    "error_contexts": 1,
+    "error_occurrences": 1,
+    "errors": [
+      {
+        "unique": "0x0",
+        "kind": "UninitCondition",
+        "what": "Conditional jump or move depends on uninitialised value(s)",
+        "occurrences": 1,
+        "stack": [
+          {
+            "ip": "0x403BCE",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O0-mac-word-probe",
+            "fn": "hydro_secretbox_decrypt",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2/third_party/libhydrogen/impl",
+            "file": "secretbox.h",
+            "line": "231"
+          },
+          {
+            "ip": "0x4015B1",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O0-mac-word-probe",
+            "fn": "main",
+            "dir": "/tmp/memcheck-diagnostics-520kyf0a",
+            "file": "mac_word_probe.cpp",
+            "line": "21"
+          },
+          {
+            "ip": "0x40157F",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O0-mac-word-probe",
+            "fn": "main",
+            "dir": "/tmp/memcheck-diagnostics-520kyf0a",
+            "file": "mac_word_probe.cpp",
+            "line": "20"
+          }
+        ],
+        "origin": []
+      }
+    ],
+    "xml": "gcc-O0-hydrogen-mac-word-2.xml",
+    "log": "gcc-O0-hydrogen-mac-word-2.log",
+    "binary": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O0-mac-word-probe",
+    "binary_sha256": "a6bda98ad2ae1def7f7e47a75ce15f84cc5914cf64bc15ba845cc72f94e6a0e9",
+    "library": "hydrogen",
+    "modified_mac_word": 2
+  },
+  {
+    "id": "gcc-O0-hydrogen-mac-word-3",
+    "category": "diagnostic-mac-word",
+    "compiler": "gcc",
+    "optimization": "O0",
+    "exit": 99,
+    "seconds": 0.4564592269998684,
+    "xml_completed": true,
+    "error_contexts": 1,
+    "error_occurrences": 1,
+    "errors": [
+      {
+        "unique": "0x0",
+        "kind": "UninitCondition",
+        "what": "Conditional jump or move depends on uninitialised value(s)",
+        "occurrences": 1,
+        "stack": [
+          {
+            "ip": "0x403BCE",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O0-mac-word-probe",
+            "fn": "hydro_secretbox_decrypt",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2/third_party/libhydrogen/impl",
+            "file": "secretbox.h",
+            "line": "231"
+          },
+          {
+            "ip": "0x4015B1",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O0-mac-word-probe",
+            "fn": "main",
+            "dir": "/tmp/memcheck-diagnostics-520kyf0a",
+            "file": "mac_word_probe.cpp",
+            "line": "21"
+          },
+          {
+            "ip": "0x40157F",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O0-mac-word-probe",
+            "fn": "main",
+            "dir": "/tmp/memcheck-diagnostics-520kyf0a",
+            "file": "mac_word_probe.cpp",
+            "line": "20"
+          }
+        ],
+        "origin": []
+      }
+    ],
+    "xml": "gcc-O0-hydrogen-mac-word-3.xml",
+    "log": "gcc-O0-hydrogen-mac-word-3.log",
+    "binary": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O0-mac-word-probe",
+    "binary_sha256": "a6bda98ad2ae1def7f7e47a75ce15f84cc5914cf64bc15ba845cc72f94e6a0e9",
+    "library": "hydrogen",
+    "modified_mac_word": 3
+  },
+  {
+    "id": "gcc-O1-hydrogen-key-only",
+    "category": "diagnostic-key-only",
+    "compiler": "gcc",
+    "optimization": "O1",
+    "exit": 99,
+    "seconds": 0.47185772099965106,
+    "xml_completed": true,
+    "error_contexts": 1,
+    "error_occurrences": 1,
+    "errors": [
+      {
+        "unique": "0x0",
+        "kind": "UninitCondition",
+        "what": "Conditional jump or move depends on uninitialised value(s)",
+        "occurrences": 1,
+        "stack": [
+          {
+            "ip": "0x404B9A",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O1-hydrogen-key-only",
+            "fn": "hydro_secretbox_decrypt",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2/third_party/libhydrogen/impl",
+            "file": "secretbox.h",
+            "line": "231"
+          },
+          {
+            "ip": "0x40146C",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O1-hydrogen-key-only",
+            "fn": "valgrind_phase(unsigned char*)",
+            "dir": "/tmp/memcheck-diagnostics-520kyf0a",
+            "file": "gcc-O1-hydrogen-key-only.cpp",
+            "line": "51"
+          },
+          {
+            "ip": "0x40167D",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O1-hydrogen-key-only",
+            "fn": "main",
+            "dir": "/tmp/memcheck-diagnostics-520kyf0a",
+            "file": "gcc-O1-hydrogen-key-only.cpp",
+            "line": "90"
+          },
+          {
+            "ip": "0x401438",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O1-hydrogen-key-only",
+            "fn": "valgrind_phase(unsigned char*)",
+            "dir": "/tmp/memcheck-diagnostics-520kyf0a",
+            "file": "gcc-O1-hydrogen-key-only.cpp",
+            "line": "48"
+          },
+          {
+            "ip": "0x40167D",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O1-hydrogen-key-only",
+            "fn": "main",
+            "dir": "/tmp/memcheck-diagnostics-520kyf0a",
+            "file": "gcc-O1-hydrogen-key-only.cpp",
+            "line": "90"
+          }
+        ],
+        "origin": []
+      }
+    ],
+    "xml": "gcc-O1-hydrogen-key-only.xml",
+    "log": "gcc-O1-hydrogen-key-only.log",
+    "binary": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O1-hydrogen-key-only",
+    "binary_sha256": "507f673f8a88ccc29b1f2b78bfe4dab76ca93df248125df628753aecbbba782f",
+    "library": "hydrogen"
+  },
+  {
+    "id": "gcc-O1-hydrogen-encryption-only-taint",
+    "category": "diagnostic-encryption-only-taint",
+    "compiler": "gcc",
+    "optimization": "O1",
+    "exit": 0,
+    "seconds": 0.5248869990000458,
+    "xml_completed": true,
+    "error_contexts": 0,
+    "error_occurrences": 0,
+    "errors": [],
+    "xml": "gcc-O1-hydrogen-encryption-only-taint.xml",
+    "log": "gcc-O1-hydrogen-encryption-only-taint.log",
+    "binary": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O1-hydrogen-encryption-only-taint",
+    "binary_sha256": "e76ad86b3692fbdd83bc1152ceab1ecc8641aee36a55020d6e473c131934dbf5",
+    "library": "hydrogen"
+  },
+  {
+    "id": "gcc-O1-monocypher-encryption-only-taint",
+    "category": "diagnostic-encryption-only-taint",
+    "compiler": "gcc",
+    "optimization": "O1",
+    "exit": 0,
+    "seconds": 0.4670890489996964,
+    "xml_completed": true,
+    "error_contexts": 0,
+    "error_occurrences": 0,
+    "errors": [],
+    "xml": "gcc-O1-monocypher-encryption-only-taint.xml",
+    "log": "gcc-O1-monocypher-encryption-only-taint.log",
+    "binary": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O1-monocypher-encryption-only-taint",
+    "binary_sha256": "5925f2a936b268c7278a4f86661b625b8a56e071afdfcbcb4a19b37355ca3301",
+    "library": "monocypher"
+  },
+  {
+    "id": "gcc-O1-hydrogen-mac-word--1",
+    "category": "diagnostic-mac-word",
+    "compiler": "gcc",
+    "optimization": "O1",
+    "exit": 99,
+    "seconds": 0.4943514629994752,
+    "xml_completed": true,
+    "error_contexts": 1,
+    "error_occurrences": 1,
+    "errors": [
+      {
+        "unique": "0x0",
+        "kind": "UninitCondition",
+        "what": "Conditional jump or move depends on uninitialised value(s)",
+        "occurrences": 1,
+        "stack": [
+          {
+            "ip": "0x404A9A",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O1-mac-word-probe",
+            "fn": "hydro_secretbox_decrypt",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2/third_party/libhydrogen/impl",
+            "file": "secretbox.h",
+            "line": "231"
+          },
+          {
+            "ip": "0x4013C8",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O1-mac-word-probe",
+            "fn": "main",
+            "dir": "/tmp/memcheck-diagnostics-520kyf0a",
+            "file": "mac_word_probe.cpp",
+            "line": "21"
+          },
+          {
+            "ip": "0x401392",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O1-mac-word-probe",
+            "fn": "main",
+            "dir": "/tmp/memcheck-diagnostics-520kyf0a",
+            "file": "mac_word_probe.cpp",
+            "line": "20"
+          }
+        ],
+        "origin": []
+      }
+    ],
+    "xml": "gcc-O1-hydrogen-mac-word--1.xml",
+    "log": "gcc-O1-hydrogen-mac-word--1.log",
+    "binary": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O1-mac-word-probe",
+    "binary_sha256": "ab1323ae35b663da163bb19fdf33aecf94a4c74e676c905f5e9e7c68f97b00e9",
+    "library": "hydrogen",
+    "modified_mac_word": -1
+  },
+  {
+    "id": "gcc-O1-hydrogen-mac-word-0",
+    "category": "diagnostic-mac-word",
+    "compiler": "gcc",
+    "optimization": "O1",
+    "exit": 99,
+    "seconds": 0.479350412999338,
+    "xml_completed": true,
+    "error_contexts": 1,
+    "error_occurrences": 1,
+    "errors": [
+      {
+        "unique": "0x0",
+        "kind": "UninitCondition",
+        "what": "Conditional jump or move depends on uninitialised value(s)",
+        "occurrences": 1,
+        "stack": [
+          {
+            "ip": "0x404A9A",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O1-mac-word-probe",
+            "fn": "hydro_secretbox_decrypt",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2/third_party/libhydrogen/impl",
+            "file": "secretbox.h",
+            "line": "231"
+          },
+          {
+            "ip": "0x4013C8",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O1-mac-word-probe",
+            "fn": "main",
+            "dir": "/tmp/memcheck-diagnostics-520kyf0a",
+            "file": "mac_word_probe.cpp",
+            "line": "21"
+          },
+          {
+            "ip": "0x401392",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O1-mac-word-probe",
+            "fn": "main",
+            "dir": "/tmp/memcheck-diagnostics-520kyf0a",
+            "file": "mac_word_probe.cpp",
+            "line": "20"
+          }
+        ],
+        "origin": []
+      }
+    ],
+    "xml": "gcc-O1-hydrogen-mac-word-0.xml",
+    "log": "gcc-O1-hydrogen-mac-word-0.log",
+    "binary": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O1-mac-word-probe",
+    "binary_sha256": "ab1323ae35b663da163bb19fdf33aecf94a4c74e676c905f5e9e7c68f97b00e9",
+    "library": "hydrogen",
+    "modified_mac_word": 0
+  },
+  {
+    "id": "gcc-O1-hydrogen-mac-word-1",
+    "category": "diagnostic-mac-word",
+    "compiler": "gcc",
+    "optimization": "O1",
+    "exit": 99,
+    "seconds": 0.4734050019997085,
+    "xml_completed": true,
+    "error_contexts": 1,
+    "error_occurrences": 1,
+    "errors": [
+      {
+        "unique": "0x0",
+        "kind": "UninitCondition",
+        "what": "Conditional jump or move depends on uninitialised value(s)",
+        "occurrences": 1,
+        "stack": [
+          {
+            "ip": "0x404A9A",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O1-mac-word-probe",
+            "fn": "hydro_secretbox_decrypt",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2/third_party/libhydrogen/impl",
+            "file": "secretbox.h",
+            "line": "231"
+          },
+          {
+            "ip": "0x4013C8",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O1-mac-word-probe",
+            "fn": "main",
+            "dir": "/tmp/memcheck-diagnostics-520kyf0a",
+            "file": "mac_word_probe.cpp",
+            "line": "21"
+          },
+          {
+            "ip": "0x401392",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O1-mac-word-probe",
+            "fn": "main",
+            "dir": "/tmp/memcheck-diagnostics-520kyf0a",
+            "file": "mac_word_probe.cpp",
+            "line": "20"
+          }
+        ],
+        "origin": []
+      }
+    ],
+    "xml": "gcc-O1-hydrogen-mac-word-1.xml",
+    "log": "gcc-O1-hydrogen-mac-word-1.log",
+    "binary": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O1-mac-word-probe",
+    "binary_sha256": "ab1323ae35b663da163bb19fdf33aecf94a4c74e676c905f5e9e7c68f97b00e9",
+    "library": "hydrogen",
+    "modified_mac_word": 1
+  },
+  {
+    "id": "gcc-O1-hydrogen-mac-word-2",
+    "category": "diagnostic-mac-word",
+    "compiler": "gcc",
+    "optimization": "O1",
+    "exit": 99,
+    "seconds": 0.4893883889999415,
+    "xml_completed": true,
+    "error_contexts": 1,
+    "error_occurrences": 1,
+    "errors": [
+      {
+        "unique": "0x0",
+        "kind": "UninitCondition",
+        "what": "Conditional jump or move depends on uninitialised value(s)",
+        "occurrences": 1,
+        "stack": [
+          {
+            "ip": "0x404A9A",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O1-mac-word-probe",
+            "fn": "hydro_secretbox_decrypt",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2/third_party/libhydrogen/impl",
+            "file": "secretbox.h",
+            "line": "231"
+          },
+          {
+            "ip": "0x4013C8",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O1-mac-word-probe",
+            "fn": "main",
+            "dir": "/tmp/memcheck-diagnostics-520kyf0a",
+            "file": "mac_word_probe.cpp",
+            "line": "21"
+          },
+          {
+            "ip": "0x401392",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O1-mac-word-probe",
+            "fn": "main",
+            "dir": "/tmp/memcheck-diagnostics-520kyf0a",
+            "file": "mac_word_probe.cpp",
+            "line": "20"
+          }
+        ],
+        "origin": []
+      }
+    ],
+    "xml": "gcc-O1-hydrogen-mac-word-2.xml",
+    "log": "gcc-O1-hydrogen-mac-word-2.log",
+    "binary": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O1-mac-word-probe",
+    "binary_sha256": "ab1323ae35b663da163bb19fdf33aecf94a4c74e676c905f5e9e7c68f97b00e9",
+    "library": "hydrogen",
+    "modified_mac_word": 2
+  },
+  {
+    "id": "gcc-O1-hydrogen-mac-word-3",
+    "category": "diagnostic-mac-word",
+    "compiler": "gcc",
+    "optimization": "O1",
+    "exit": 99,
+    "seconds": 0.484001038000315,
+    "xml_completed": true,
+    "error_contexts": 1,
+    "error_occurrences": 1,
+    "errors": [
+      {
+        "unique": "0x0",
+        "kind": "UninitCondition",
+        "what": "Conditional jump or move depends on uninitialised value(s)",
+        "occurrences": 1,
+        "stack": [
+          {
+            "ip": "0x404A9A",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O1-mac-word-probe",
+            "fn": "hydro_secretbox_decrypt",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2/third_party/libhydrogen/impl",
+            "file": "secretbox.h",
+            "line": "231"
+          },
+          {
+            "ip": "0x4013C8",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O1-mac-word-probe",
+            "fn": "main",
+            "dir": "/tmp/memcheck-diagnostics-520kyf0a",
+            "file": "mac_word_probe.cpp",
+            "line": "21"
+          },
+          {
+            "ip": "0x401392",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O1-mac-word-probe",
+            "fn": "main",
+            "dir": "/tmp/memcheck-diagnostics-520kyf0a",
+            "file": "mac_word_probe.cpp",
+            "line": "20"
+          }
+        ],
+        "origin": []
+      }
+    ],
+    "xml": "gcc-O1-hydrogen-mac-word-3.xml",
+    "log": "gcc-O1-hydrogen-mac-word-3.log",
+    "binary": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O1-mac-word-probe",
+    "binary_sha256": "ab1323ae35b663da163bb19fdf33aecf94a4c74e676c905f5e9e7c68f97b00e9",
+    "library": "hydrogen",
+    "modified_mac_word": 3
+  },
+  {
+    "id": "gcc-O2-hydrogen-key-only",
+    "category": "diagnostic-key-only",
+    "compiler": "gcc",
+    "optimization": "O2",
+    "exit": 99,
+    "seconds": 0.5183154830001513,
+    "xml_completed": true,
+    "error_contexts": 1,
+    "error_occurrences": 1,
+    "errors": [
+      {
+        "unique": "0x0",
+        "kind": "UninitCondition",
+        "what": "Conditional jump or move depends on uninitialised value(s)",
+        "occurrences": 1,
+        "stack": [
+          {
+            "ip": "0x40525A",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O2-hydrogen-key-only",
+            "fn": "hydro_secretbox_decrypt",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2/third_party/libhydrogen/impl",
+            "file": "secretbox.h",
+            "line": "231"
+          },
+          {
+            "ip": "0x401562",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O2-hydrogen-key-only",
+            "fn": "valgrind_phase(unsigned char*)",
+            "dir": "/tmp/memcheck-diagnostics-520kyf0a",
+            "file": "gcc-O2-hydrogen-key-only.cpp",
+            "line": "51"
+          },
+          {
+            "ip": "0x4011BC",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O2-hydrogen-key-only",
+            "fn": "main",
+            "dir": "/tmp/memcheck-diagnostics-520kyf0a",
+            "file": "gcc-O2-hydrogen-key-only.cpp",
+            "line": "90"
+          },
+          {
+            "ip": "0x401539",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O2-hydrogen-key-only",
+            "fn": "valgrind_phase(unsigned char*)",
+            "dir": "/tmp/memcheck-diagnostics-520kyf0a",
+            "file": "gcc-O2-hydrogen-key-only.cpp",
+            "line": "51"
+          },
+          {
+            "ip": "0x4011BC",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O2-hydrogen-key-only",
+            "fn": "main",
+            "dir": "/tmp/memcheck-diagnostics-520kyf0a",
+            "file": "gcc-O2-hydrogen-key-only.cpp",
+            "line": "90"
+          }
+        ],
+        "origin": []
+      }
+    ],
+    "xml": "gcc-O2-hydrogen-key-only.xml",
+    "log": "gcc-O2-hydrogen-key-only.log",
+    "binary": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O2-hydrogen-key-only",
+    "binary_sha256": "7d94f5715e0fdb8b47c4f87ca166f2e878a463648fe09d942c9af5d116f2e703",
+    "library": "hydrogen"
+  },
+  {
+    "id": "gcc-O2-hydrogen-encryption-only-taint",
+    "category": "diagnostic-encryption-only-taint",
+    "compiler": "gcc",
+    "optimization": "O2",
+    "exit": 0,
+    "seconds": 0.5143062289998852,
+    "xml_completed": true,
+    "error_contexts": 0,
+    "error_occurrences": 0,
+    "errors": [],
+    "xml": "gcc-O2-hydrogen-encryption-only-taint.xml",
+    "log": "gcc-O2-hydrogen-encryption-only-taint.log",
+    "binary": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O2-hydrogen-encryption-only-taint",
+    "binary_sha256": "01f8756d08d37318d429af27d946de21a6e6006e14f1178aee55f851d2b48e9c",
+    "library": "hydrogen"
+  },
+  {
+    "id": "gcc-O2-monocypher-encryption-only-taint",
+    "category": "diagnostic-encryption-only-taint",
+    "compiler": "gcc",
+    "optimization": "O2",
+    "exit": 0,
+    "seconds": 0.4615030080003635,
+    "xml_completed": true,
+    "error_contexts": 0,
+    "error_occurrences": 0,
+    "errors": [],
+    "xml": "gcc-O2-monocypher-encryption-only-taint.xml",
+    "log": "gcc-O2-monocypher-encryption-only-taint.log",
+    "binary": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O2-monocypher-encryption-only-taint",
+    "binary_sha256": "7549a698a04c230eea271db8fc3e9294719536472ea729ffa1eac5611b970048",
+    "library": "monocypher"
+  },
+  {
+    "id": "gcc-O2-hydrogen-mac-word--1",
+    "category": "diagnostic-mac-word",
+    "compiler": "gcc",
+    "optimization": "O2",
+    "exit": 99,
+    "seconds": 0.4975071910002953,
+    "xml_completed": true,
+    "error_contexts": 1,
+    "error_occurrences": 1,
+    "errors": [
+      {
+        "unique": "0x0",
+        "kind": "UninitCondition",
+        "what": "Conditional jump or move depends on uninitialised value(s)",
+        "occurrences": 1,
+        "stack": [
+          {
+            "ip": "0x40505A",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O2-mac-word-probe",
+            "fn": "hydro_secretbox_decrypt",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2/third_party/libhydrogen/impl",
+            "file": "secretbox.h",
+            "line": "231"
+          },
+          {
+            "ip": "0x4012E8",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O2-mac-word-probe",
+            "fn": "main",
+            "dir": "/tmp/memcheck-diagnostics-520kyf0a",
+            "file": "mac_word_probe.cpp",
+            "line": "21"
+          },
+          {
+            "ip": "0x4012C4",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O2-mac-word-probe",
+            "fn": "main",
+            "dir": "/tmp/memcheck-diagnostics-520kyf0a",
+            "file": "mac_word_probe.cpp",
+            "line": "21"
+          }
+        ],
+        "origin": []
+      }
+    ],
+    "xml": "gcc-O2-hydrogen-mac-word--1.xml",
+    "log": "gcc-O2-hydrogen-mac-word--1.log",
+    "binary": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O2-mac-word-probe",
+    "binary_sha256": "75ab68fc669811f72bf929a16e5a311e57f7d50e45cde0cd709f807a79fc337d",
+    "library": "hydrogen",
+    "modified_mac_word": -1
+  },
+  {
+    "id": "gcc-O2-hydrogen-mac-word-0",
+    "category": "diagnostic-mac-word",
+    "compiler": "gcc",
+    "optimization": "O2",
+    "exit": 99,
+    "seconds": 0.4999535699998887,
+    "xml_completed": true,
+    "error_contexts": 1,
+    "error_occurrences": 1,
+    "errors": [
+      {
+        "unique": "0x0",
+        "kind": "UninitCondition",
+        "what": "Conditional jump or move depends on uninitialised value(s)",
+        "occurrences": 1,
+        "stack": [
+          {
+            "ip": "0x40505A",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O2-mac-word-probe",
+            "fn": "hydro_secretbox_decrypt",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2/third_party/libhydrogen/impl",
+            "file": "secretbox.h",
+            "line": "231"
+          },
+          {
+            "ip": "0x4012E8",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O2-mac-word-probe",
+            "fn": "main",
+            "dir": "/tmp/memcheck-diagnostics-520kyf0a",
+            "file": "mac_word_probe.cpp",
+            "line": "21"
+          },
+          {
+            "ip": "0x4012C4",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O2-mac-word-probe",
+            "fn": "main",
+            "dir": "/tmp/memcheck-diagnostics-520kyf0a",
+            "file": "mac_word_probe.cpp",
+            "line": "21"
+          }
+        ],
+        "origin": []
+      }
+    ],
+    "xml": "gcc-O2-hydrogen-mac-word-0.xml",
+    "log": "gcc-O2-hydrogen-mac-word-0.log",
+    "binary": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O2-mac-word-probe",
+    "binary_sha256": "75ab68fc669811f72bf929a16e5a311e57f7d50e45cde0cd709f807a79fc337d",
+    "library": "hydrogen",
+    "modified_mac_word": 0
+  },
+  {
+    "id": "gcc-O2-hydrogen-mac-word-1",
+    "category": "diagnostic-mac-word",
+    "compiler": "gcc",
+    "optimization": "O2",
+    "exit": 99,
+    "seconds": 0.4924869989999934,
+    "xml_completed": true,
+    "error_contexts": 1,
+    "error_occurrences": 1,
+    "errors": [
+      {
+        "unique": "0x0",
+        "kind": "UninitCondition",
+        "what": "Conditional jump or move depends on uninitialised value(s)",
+        "occurrences": 1,
+        "stack": [
+          {
+            "ip": "0x40505A",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O2-mac-word-probe",
+            "fn": "hydro_secretbox_decrypt",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2/third_party/libhydrogen/impl",
+            "file": "secretbox.h",
+            "line": "231"
+          },
+          {
+            "ip": "0x4012E8",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O2-mac-word-probe",
+            "fn": "main",
+            "dir": "/tmp/memcheck-diagnostics-520kyf0a",
+            "file": "mac_word_probe.cpp",
+            "line": "21"
+          },
+          {
+            "ip": "0x4012C4",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O2-mac-word-probe",
+            "fn": "main",
+            "dir": "/tmp/memcheck-diagnostics-520kyf0a",
+            "file": "mac_word_probe.cpp",
+            "line": "21"
+          }
+        ],
+        "origin": []
+      }
+    ],
+    "xml": "gcc-O2-hydrogen-mac-word-1.xml",
+    "log": "gcc-O2-hydrogen-mac-word-1.log",
+    "binary": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O2-mac-word-probe",
+    "binary_sha256": "75ab68fc669811f72bf929a16e5a311e57f7d50e45cde0cd709f807a79fc337d",
+    "library": "hydrogen",
+    "modified_mac_word": 1
+  },
+  {
+    "id": "gcc-O2-hydrogen-mac-word-2",
+    "category": "diagnostic-mac-word",
+    "compiler": "gcc",
+    "optimization": "O2",
+    "exit": 99,
+    "seconds": 0.4956042579997302,
+    "xml_completed": true,
+    "error_contexts": 1,
+    "error_occurrences": 1,
+    "errors": [
+      {
+        "unique": "0x0",
+        "kind": "UninitCondition",
+        "what": "Conditional jump or move depends on uninitialised value(s)",
+        "occurrences": 1,
+        "stack": [
+          {
+            "ip": "0x40505A",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O2-mac-word-probe",
+            "fn": "hydro_secretbox_decrypt",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2/third_party/libhydrogen/impl",
+            "file": "secretbox.h",
+            "line": "231"
+          },
+          {
+            "ip": "0x4012E8",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O2-mac-word-probe",
+            "fn": "main",
+            "dir": "/tmp/memcheck-diagnostics-520kyf0a",
+            "file": "mac_word_probe.cpp",
+            "line": "21"
+          },
+          {
+            "ip": "0x4012C4",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O2-mac-word-probe",
+            "fn": "main",
+            "dir": "/tmp/memcheck-diagnostics-520kyf0a",
+            "file": "mac_word_probe.cpp",
+            "line": "21"
+          }
+        ],
+        "origin": []
+      }
+    ],
+    "xml": "gcc-O2-hydrogen-mac-word-2.xml",
+    "log": "gcc-O2-hydrogen-mac-word-2.log",
+    "binary": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O2-mac-word-probe",
+    "binary_sha256": "75ab68fc669811f72bf929a16e5a311e57f7d50e45cde0cd709f807a79fc337d",
+    "library": "hydrogen",
+    "modified_mac_word": 2
+  },
+  {
+    "id": "gcc-O2-hydrogen-mac-word-3",
+    "category": "diagnostic-mac-word",
+    "compiler": "gcc",
+    "optimization": "O2",
+    "exit": 99,
+    "seconds": 0.49849355300011666,
+    "xml_completed": true,
+    "error_contexts": 1,
+    "error_occurrences": 1,
+    "errors": [
+      {
+        "unique": "0x0",
+        "kind": "UninitCondition",
+        "what": "Conditional jump or move depends on uninitialised value(s)",
+        "occurrences": 1,
+        "stack": [
+          {
+            "ip": "0x40505A",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O2-mac-word-probe",
+            "fn": "hydro_secretbox_decrypt",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2/third_party/libhydrogen/impl",
+            "file": "secretbox.h",
+            "line": "231"
+          },
+          {
+            "ip": "0x4012E8",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O2-mac-word-probe",
+            "fn": "main",
+            "dir": "/tmp/memcheck-diagnostics-520kyf0a",
+            "file": "mac_word_probe.cpp",
+            "line": "21"
+          },
+          {
+            "ip": "0x4012C4",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O2-mac-word-probe",
+            "fn": "main",
+            "dir": "/tmp/memcheck-diagnostics-520kyf0a",
+            "file": "mac_word_probe.cpp",
+            "line": "21"
+          }
+        ],
+        "origin": []
+      }
+    ],
+    "xml": "gcc-O2-hydrogen-mac-word-3.xml",
+    "log": "gcc-O2-hydrogen-mac-word-3.log",
+    "binary": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O2-mac-word-probe",
+    "binary_sha256": "75ab68fc669811f72bf929a16e5a311e57f7d50e45cde0cd709f807a79fc337d",
+    "library": "hydrogen",
+    "modified_mac_word": 3
+  },
+  {
+    "id": "gcc-O3-hydrogen-key-only",
+    "category": "diagnostic-key-only",
+    "compiler": "gcc",
+    "optimization": "O3",
+    "exit": 99,
+    "seconds": 0.49149983799998154,
+    "xml_completed": true,
+    "error_contexts": 1,
+    "error_occurrences": 1,
+    "errors": [
+      {
+        "unique": "0x0",
+        "kind": "UninitCondition",
+        "what": "Conditional jump or move depends on uninitialised value(s)",
+        "occurrences": 1,
+        "stack": [
+          {
+            "ip": "0x409D31",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O3-hydrogen-key-only",
+            "fn": "hydro_secretbox_decrypt",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2/third_party/libhydrogen/impl",
+            "file": "secretbox.h",
+            "line": "231"
+          },
+          {
+            "ip": "0x401502",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O3-hydrogen-key-only",
+            "fn": "valgrind_phase(unsigned char*)",
+            "dir": "/tmp/memcheck-diagnostics-520kyf0a",
+            "file": "gcc-O3-hydrogen-key-only.cpp",
+            "line": "51"
+          },
+          {
+            "ip": "0x40115C",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O3-hydrogen-key-only",
+            "fn": "main",
+            "dir": "/tmp/memcheck-diagnostics-520kyf0a",
+            "file": "gcc-O3-hydrogen-key-only.cpp",
+            "line": "90"
+          },
+          {
+            "ip": "0x4014D9",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O3-hydrogen-key-only",
+            "fn": "valgrind_phase(unsigned char*)",
+            "dir": "/tmp/memcheck-diagnostics-520kyf0a",
+            "file": "gcc-O3-hydrogen-key-only.cpp",
+            "line": "51"
+          },
+          {
+            "ip": "0x40115C",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O3-hydrogen-key-only",
+            "fn": "main",
+            "dir": "/tmp/memcheck-diagnostics-520kyf0a",
+            "file": "gcc-O3-hydrogen-key-only.cpp",
+            "line": "90"
+          }
+        ],
+        "origin": []
+      }
+    ],
+    "xml": "gcc-O3-hydrogen-key-only.xml",
+    "log": "gcc-O3-hydrogen-key-only.log",
+    "binary": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O3-hydrogen-key-only",
+    "binary_sha256": "0ecd5a9db022c15d9deb353ca9ace90f2cc3e3c0c8e7eb2d87dfe44ab459b950",
+    "library": "hydrogen"
+  },
+  {
+    "id": "gcc-O3-hydrogen-encryption-only-taint",
+    "category": "diagnostic-encryption-only-taint",
+    "compiler": "gcc",
+    "optimization": "O3",
+    "exit": 0,
+    "seconds": 0.5036643149996962,
+    "xml_completed": true,
+    "error_contexts": 0,
+    "error_occurrences": 0,
+    "errors": [],
+    "xml": "gcc-O3-hydrogen-encryption-only-taint.xml",
+    "log": "gcc-O3-hydrogen-encryption-only-taint.log",
+    "binary": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O3-hydrogen-encryption-only-taint",
+    "binary_sha256": "3b7df8a8bb106b04d586a92a6eaa4dfc441207e83965fb83d99d8687decc423a",
+    "library": "hydrogen"
+  },
+  {
+    "id": "gcc-O3-monocypher-encryption-only-taint",
+    "category": "diagnostic-encryption-only-taint",
+    "compiler": "gcc",
+    "optimization": "O3",
+    "exit": 0,
+    "seconds": 0.47183788000074856,
+    "xml_completed": true,
+    "error_contexts": 0,
+    "error_occurrences": 0,
+    "errors": [],
+    "xml": "gcc-O3-monocypher-encryption-only-taint.xml",
+    "log": "gcc-O3-monocypher-encryption-only-taint.log",
+    "binary": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O3-monocypher-encryption-only-taint",
+    "binary_sha256": "ddbc7ad0237aab7194393bffaae36a2508f20d453b5e52df9013cc78a8887344",
+    "library": "monocypher"
+  },
+  {
+    "id": "gcc-O3-hydrogen-mac-word--1",
+    "category": "diagnostic-mac-word",
+    "compiler": "gcc",
+    "optimization": "O3",
+    "exit": 99,
+    "seconds": 0.5031476750000365,
+    "xml_completed": true,
+    "error_contexts": 1,
+    "error_occurrences": 1,
+    "errors": [
+      {
+        "unique": "0x0",
+        "kind": "UninitCondition",
+        "what": "Conditional jump or move depends on uninitialised value(s)",
+        "occurrences": 1,
+        "stack": [
+          {
+            "ip": "0x409B71",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O3-mac-word-probe",
+            "fn": "hydro_secretbox_decrypt",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2/third_party/libhydrogen/impl",
+            "file": "secretbox.h",
+            "line": "231"
+          },
+          {
+            "ip": "0x401288",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O3-mac-word-probe",
+            "fn": "main",
+            "dir": "/tmp/memcheck-diagnostics-520kyf0a",
+            "file": "mac_word_probe.cpp",
+            "line": "21"
+          },
+          {
+            "ip": "0x401264",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O3-mac-word-probe",
+            "fn": "main",
+            "dir": "/tmp/memcheck-diagnostics-520kyf0a",
+            "file": "mac_word_probe.cpp",
+            "line": "21"
+          }
+        ],
+        "origin": []
+      }
+    ],
+    "xml": "gcc-O3-hydrogen-mac-word--1.xml",
+    "log": "gcc-O3-hydrogen-mac-word--1.log",
+    "binary": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O3-mac-word-probe",
+    "binary_sha256": "490b1bc4ac51953948dbfb95d062ed1047e7afd90ca7c889404ed62073d7edb3",
+    "library": "hydrogen",
+    "modified_mac_word": -1
+  },
+  {
+    "id": "gcc-O3-hydrogen-mac-word-0",
+    "category": "diagnostic-mac-word",
+    "compiler": "gcc",
+    "optimization": "O3",
+    "exit": 99,
+    "seconds": 0.48837770499994804,
+    "xml_completed": true,
+    "error_contexts": 1,
+    "error_occurrences": 1,
+    "errors": [
+      {
+        "unique": "0x0",
+        "kind": "UninitCondition",
+        "what": "Conditional jump or move depends on uninitialised value(s)",
+        "occurrences": 1,
+        "stack": [
+          {
+            "ip": "0x409B71",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O3-mac-word-probe",
+            "fn": "hydro_secretbox_decrypt",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2/third_party/libhydrogen/impl",
+            "file": "secretbox.h",
+            "line": "231"
+          },
+          {
+            "ip": "0x401288",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O3-mac-word-probe",
+            "fn": "main",
+            "dir": "/tmp/memcheck-diagnostics-520kyf0a",
+            "file": "mac_word_probe.cpp",
+            "line": "21"
+          },
+          {
+            "ip": "0x401264",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O3-mac-word-probe",
+            "fn": "main",
+            "dir": "/tmp/memcheck-diagnostics-520kyf0a",
+            "file": "mac_word_probe.cpp",
+            "line": "21"
+          }
+        ],
+        "origin": []
+      }
+    ],
+    "xml": "gcc-O3-hydrogen-mac-word-0.xml",
+    "log": "gcc-O3-hydrogen-mac-word-0.log",
+    "binary": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O3-mac-word-probe",
+    "binary_sha256": "490b1bc4ac51953948dbfb95d062ed1047e7afd90ca7c889404ed62073d7edb3",
+    "library": "hydrogen",
+    "modified_mac_word": 0
+  },
+  {
+    "id": "gcc-O3-hydrogen-mac-word-1",
+    "category": "diagnostic-mac-word",
+    "compiler": "gcc",
+    "optimization": "O3",
+    "exit": 99,
+    "seconds": 0.4869713359994421,
+    "xml_completed": true,
+    "error_contexts": 1,
+    "error_occurrences": 1,
+    "errors": [
+      {
+        "unique": "0x0",
+        "kind": "UninitCondition",
+        "what": "Conditional jump or move depends on uninitialised value(s)",
+        "occurrences": 1,
+        "stack": [
+          {
+            "ip": "0x409B71",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O3-mac-word-probe",
+            "fn": "hydro_secretbox_decrypt",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2/third_party/libhydrogen/impl",
+            "file": "secretbox.h",
+            "line": "231"
+          },
+          {
+            "ip": "0x401288",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O3-mac-word-probe",
+            "fn": "main",
+            "dir": "/tmp/memcheck-diagnostics-520kyf0a",
+            "file": "mac_word_probe.cpp",
+            "line": "21"
+          },
+          {
+            "ip": "0x401264",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O3-mac-word-probe",
+            "fn": "main",
+            "dir": "/tmp/memcheck-diagnostics-520kyf0a",
+            "file": "mac_word_probe.cpp",
+            "line": "21"
+          }
+        ],
+        "origin": []
+      }
+    ],
+    "xml": "gcc-O3-hydrogen-mac-word-1.xml",
+    "log": "gcc-O3-hydrogen-mac-word-1.log",
+    "binary": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O3-mac-word-probe",
+    "binary_sha256": "490b1bc4ac51953948dbfb95d062ed1047e7afd90ca7c889404ed62073d7edb3",
+    "library": "hydrogen",
+    "modified_mac_word": 1
+  },
+  {
+    "id": "gcc-O3-hydrogen-mac-word-2",
+    "category": "diagnostic-mac-word",
+    "compiler": "gcc",
+    "optimization": "O3",
+    "exit": 99,
+    "seconds": 0.4900770490003197,
+    "xml_completed": true,
+    "error_contexts": 1,
+    "error_occurrences": 1,
+    "errors": [
+      {
+        "unique": "0x0",
+        "kind": "UninitCondition",
+        "what": "Conditional jump or move depends on uninitialised value(s)",
+        "occurrences": 1,
+        "stack": [
+          {
+            "ip": "0x409B71",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O3-mac-word-probe",
+            "fn": "hydro_secretbox_decrypt",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2/third_party/libhydrogen/impl",
+            "file": "secretbox.h",
+            "line": "231"
+          },
+          {
+            "ip": "0x401288",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O3-mac-word-probe",
+            "fn": "main",
+            "dir": "/tmp/memcheck-diagnostics-520kyf0a",
+            "file": "mac_word_probe.cpp",
+            "line": "21"
+          },
+          {
+            "ip": "0x401264",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O3-mac-word-probe",
+            "fn": "main",
+            "dir": "/tmp/memcheck-diagnostics-520kyf0a",
+            "file": "mac_word_probe.cpp",
+            "line": "21"
+          }
+        ],
+        "origin": []
+      }
+    ],
+    "xml": "gcc-O3-hydrogen-mac-word-2.xml",
+    "log": "gcc-O3-hydrogen-mac-word-2.log",
+    "binary": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O3-mac-word-probe",
+    "binary_sha256": "490b1bc4ac51953948dbfb95d062ed1047e7afd90ca7c889404ed62073d7edb3",
+    "library": "hydrogen",
+    "modified_mac_word": 2
+  },
+  {
+    "id": "gcc-O3-hydrogen-mac-word-3",
+    "category": "diagnostic-mac-word",
+    "compiler": "gcc",
+    "optimization": "O3",
+    "exit": 99,
+    "seconds": 0.4899000879995583,
+    "xml_completed": true,
+    "error_contexts": 1,
+    "error_occurrences": 1,
+    "errors": [
+      {
+        "unique": "0x0",
+        "kind": "UninitCondition",
+        "what": "Conditional jump or move depends on uninitialised value(s)",
+        "occurrences": 1,
+        "stack": [
+          {
+            "ip": "0x409B71",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O3-mac-word-probe",
+            "fn": "hydro_secretbox_decrypt",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2/third_party/libhydrogen/impl",
+            "file": "secretbox.h",
+            "line": "231"
+          },
+          {
+            "ip": "0x401288",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O3-mac-word-probe",
+            "fn": "main",
+            "dir": "/tmp/memcheck-diagnostics-520kyf0a",
+            "file": "mac_word_probe.cpp",
+            "line": "21"
+          },
+          {
+            "ip": "0x401264",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O3-mac-word-probe",
+            "fn": "main",
+            "dir": "/tmp/memcheck-diagnostics-520kyf0a",
+            "file": "mac_word_probe.cpp",
+            "line": "21"
+          }
+        ],
+        "origin": []
+      }
+    ],
+    "xml": "gcc-O3-hydrogen-mac-word-3.xml",
+    "log": "gcc-O3-hydrogen-mac-word-3.log",
+    "binary": "/tmp/memcheck-diagnostics-520kyf0a/gcc-O3-mac-word-probe",
+    "binary_sha256": "490b1bc4ac51953948dbfb95d062ed1047e7afd90ca7c889404ed62073d7edb3",
+    "library": "hydrogen",
+    "modified_mac_word": 3
+  },
+  {
+    "id": "clang-O0-hydrogen-key-only",
+    "category": "diagnostic-key-only",
+    "compiler": "clang",
+    "optimization": "O0",
+    "exit": 99,
+    "seconds": 0.4706917359999352,
+    "xml_completed": true,
+    "error_contexts": 1,
+    "error_occurrences": 1,
+    "errors": [
+      {
+        "unique": "0x0",
+        "kind": "UninitCondition",
+        "what": "Conditional jump or move depends on uninitialised value(s)",
+        "occurrences": 1,
+        "stack": [
+          {
+            "ip": "0x4002EA6",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O0-hydrogen-key-only",
+            "fn": "hydro_secretbox_decrypt",
+            "dir": "third_party/libhydrogen/impl",
+            "file": "secretbox.h",
+            "line": "231"
+          },
+          {
+            "ip": "0x40014D9",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O0-hydrogen-key-only",
+            "fn": "valgrind_phase(unsigned char*)",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/clang-O0-hydrogen-key-only.cpp",
+            "line": "51"
+          },
+          {
+            "ip": "0x400171B",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O0-hydrogen-key-only",
+            "fn": "main",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/clang-O0-hydrogen-key-only.cpp",
+            "line": "90"
+          },
+          {
+            "ip": "0x40014A4",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O0-hydrogen-key-only",
+            "fn": "valgrind_phase(unsigned char*)",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/clang-O0-hydrogen-key-only.cpp",
+            "line": "48"
+          },
+          {
+            "ip": "0x400171B",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O0-hydrogen-key-only",
+            "fn": "main",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/clang-O0-hydrogen-key-only.cpp",
+            "line": "90"
+          }
+        ],
+        "origin": []
+      }
+    ],
+    "xml": "clang-O0-hydrogen-key-only.xml",
+    "log": "clang-O0-hydrogen-key-only.log",
+    "binary": "/tmp/memcheck-diagnostics-520kyf0a/clang-O0-hydrogen-key-only",
+    "binary_sha256": "dd7a1c6ea58fa47e3ace591ed8b2bc552d24f48b9dabdde290af094ad40cd6e3",
+    "library": "hydrogen"
+  },
+  {
+    "id": "clang-O0-hydrogen-encryption-only-taint",
+    "category": "diagnostic-encryption-only-taint",
+    "compiler": "clang",
+    "optimization": "O0",
+    "exit": 0,
+    "seconds": 0.44691631400019105,
+    "xml_completed": true,
+    "error_contexts": 0,
+    "error_occurrences": 0,
+    "errors": [],
+    "xml": "clang-O0-hydrogen-encryption-only-taint.xml",
+    "log": "clang-O0-hydrogen-encryption-only-taint.log",
+    "binary": "/tmp/memcheck-diagnostics-520kyf0a/clang-O0-hydrogen-encryption-only-taint",
+    "binary_sha256": "b534aac6e76b95dd6999a55a1e394f499a5bdf7a9776fbd99a84e0081871cefd",
+    "library": "hydrogen"
+  },
+  {
+    "id": "clang-O0-monocypher-encryption-only-taint",
+    "category": "diagnostic-encryption-only-taint",
+    "compiler": "clang",
+    "optimization": "O0",
+    "exit": 0,
+    "seconds": 0.45938706700053444,
+    "xml_completed": true,
+    "error_contexts": 0,
+    "error_occurrences": 0,
+    "errors": [],
+    "xml": "clang-O0-monocypher-encryption-only-taint.xml",
+    "log": "clang-O0-monocypher-encryption-only-taint.log",
+    "binary": "/tmp/memcheck-diagnostics-520kyf0a/clang-O0-monocypher-encryption-only-taint",
+    "binary_sha256": "03e42eb7b17383d10ccb589908e34af7abaf6d687c04d8c8c5a6a99d88b6ea41",
+    "library": "monocypher"
+  },
+  {
+    "id": "clang-O0-hydrogen-mac-word--1",
+    "category": "diagnostic-mac-word",
+    "compiler": "clang",
+    "optimization": "O0",
+    "exit": 99,
+    "seconds": 0.46182228100042266,
+    "xml_completed": true,
+    "error_contexts": 1,
+    "error_occurrences": 1,
+    "errors": [
+      {
+        "unique": "0x0",
+        "kind": "UninitCondition",
+        "what": "Conditional jump or move depends on uninitialised value(s)",
+        "occurrences": 1,
+        "stack": [
+          {
+            "ip": "0x4002CC6",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O0-mac-word-probe",
+            "fn": "hydro_secretbox_decrypt",
+            "dir": "third_party/libhydrogen/impl",
+            "file": "secretbox.h",
+            "line": "231"
+          },
+          {
+            "ip": "0x4001378",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O0-mac-word-probe",
+            "fn": "main",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp",
+            "line": "21"
+          },
+          {
+            "ip": "0x4001346",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O0-mac-word-probe",
+            "fn": "main",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp",
+            "line": "20"
+          }
+        ],
+        "origin": []
+      }
+    ],
+    "xml": "clang-O0-hydrogen-mac-word--1.xml",
+    "log": "clang-O0-hydrogen-mac-word--1.log",
+    "binary": "/tmp/memcheck-diagnostics-520kyf0a/clang-O0-mac-word-probe",
+    "binary_sha256": "cd1d84cecfa8fab150b0bac008d0223b8cc55cf37dbadb8bb9461a60016dfb3d",
+    "library": "hydrogen",
+    "modified_mac_word": -1
+  },
+  {
+    "id": "clang-O0-hydrogen-mac-word-0",
+    "category": "diagnostic-mac-word",
+    "compiler": "clang",
+    "optimization": "O0",
+    "exit": 99,
+    "seconds": 0.4793839920002938,
+    "xml_completed": true,
+    "error_contexts": 1,
+    "error_occurrences": 1,
+    "errors": [
+      {
+        "unique": "0x0",
+        "kind": "UninitCondition",
+        "what": "Conditional jump or move depends on uninitialised value(s)",
+        "occurrences": 1,
+        "stack": [
+          {
+            "ip": "0x4002CC6",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O0-mac-word-probe",
+            "fn": "hydro_secretbox_decrypt",
+            "dir": "third_party/libhydrogen/impl",
+            "file": "secretbox.h",
+            "line": "231"
+          },
+          {
+            "ip": "0x4001378",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O0-mac-word-probe",
+            "fn": "main",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp",
+            "line": "21"
+          },
+          {
+            "ip": "0x4001346",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O0-mac-word-probe",
+            "fn": "main",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp",
+            "line": "20"
+          }
+        ],
+        "origin": []
+      }
+    ],
+    "xml": "clang-O0-hydrogen-mac-word-0.xml",
+    "log": "clang-O0-hydrogen-mac-word-0.log",
+    "binary": "/tmp/memcheck-diagnostics-520kyf0a/clang-O0-mac-word-probe",
+    "binary_sha256": "cd1d84cecfa8fab150b0bac008d0223b8cc55cf37dbadb8bb9461a60016dfb3d",
+    "library": "hydrogen",
+    "modified_mac_word": 0
+  },
+  {
+    "id": "clang-O0-hydrogen-mac-word-1",
+    "category": "diagnostic-mac-word",
+    "compiler": "clang",
+    "optimization": "O0",
+    "exit": 99,
+    "seconds": 0.45119015500040405,
+    "xml_completed": true,
+    "error_contexts": 1,
+    "error_occurrences": 1,
+    "errors": [
+      {
+        "unique": "0x0",
+        "kind": "UninitCondition",
+        "what": "Conditional jump or move depends on uninitialised value(s)",
+        "occurrences": 1,
+        "stack": [
+          {
+            "ip": "0x4002CC6",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O0-mac-word-probe",
+            "fn": "hydro_secretbox_decrypt",
+            "dir": "third_party/libhydrogen/impl",
+            "file": "secretbox.h",
+            "line": "231"
+          },
+          {
+            "ip": "0x4001378",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O0-mac-word-probe",
+            "fn": "main",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp",
+            "line": "21"
+          },
+          {
+            "ip": "0x4001346",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O0-mac-word-probe",
+            "fn": "main",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp",
+            "line": "20"
+          }
+        ],
+        "origin": []
+      }
+    ],
+    "xml": "clang-O0-hydrogen-mac-word-1.xml",
+    "log": "clang-O0-hydrogen-mac-word-1.log",
+    "binary": "/tmp/memcheck-diagnostics-520kyf0a/clang-O0-mac-word-probe",
+    "binary_sha256": "cd1d84cecfa8fab150b0bac008d0223b8cc55cf37dbadb8bb9461a60016dfb3d",
+    "library": "hydrogen",
+    "modified_mac_word": 1
+  },
+  {
+    "id": "clang-O0-hydrogen-mac-word-2",
+    "category": "diagnostic-mac-word",
+    "compiler": "clang",
+    "optimization": "O0",
+    "exit": 99,
+    "seconds": 0.4572800140003892,
+    "xml_completed": true,
+    "error_contexts": 1,
+    "error_occurrences": 1,
+    "errors": [
+      {
+        "unique": "0x0",
+        "kind": "UninitCondition",
+        "what": "Conditional jump or move depends on uninitialised value(s)",
+        "occurrences": 1,
+        "stack": [
+          {
+            "ip": "0x4002CC6",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O0-mac-word-probe",
+            "fn": "hydro_secretbox_decrypt",
+            "dir": "third_party/libhydrogen/impl",
+            "file": "secretbox.h",
+            "line": "231"
+          },
+          {
+            "ip": "0x4001378",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O0-mac-word-probe",
+            "fn": "main",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp",
+            "line": "21"
+          },
+          {
+            "ip": "0x4001346",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O0-mac-word-probe",
+            "fn": "main",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp",
+            "line": "20"
+          }
+        ],
+        "origin": []
+      }
+    ],
+    "xml": "clang-O0-hydrogen-mac-word-2.xml",
+    "log": "clang-O0-hydrogen-mac-word-2.log",
+    "binary": "/tmp/memcheck-diagnostics-520kyf0a/clang-O0-mac-word-probe",
+    "binary_sha256": "cd1d84cecfa8fab150b0bac008d0223b8cc55cf37dbadb8bb9461a60016dfb3d",
+    "library": "hydrogen",
+    "modified_mac_word": 2
+  },
+  {
+    "id": "clang-O0-hydrogen-mac-word-3",
+    "category": "diagnostic-mac-word",
+    "compiler": "clang",
+    "optimization": "O0",
+    "exit": 99,
+    "seconds": 0.4523061449999659,
+    "xml_completed": true,
+    "error_contexts": 1,
+    "error_occurrences": 1,
+    "errors": [
+      {
+        "unique": "0x0",
+        "kind": "UninitCondition",
+        "what": "Conditional jump or move depends on uninitialised value(s)",
+        "occurrences": 1,
+        "stack": [
+          {
+            "ip": "0x4002CC6",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O0-mac-word-probe",
+            "fn": "hydro_secretbox_decrypt",
+            "dir": "third_party/libhydrogen/impl",
+            "file": "secretbox.h",
+            "line": "231"
+          },
+          {
+            "ip": "0x4001378",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O0-mac-word-probe",
+            "fn": "main",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp",
+            "line": "21"
+          },
+          {
+            "ip": "0x4001346",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O0-mac-word-probe",
+            "fn": "main",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp",
+            "line": "20"
+          }
+        ],
+        "origin": []
+      }
+    ],
+    "xml": "clang-O0-hydrogen-mac-word-3.xml",
+    "log": "clang-O0-hydrogen-mac-word-3.log",
+    "binary": "/tmp/memcheck-diagnostics-520kyf0a/clang-O0-mac-word-probe",
+    "binary_sha256": "cd1d84cecfa8fab150b0bac008d0223b8cc55cf37dbadb8bb9461a60016dfb3d",
+    "library": "hydrogen",
+    "modified_mac_word": 3
+  },
+  {
+    "id": "clang-O1-hydrogen-key-only",
+    "category": "diagnostic-key-only",
+    "compiler": "clang",
+    "optimization": "O1",
+    "exit": 99,
+    "seconds": 0.4589608509995742,
+    "xml_completed": true,
+    "error_contexts": 1,
+    "error_occurrences": 1,
+    "errors": [
+      {
+        "unique": "0x0",
+        "kind": "UninitCondition",
+        "what": "Conditional jump or move depends on uninitialised value(s)",
+        "occurrences": 1,
+        "stack": [
+          {
+            "ip": "0x40062C7",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O1-hydrogen-key-only",
+            "fn": "hydro_secretbox_decrypt",
+            "dir": "third_party/libhydrogen/impl",
+            "file": "secretbox.h",
+            "line": "231"
+          },
+          {
+            "ip": "0x400141A",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O1-hydrogen-key-only",
+            "fn": "valgrind_phase(unsigned char*)",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/clang-O1-hydrogen-key-only.cpp",
+            "line": "51"
+          },
+          {
+            "ip": "0x40015D0",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O1-hydrogen-key-only",
+            "fn": "main",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/clang-O1-hydrogen-key-only.cpp",
+            "line": "90"
+          },
+          {
+            "ip": "0x40013F0",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O1-hydrogen-key-only",
+            "fn": "valgrind_phase(unsigned char*)",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/clang-O1-hydrogen-key-only.cpp",
+            "line": "48"
+          },
+          {
+            "ip": "0x40015D0",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O1-hydrogen-key-only",
+            "fn": "main",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/clang-O1-hydrogen-key-only.cpp",
+            "line": "90"
+          }
+        ],
+        "origin": []
+      }
+    ],
+    "xml": "clang-O1-hydrogen-key-only.xml",
+    "log": "clang-O1-hydrogen-key-only.log",
+    "binary": "/tmp/memcheck-diagnostics-520kyf0a/clang-O1-hydrogen-key-only",
+    "binary_sha256": "2d61004b99e19ce9bb81116d12dfae54955dd79d699edc3acde52961b081ff76",
+    "library": "hydrogen"
+  },
+  {
+    "id": "clang-O1-hydrogen-encryption-only-taint",
+    "category": "diagnostic-encryption-only-taint",
+    "compiler": "clang",
+    "optimization": "O1",
+    "exit": 0,
+    "seconds": 0.4654528540004321,
+    "xml_completed": true,
+    "error_contexts": 0,
+    "error_occurrences": 0,
+    "errors": [],
+    "xml": "clang-O1-hydrogen-encryption-only-taint.xml",
+    "log": "clang-O1-hydrogen-encryption-only-taint.log",
+    "binary": "/tmp/memcheck-diagnostics-520kyf0a/clang-O1-hydrogen-encryption-only-taint",
+    "binary_sha256": "46be45e65d1dd1c33f1c198a7ec2435c1271d3d52ea08adc110a436c4a401352",
+    "library": "hydrogen"
+  },
+  {
+    "id": "clang-O1-monocypher-encryption-only-taint",
+    "category": "diagnostic-encryption-only-taint",
+    "compiler": "clang",
+    "optimization": "O1",
+    "exit": 0,
+    "seconds": 0.45377283800007717,
+    "xml_completed": true,
+    "error_contexts": 0,
+    "error_occurrences": 0,
+    "errors": [],
+    "xml": "clang-O1-monocypher-encryption-only-taint.xml",
+    "log": "clang-O1-monocypher-encryption-only-taint.log",
+    "binary": "/tmp/memcheck-diagnostics-520kyf0a/clang-O1-monocypher-encryption-only-taint",
+    "binary_sha256": "019321d1cc45a7eeb994b9e7c9fc66062ae7079676f10eb421992c4c693f0836",
+    "library": "monocypher"
+  },
+  {
+    "id": "clang-O1-hydrogen-mac-word--1",
+    "category": "diagnostic-mac-word",
+    "compiler": "clang",
+    "optimization": "O1",
+    "exit": 99,
+    "seconds": 0.4601780659995711,
+    "xml_completed": true,
+    "error_contexts": 1,
+    "error_occurrences": 1,
+    "errors": [
+      {
+        "unique": "0x0",
+        "kind": "UninitCondition",
+        "what": "Conditional jump or move depends on uninitialised value(s)",
+        "occurrences": 1,
+        "stack": [
+          {
+            "ip": "0x4006177",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O1-mac-word-probe",
+            "fn": "hydro_secretbox_decrypt",
+            "dir": "third_party/libhydrogen/impl",
+            "file": "secretbox.h",
+            "line": "231"
+          },
+          {
+            "ip": "0x4001330",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O1-mac-word-probe",
+            "fn": "main",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp",
+            "line": "21"
+          },
+          {
+            "ip": "0x4001303",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O1-mac-word-probe",
+            "fn": "main",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp",
+            "line": "20"
+          }
+        ],
+        "origin": []
+      }
+    ],
+    "xml": "clang-O1-hydrogen-mac-word--1.xml",
+    "log": "clang-O1-hydrogen-mac-word--1.log",
+    "binary": "/tmp/memcheck-diagnostics-520kyf0a/clang-O1-mac-word-probe",
+    "binary_sha256": "faa1cbd085eeaf775d256a344ecbb9eb574c8a0296ec063e0624ac0837308190",
+    "library": "hydrogen",
+    "modified_mac_word": -1
+  },
+  {
+    "id": "clang-O1-hydrogen-mac-word-0",
+    "category": "diagnostic-mac-word",
+    "compiler": "clang",
+    "optimization": "O1",
+    "exit": 99,
+    "seconds": 0.4690949659998296,
+    "xml_completed": true,
+    "error_contexts": 1,
+    "error_occurrences": 1,
+    "errors": [
+      {
+        "unique": "0x0",
+        "kind": "UninitCondition",
+        "what": "Conditional jump or move depends on uninitialised value(s)",
+        "occurrences": 1,
+        "stack": [
+          {
+            "ip": "0x4006177",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O1-mac-word-probe",
+            "fn": "hydro_secretbox_decrypt",
+            "dir": "third_party/libhydrogen/impl",
+            "file": "secretbox.h",
+            "line": "231"
+          },
+          {
+            "ip": "0x4001330",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O1-mac-word-probe",
+            "fn": "main",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp",
+            "line": "21"
+          },
+          {
+            "ip": "0x4001303",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O1-mac-word-probe",
+            "fn": "main",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp",
+            "line": "20"
+          }
+        ],
+        "origin": []
+      }
+    ],
+    "xml": "clang-O1-hydrogen-mac-word-0.xml",
+    "log": "clang-O1-hydrogen-mac-word-0.log",
+    "binary": "/tmp/memcheck-diagnostics-520kyf0a/clang-O1-mac-word-probe",
+    "binary_sha256": "faa1cbd085eeaf775d256a344ecbb9eb574c8a0296ec063e0624ac0837308190",
+    "library": "hydrogen",
+    "modified_mac_word": 0
+  },
+  {
+    "id": "clang-O1-hydrogen-mac-word-1",
+    "category": "diagnostic-mac-word",
+    "compiler": "clang",
+    "optimization": "O1",
+    "exit": 99,
+    "seconds": 0.46066686599988316,
+    "xml_completed": true,
+    "error_contexts": 1,
+    "error_occurrences": 1,
+    "errors": [
+      {
+        "unique": "0x0",
+        "kind": "UninitCondition",
+        "what": "Conditional jump or move depends on uninitialised value(s)",
+        "occurrences": 1,
+        "stack": [
+          {
+            "ip": "0x4006177",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O1-mac-word-probe",
+            "fn": "hydro_secretbox_decrypt",
+            "dir": "third_party/libhydrogen/impl",
+            "file": "secretbox.h",
+            "line": "231"
+          },
+          {
+            "ip": "0x4001330",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O1-mac-word-probe",
+            "fn": "main",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp",
+            "line": "21"
+          },
+          {
+            "ip": "0x4001303",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O1-mac-word-probe",
+            "fn": "main",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp",
+            "line": "20"
+          }
+        ],
+        "origin": []
+      }
+    ],
+    "xml": "clang-O1-hydrogen-mac-word-1.xml",
+    "log": "clang-O1-hydrogen-mac-word-1.log",
+    "binary": "/tmp/memcheck-diagnostics-520kyf0a/clang-O1-mac-word-probe",
+    "binary_sha256": "faa1cbd085eeaf775d256a344ecbb9eb574c8a0296ec063e0624ac0837308190",
+    "library": "hydrogen",
+    "modified_mac_word": 1
+  },
+  {
+    "id": "clang-O1-hydrogen-mac-word-2",
+    "category": "diagnostic-mac-word",
+    "compiler": "clang",
+    "optimization": "O1",
+    "exit": 99,
+    "seconds": 0.45898055900033796,
+    "xml_completed": true,
+    "error_contexts": 1,
+    "error_occurrences": 1,
+    "errors": [
+      {
+        "unique": "0x0",
+        "kind": "UninitCondition",
+        "what": "Conditional jump or move depends on uninitialised value(s)",
+        "occurrences": 1,
+        "stack": [
+          {
+            "ip": "0x4006177",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O1-mac-word-probe",
+            "fn": "hydro_secretbox_decrypt",
+            "dir": "third_party/libhydrogen/impl",
+            "file": "secretbox.h",
+            "line": "231"
+          },
+          {
+            "ip": "0x4001330",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O1-mac-word-probe",
+            "fn": "main",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp",
+            "line": "21"
+          },
+          {
+            "ip": "0x4001303",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O1-mac-word-probe",
+            "fn": "main",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp",
+            "line": "20"
+          }
+        ],
+        "origin": []
+      }
+    ],
+    "xml": "clang-O1-hydrogen-mac-word-2.xml",
+    "log": "clang-O1-hydrogen-mac-word-2.log",
+    "binary": "/tmp/memcheck-diagnostics-520kyf0a/clang-O1-mac-word-probe",
+    "binary_sha256": "faa1cbd085eeaf775d256a344ecbb9eb574c8a0296ec063e0624ac0837308190",
+    "library": "hydrogen",
+    "modified_mac_word": 2
+  },
+  {
+    "id": "clang-O1-hydrogen-mac-word-3",
+    "category": "diagnostic-mac-word",
+    "compiler": "clang",
+    "optimization": "O1",
+    "exit": 99,
+    "seconds": 0.4572150000003603,
+    "xml_completed": true,
+    "error_contexts": 1,
+    "error_occurrences": 1,
+    "errors": [
+      {
+        "unique": "0x0",
+        "kind": "UninitCondition",
+        "what": "Conditional jump or move depends on uninitialised value(s)",
+        "occurrences": 1,
+        "stack": [
+          {
+            "ip": "0x4006177",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O1-mac-word-probe",
+            "fn": "hydro_secretbox_decrypt",
+            "dir": "third_party/libhydrogen/impl",
+            "file": "secretbox.h",
+            "line": "231"
+          },
+          {
+            "ip": "0x4001330",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O1-mac-word-probe",
+            "fn": "main",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp",
+            "line": "21"
+          },
+          {
+            "ip": "0x4001303",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O1-mac-word-probe",
+            "fn": "main",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp",
+            "line": "20"
+          }
+        ],
+        "origin": []
+      }
+    ],
+    "xml": "clang-O1-hydrogen-mac-word-3.xml",
+    "log": "clang-O1-hydrogen-mac-word-3.log",
+    "binary": "/tmp/memcheck-diagnostics-520kyf0a/clang-O1-mac-word-probe",
+    "binary_sha256": "faa1cbd085eeaf775d256a344ecbb9eb574c8a0296ec063e0624ac0837308190",
+    "library": "hydrogen",
+    "modified_mac_word": 3
+  },
+  {
+    "id": "clang-O2-hydrogen-key-only",
+    "category": "diagnostic-key-only",
+    "compiler": "clang",
+    "optimization": "O2",
+    "exit": 99,
+    "seconds": 0.4582299489993602,
+    "xml_completed": true,
+    "error_contexts": 4,
+    "error_occurrences": 4,
+    "errors": [
+      {
+        "unique": "0x0",
+        "kind": "UninitCondition",
+        "what": "Conditional jump or move depends on uninitialised value(s)",
+        "occurrences": 1,
+        "stack": [
+          {
+            "ip": "0x4006BB8",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O2-hydrogen-key-only",
+            "fn": "hydro_secretbox_decrypt",
+            "dir": "third_party/libhydrogen/impl",
+            "file": "secretbox.h",
+            "line": "231"
+          },
+          {
+            "ip": "0x400141A",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O2-hydrogen-key-only",
+            "fn": "valgrind_phase(unsigned char*)",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/clang-O2-hydrogen-key-only.cpp",
+            "line": "51"
+          },
+          {
+            "ip": "0x40015D0",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O2-hydrogen-key-only",
+            "fn": "main",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/clang-O2-hydrogen-key-only.cpp",
+            "line": "90"
+          },
+          {
+            "ip": "0x40013F0",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O2-hydrogen-key-only",
+            "fn": "valgrind_phase(unsigned char*)",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/clang-O2-hydrogen-key-only.cpp",
+            "line": "48"
+          },
+          {
+            "ip": "0x40015D0",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O2-hydrogen-key-only",
+            "fn": "main",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/clang-O2-hydrogen-key-only.cpp",
+            "line": "90"
+          }
+        ],
+        "origin": []
+      },
+      {
+        "unique": "0x1",
+        "kind": "UninitCondition",
+        "what": "Conditional jump or move depends on uninitialised value(s)",
+        "occurrences": 1,
+        "stack": [
+          {
+            "ip": "0x4006BBE",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O2-hydrogen-key-only",
+            "fn": "hydro_secretbox_decrypt",
+            "dir": "third_party/libhydrogen/impl",
+            "file": "secretbox.h",
+            "line": "231"
+          },
+          {
+            "ip": "0x400141A",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O2-hydrogen-key-only",
+            "fn": "valgrind_phase(unsigned char*)",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/clang-O2-hydrogen-key-only.cpp",
+            "line": "51"
+          },
+          {
+            "ip": "0x40015D0",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O2-hydrogen-key-only",
+            "fn": "main",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/clang-O2-hydrogen-key-only.cpp",
+            "line": "90"
+          },
+          {
+            "ip": "0x40013F0",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O2-hydrogen-key-only",
+            "fn": "valgrind_phase(unsigned char*)",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/clang-O2-hydrogen-key-only.cpp",
+            "line": "48"
+          },
+          {
+            "ip": "0x40015D0",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O2-hydrogen-key-only",
+            "fn": "main",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/clang-O2-hydrogen-key-only.cpp",
+            "line": "90"
+          }
+        ],
+        "origin": []
+      },
+      {
+        "unique": "0x2",
+        "kind": "UninitCondition",
+        "what": "Conditional jump or move depends on uninitialised value(s)",
+        "occurrences": 1,
+        "stack": [
+          {
+            "ip": "0x4006BC4",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O2-hydrogen-key-only",
+            "fn": "hydro_secretbox_decrypt",
+            "dir": "third_party/libhydrogen/impl",
+            "file": "secretbox.h",
+            "line": "231"
+          },
+          {
+            "ip": "0x400141A",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O2-hydrogen-key-only",
+            "fn": "valgrind_phase(unsigned char*)",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/clang-O2-hydrogen-key-only.cpp",
+            "line": "51"
+          },
+          {
+            "ip": "0x40015D0",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O2-hydrogen-key-only",
+            "fn": "main",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/clang-O2-hydrogen-key-only.cpp",
+            "line": "90"
+          },
+          {
+            "ip": "0x40013F0",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O2-hydrogen-key-only",
+            "fn": "valgrind_phase(unsigned char*)",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/clang-O2-hydrogen-key-only.cpp",
+            "line": "48"
+          },
+          {
+            "ip": "0x40015D0",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O2-hydrogen-key-only",
+            "fn": "main",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/clang-O2-hydrogen-key-only.cpp",
+            "line": "90"
+          }
+        ],
+        "origin": []
+      },
+      {
+        "unique": "0x3",
+        "kind": "UninitCondition",
+        "what": "Conditional jump or move depends on uninitialised value(s)",
+        "occurrences": 1,
+        "stack": [
+          {
+            "ip": "0x4006BCC",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O2-hydrogen-key-only",
+            "fn": "hydro_secretbox_decrypt",
+            "dir": "third_party/libhydrogen/impl",
+            "file": "secretbox.h",
+            "line": "231"
+          },
+          {
+            "ip": "0x400141A",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O2-hydrogen-key-only",
+            "fn": "valgrind_phase(unsigned char*)",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/clang-O2-hydrogen-key-only.cpp",
+            "line": "51"
+          },
+          {
+            "ip": "0x40015D0",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O2-hydrogen-key-only",
+            "fn": "main",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/clang-O2-hydrogen-key-only.cpp",
+            "line": "90"
+          },
+          {
+            "ip": "0x40013F0",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O2-hydrogen-key-only",
+            "fn": "valgrind_phase(unsigned char*)",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/clang-O2-hydrogen-key-only.cpp",
+            "line": "48"
+          },
+          {
+            "ip": "0x40015D0",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O2-hydrogen-key-only",
+            "fn": "main",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/clang-O2-hydrogen-key-only.cpp",
+            "line": "90"
+          }
+        ],
+        "origin": []
+      }
+    ],
+    "xml": "clang-O2-hydrogen-key-only.xml",
+    "log": "clang-O2-hydrogen-key-only.log",
+    "binary": "/tmp/memcheck-diagnostics-520kyf0a/clang-O2-hydrogen-key-only",
+    "binary_sha256": "d7766748d7d96c35a872d0534437e4e9482a4d8eb0263534976f5a7fd7ac9db6",
+    "library": "hydrogen"
+  },
+  {
+    "id": "clang-O2-hydrogen-encryption-only-taint",
+    "category": "diagnostic-encryption-only-taint",
+    "compiler": "clang",
+    "optimization": "O2",
+    "exit": 0,
+    "seconds": 0.46123013400028867,
+    "xml_completed": true,
+    "error_contexts": 0,
+    "error_occurrences": 0,
+    "errors": [],
+    "xml": "clang-O2-hydrogen-encryption-only-taint.xml",
+    "log": "clang-O2-hydrogen-encryption-only-taint.log",
+    "binary": "/tmp/memcheck-diagnostics-520kyf0a/clang-O2-hydrogen-encryption-only-taint",
+    "binary_sha256": "05150f6ba8eada0bc54f7ecfaab39553b1f8829236bd36dc11a220d4b4c300e1",
+    "library": "hydrogen"
+  },
+  {
+    "id": "clang-O2-monocypher-encryption-only-taint",
+    "category": "diagnostic-encryption-only-taint",
+    "compiler": "clang",
+    "optimization": "O2",
+    "exit": 0,
+    "seconds": 0.4592192640002395,
+    "xml_completed": true,
+    "error_contexts": 0,
+    "error_occurrences": 0,
+    "errors": [],
+    "xml": "clang-O2-monocypher-encryption-only-taint.xml",
+    "log": "clang-O2-monocypher-encryption-only-taint.log",
+    "binary": "/tmp/memcheck-diagnostics-520kyf0a/clang-O2-monocypher-encryption-only-taint",
+    "binary_sha256": "eac62100af72509216e1576c1fec6417f3eb79f828ffb5885f8b6776cc936dbc",
+    "library": "monocypher"
+  },
+  {
+    "id": "clang-O2-hydrogen-mac-word--1",
+    "category": "diagnostic-mac-word",
+    "compiler": "clang",
+    "optimization": "O2",
+    "exit": 99,
+    "seconds": 0.4622298679996675,
+    "xml_completed": true,
+    "error_contexts": 4,
+    "error_occurrences": 4,
+    "errors": [
+      {
+        "unique": "0x0",
+        "kind": "UninitCondition",
+        "what": "Conditional jump or move depends on uninitialised value(s)",
+        "occurrences": 1,
+        "stack": [
+          {
+            "ip": "0x4006A48",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O2-mac-word-probe",
+            "fn": "hydro_secretbox_decrypt",
+            "dir": "third_party/libhydrogen/impl",
+            "file": "secretbox.h",
+            "line": "231"
+          },
+          {
+            "ip": "0x400132E",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O2-mac-word-probe",
+            "fn": "main",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp",
+            "line": "21"
+          },
+          {
+            "ip": "0x4001303",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O2-mac-word-probe",
+            "fn": "main",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp",
+            "line": "20"
+          }
+        ],
+        "origin": []
+      },
+      {
+        "unique": "0x1",
+        "kind": "UninitCondition",
+        "what": "Conditional jump or move depends on uninitialised value(s)",
+        "occurrences": 1,
+        "stack": [
+          {
+            "ip": "0x4006A4E",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O2-mac-word-probe",
+            "fn": "hydro_secretbox_decrypt",
+            "dir": "third_party/libhydrogen/impl",
+            "file": "secretbox.h",
+            "line": "231"
+          },
+          {
+            "ip": "0x400132E",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O2-mac-word-probe",
+            "fn": "main",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp",
+            "line": "21"
+          },
+          {
+            "ip": "0x4001303",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O2-mac-word-probe",
+            "fn": "main",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp",
+            "line": "20"
+          }
+        ],
+        "origin": []
+      },
+      {
+        "unique": "0x2",
+        "kind": "UninitCondition",
+        "what": "Conditional jump or move depends on uninitialised value(s)",
+        "occurrences": 1,
+        "stack": [
+          {
+            "ip": "0x4006A54",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O2-mac-word-probe",
+            "fn": "hydro_secretbox_decrypt",
+            "dir": "third_party/libhydrogen/impl",
+            "file": "secretbox.h",
+            "line": "231"
+          },
+          {
+            "ip": "0x400132E",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O2-mac-word-probe",
+            "fn": "main",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp",
+            "line": "21"
+          },
+          {
+            "ip": "0x4001303",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O2-mac-word-probe",
+            "fn": "main",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp",
+            "line": "20"
+          }
+        ],
+        "origin": []
+      },
+      {
+        "unique": "0x3",
+        "kind": "UninitCondition",
+        "what": "Conditional jump or move depends on uninitialised value(s)",
+        "occurrences": 1,
+        "stack": [
+          {
+            "ip": "0x4006A5C",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O2-mac-word-probe",
+            "fn": "hydro_secretbox_decrypt",
+            "dir": "third_party/libhydrogen/impl",
+            "file": "secretbox.h",
+            "line": "231"
+          },
+          {
+            "ip": "0x400132E",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O2-mac-word-probe",
+            "fn": "main",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp",
+            "line": "21"
+          },
+          {
+            "ip": "0x4001303",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O2-mac-word-probe",
+            "fn": "main",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp",
+            "line": "20"
+          }
+        ],
+        "origin": []
+      }
+    ],
+    "xml": "clang-O2-hydrogen-mac-word--1.xml",
+    "log": "clang-O2-hydrogen-mac-word--1.log",
+    "binary": "/tmp/memcheck-diagnostics-520kyf0a/clang-O2-mac-word-probe",
+    "binary_sha256": "bc8802a44ffb4339ac3e48b58984e0ab9d2f6f8edb14e25edf52580cf736da4a",
+    "library": "hydrogen",
+    "modified_mac_word": -1
+  },
+  {
+    "id": "clang-O2-hydrogen-mac-word-0",
+    "category": "diagnostic-mac-word",
+    "compiler": "clang",
+    "optimization": "O2",
+    "exit": 99,
+    "seconds": 0.4758390010001676,
+    "xml_completed": true,
+    "error_contexts": 1,
+    "error_occurrences": 1,
+    "errors": [
+      {
+        "unique": "0x0",
+        "kind": "UninitCondition",
+        "what": "Conditional jump or move depends on uninitialised value(s)",
+        "occurrences": 1,
+        "stack": [
+          {
+            "ip": "0x4006A48",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O2-mac-word-probe",
+            "fn": "hydro_secretbox_decrypt",
+            "dir": "third_party/libhydrogen/impl",
+            "file": "secretbox.h",
+            "line": "231"
+          },
+          {
+            "ip": "0x400132E",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O2-mac-word-probe",
+            "fn": "main",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp",
+            "line": "21"
+          },
+          {
+            "ip": "0x4001303",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O2-mac-word-probe",
+            "fn": "main",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp",
+            "line": "20"
+          }
+        ],
+        "origin": []
+      }
+    ],
+    "xml": "clang-O2-hydrogen-mac-word-0.xml",
+    "log": "clang-O2-hydrogen-mac-word-0.log",
+    "binary": "/tmp/memcheck-diagnostics-520kyf0a/clang-O2-mac-word-probe",
+    "binary_sha256": "bc8802a44ffb4339ac3e48b58984e0ab9d2f6f8edb14e25edf52580cf736da4a",
+    "library": "hydrogen",
+    "modified_mac_word": 0
+  },
+  {
+    "id": "clang-O2-hydrogen-mac-word-1",
+    "category": "diagnostic-mac-word",
+    "compiler": "clang",
+    "optimization": "O2",
+    "exit": 99,
+    "seconds": 0.48082932800025446,
+    "xml_completed": true,
+    "error_contexts": 2,
+    "error_occurrences": 2,
+    "errors": [
+      {
+        "unique": "0x0",
+        "kind": "UninitCondition",
+        "what": "Conditional jump or move depends on uninitialised value(s)",
+        "occurrences": 1,
+        "stack": [
+          {
+            "ip": "0x4006A48",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O2-mac-word-probe",
+            "fn": "hydro_secretbox_decrypt",
+            "dir": "third_party/libhydrogen/impl",
+            "file": "secretbox.h",
+            "line": "231"
+          },
+          {
+            "ip": "0x400132E",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O2-mac-word-probe",
+            "fn": "main",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp",
+            "line": "21"
+          },
+          {
+            "ip": "0x4001303",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O2-mac-word-probe",
+            "fn": "main",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp",
+            "line": "20"
+          }
+        ],
+        "origin": []
+      },
+      {
+        "unique": "0x1",
+        "kind": "UninitCondition",
+        "what": "Conditional jump or move depends on uninitialised value(s)",
+        "occurrences": 1,
+        "stack": [
+          {
+            "ip": "0x4006A4E",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O2-mac-word-probe",
+            "fn": "hydro_secretbox_decrypt",
+            "dir": "third_party/libhydrogen/impl",
+            "file": "secretbox.h",
+            "line": "231"
+          },
+          {
+            "ip": "0x400132E",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O2-mac-word-probe",
+            "fn": "main",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp",
+            "line": "21"
+          },
+          {
+            "ip": "0x4001303",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O2-mac-word-probe",
+            "fn": "main",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp",
+            "line": "20"
+          }
+        ],
+        "origin": []
+      }
+    ],
+    "xml": "clang-O2-hydrogen-mac-word-1.xml",
+    "log": "clang-O2-hydrogen-mac-word-1.log",
+    "binary": "/tmp/memcheck-diagnostics-520kyf0a/clang-O2-mac-word-probe",
+    "binary_sha256": "bc8802a44ffb4339ac3e48b58984e0ab9d2f6f8edb14e25edf52580cf736da4a",
+    "library": "hydrogen",
+    "modified_mac_word": 1
+  },
+  {
+    "id": "clang-O2-hydrogen-mac-word-2",
+    "category": "diagnostic-mac-word",
+    "compiler": "clang",
+    "optimization": "O2",
+    "exit": 99,
+    "seconds": 0.4610762140000588,
+    "xml_completed": true,
+    "error_contexts": 3,
+    "error_occurrences": 3,
+    "errors": [
+      {
+        "unique": "0x0",
+        "kind": "UninitCondition",
+        "what": "Conditional jump or move depends on uninitialised value(s)",
+        "occurrences": 1,
+        "stack": [
+          {
+            "ip": "0x4006A48",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O2-mac-word-probe",
+            "fn": "hydro_secretbox_decrypt",
+            "dir": "third_party/libhydrogen/impl",
+            "file": "secretbox.h",
+            "line": "231"
+          },
+          {
+            "ip": "0x400132E",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O2-mac-word-probe",
+            "fn": "main",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp",
+            "line": "21"
+          },
+          {
+            "ip": "0x4001303",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O2-mac-word-probe",
+            "fn": "main",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp",
+            "line": "20"
+          }
+        ],
+        "origin": []
+      },
+      {
+        "unique": "0x1",
+        "kind": "UninitCondition",
+        "what": "Conditional jump or move depends on uninitialised value(s)",
+        "occurrences": 1,
+        "stack": [
+          {
+            "ip": "0x4006A4E",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O2-mac-word-probe",
+            "fn": "hydro_secretbox_decrypt",
+            "dir": "third_party/libhydrogen/impl",
+            "file": "secretbox.h",
+            "line": "231"
+          },
+          {
+            "ip": "0x400132E",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O2-mac-word-probe",
+            "fn": "main",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp",
+            "line": "21"
+          },
+          {
+            "ip": "0x4001303",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O2-mac-word-probe",
+            "fn": "main",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp",
+            "line": "20"
+          }
+        ],
+        "origin": []
+      },
+      {
+        "unique": "0x2",
+        "kind": "UninitCondition",
+        "what": "Conditional jump or move depends on uninitialised value(s)",
+        "occurrences": 1,
+        "stack": [
+          {
+            "ip": "0x4006A54",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O2-mac-word-probe",
+            "fn": "hydro_secretbox_decrypt",
+            "dir": "third_party/libhydrogen/impl",
+            "file": "secretbox.h",
+            "line": "231"
+          },
+          {
+            "ip": "0x400132E",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O2-mac-word-probe",
+            "fn": "main",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp",
+            "line": "21"
+          },
+          {
+            "ip": "0x4001303",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O2-mac-word-probe",
+            "fn": "main",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp",
+            "line": "20"
+          }
+        ],
+        "origin": []
+      }
+    ],
+    "xml": "clang-O2-hydrogen-mac-word-2.xml",
+    "log": "clang-O2-hydrogen-mac-word-2.log",
+    "binary": "/tmp/memcheck-diagnostics-520kyf0a/clang-O2-mac-word-probe",
+    "binary_sha256": "bc8802a44ffb4339ac3e48b58984e0ab9d2f6f8edb14e25edf52580cf736da4a",
+    "library": "hydrogen",
+    "modified_mac_word": 2
+  },
+  {
+    "id": "clang-O2-hydrogen-mac-word-3",
+    "category": "diagnostic-mac-word",
+    "compiler": "clang",
+    "optimization": "O2",
+    "exit": 99,
+    "seconds": 0.4695592170000964,
+    "xml_completed": true,
+    "error_contexts": 4,
+    "error_occurrences": 4,
+    "errors": [
+      {
+        "unique": "0x0",
+        "kind": "UninitCondition",
+        "what": "Conditional jump or move depends on uninitialised value(s)",
+        "occurrences": 1,
+        "stack": [
+          {
+            "ip": "0x4006A48",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O2-mac-word-probe",
+            "fn": "hydro_secretbox_decrypt",
+            "dir": "third_party/libhydrogen/impl",
+            "file": "secretbox.h",
+            "line": "231"
+          },
+          {
+            "ip": "0x400132E",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O2-mac-word-probe",
+            "fn": "main",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp",
+            "line": "21"
+          },
+          {
+            "ip": "0x4001303",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O2-mac-word-probe",
+            "fn": "main",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp",
+            "line": "20"
+          }
+        ],
+        "origin": []
+      },
+      {
+        "unique": "0x1",
+        "kind": "UninitCondition",
+        "what": "Conditional jump or move depends on uninitialised value(s)",
+        "occurrences": 1,
+        "stack": [
+          {
+            "ip": "0x4006A4E",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O2-mac-word-probe",
+            "fn": "hydro_secretbox_decrypt",
+            "dir": "third_party/libhydrogen/impl",
+            "file": "secretbox.h",
+            "line": "231"
+          },
+          {
+            "ip": "0x400132E",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O2-mac-word-probe",
+            "fn": "main",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp",
+            "line": "21"
+          },
+          {
+            "ip": "0x4001303",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O2-mac-word-probe",
+            "fn": "main",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp",
+            "line": "20"
+          }
+        ],
+        "origin": []
+      },
+      {
+        "unique": "0x2",
+        "kind": "UninitCondition",
+        "what": "Conditional jump or move depends on uninitialised value(s)",
+        "occurrences": 1,
+        "stack": [
+          {
+            "ip": "0x4006A54",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O2-mac-word-probe",
+            "fn": "hydro_secretbox_decrypt",
+            "dir": "third_party/libhydrogen/impl",
+            "file": "secretbox.h",
+            "line": "231"
+          },
+          {
+            "ip": "0x400132E",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O2-mac-word-probe",
+            "fn": "main",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp",
+            "line": "21"
+          },
+          {
+            "ip": "0x4001303",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O2-mac-word-probe",
+            "fn": "main",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp",
+            "line": "20"
+          }
+        ],
+        "origin": []
+      },
+      {
+        "unique": "0x3",
+        "kind": "UninitCondition",
+        "what": "Conditional jump or move depends on uninitialised value(s)",
+        "occurrences": 1,
+        "stack": [
+          {
+            "ip": "0x4006A5C",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O2-mac-word-probe",
+            "fn": "hydro_secretbox_decrypt",
+            "dir": "third_party/libhydrogen/impl",
+            "file": "secretbox.h",
+            "line": "231"
+          },
+          {
+            "ip": "0x400132E",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O2-mac-word-probe",
+            "fn": "main",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp",
+            "line": "21"
+          },
+          {
+            "ip": "0x4001303",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O2-mac-word-probe",
+            "fn": "main",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp",
+            "line": "20"
+          }
+        ],
+        "origin": []
+      }
+    ],
+    "xml": "clang-O2-hydrogen-mac-word-3.xml",
+    "log": "clang-O2-hydrogen-mac-word-3.log",
+    "binary": "/tmp/memcheck-diagnostics-520kyf0a/clang-O2-mac-word-probe",
+    "binary_sha256": "bc8802a44ffb4339ac3e48b58984e0ab9d2f6f8edb14e25edf52580cf736da4a",
+    "library": "hydrogen",
+    "modified_mac_word": 3
+  },
+  {
+    "id": "clang-O3-hydrogen-key-only",
+    "category": "diagnostic-key-only",
+    "compiler": "clang",
+    "optimization": "O3",
+    "exit": 99,
+    "seconds": 0.4732495739999649,
+    "xml_completed": true,
+    "error_contexts": 4,
+    "error_occurrences": 4,
+    "errors": [
+      {
+        "unique": "0x0",
+        "kind": "UninitCondition",
+        "what": "Conditional jump or move depends on uninitialised value(s)",
+        "occurrences": 1,
+        "stack": [
+          {
+            "ip": "0x4006EC8",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O3-hydrogen-key-only",
+            "fn": "hydro_secretbox_decrypt",
+            "dir": "third_party/libhydrogen/impl",
+            "file": "secretbox.h",
+            "line": "231"
+          },
+          {
+            "ip": "0x400141A",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O3-hydrogen-key-only",
+            "fn": "valgrind_phase(unsigned char*)",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/clang-O3-hydrogen-key-only.cpp",
+            "line": "51"
+          },
+          {
+            "ip": "0x40015D0",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O3-hydrogen-key-only",
+            "fn": "main",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/clang-O3-hydrogen-key-only.cpp",
+            "line": "90"
+          },
+          {
+            "ip": "0x40013F0",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O3-hydrogen-key-only",
+            "fn": "valgrind_phase(unsigned char*)",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/clang-O3-hydrogen-key-only.cpp",
+            "line": "48"
+          },
+          {
+            "ip": "0x40015D0",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O3-hydrogen-key-only",
+            "fn": "main",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/clang-O3-hydrogen-key-only.cpp",
+            "line": "90"
+          }
+        ],
+        "origin": []
+      },
+      {
+        "unique": "0x1",
+        "kind": "UninitCondition",
+        "what": "Conditional jump or move depends on uninitialised value(s)",
+        "occurrences": 1,
+        "stack": [
+          {
+            "ip": "0x4006ECE",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O3-hydrogen-key-only",
+            "fn": "hydro_secretbox_decrypt",
+            "dir": "third_party/libhydrogen/impl",
+            "file": "secretbox.h",
+            "line": "231"
+          },
+          {
+            "ip": "0x400141A",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O3-hydrogen-key-only",
+            "fn": "valgrind_phase(unsigned char*)",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/clang-O3-hydrogen-key-only.cpp",
+            "line": "51"
+          },
+          {
+            "ip": "0x40015D0",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O3-hydrogen-key-only",
+            "fn": "main",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/clang-O3-hydrogen-key-only.cpp",
+            "line": "90"
+          },
+          {
+            "ip": "0x40013F0",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O3-hydrogen-key-only",
+            "fn": "valgrind_phase(unsigned char*)",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/clang-O3-hydrogen-key-only.cpp",
+            "line": "48"
+          },
+          {
+            "ip": "0x40015D0",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O3-hydrogen-key-only",
+            "fn": "main",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/clang-O3-hydrogen-key-only.cpp",
+            "line": "90"
+          }
+        ],
+        "origin": []
+      },
+      {
+        "unique": "0x2",
+        "kind": "UninitCondition",
+        "what": "Conditional jump or move depends on uninitialised value(s)",
+        "occurrences": 1,
+        "stack": [
+          {
+            "ip": "0x4006ED4",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O3-hydrogen-key-only",
+            "fn": "hydro_secretbox_decrypt",
+            "dir": "third_party/libhydrogen/impl",
+            "file": "secretbox.h",
+            "line": "231"
+          },
+          {
+            "ip": "0x400141A",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O3-hydrogen-key-only",
+            "fn": "valgrind_phase(unsigned char*)",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/clang-O3-hydrogen-key-only.cpp",
+            "line": "51"
+          },
+          {
+            "ip": "0x40015D0",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O3-hydrogen-key-only",
+            "fn": "main",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/clang-O3-hydrogen-key-only.cpp",
+            "line": "90"
+          },
+          {
+            "ip": "0x40013F0",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O3-hydrogen-key-only",
+            "fn": "valgrind_phase(unsigned char*)",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/clang-O3-hydrogen-key-only.cpp",
+            "line": "48"
+          },
+          {
+            "ip": "0x40015D0",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O3-hydrogen-key-only",
+            "fn": "main",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/clang-O3-hydrogen-key-only.cpp",
+            "line": "90"
+          }
+        ],
+        "origin": []
+      },
+      {
+        "unique": "0x3",
+        "kind": "UninitCondition",
+        "what": "Conditional jump or move depends on uninitialised value(s)",
+        "occurrences": 1,
+        "stack": [
+          {
+            "ip": "0x4006EDC",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O3-hydrogen-key-only",
+            "fn": "hydro_secretbox_decrypt",
+            "dir": "third_party/libhydrogen/impl",
+            "file": "secretbox.h",
+            "line": "231"
+          },
+          {
+            "ip": "0x400141A",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O3-hydrogen-key-only",
+            "fn": "valgrind_phase(unsigned char*)",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/clang-O3-hydrogen-key-only.cpp",
+            "line": "51"
+          },
+          {
+            "ip": "0x40015D0",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O3-hydrogen-key-only",
+            "fn": "main",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/clang-O3-hydrogen-key-only.cpp",
+            "line": "90"
+          },
+          {
+            "ip": "0x40013F0",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O3-hydrogen-key-only",
+            "fn": "valgrind_phase(unsigned char*)",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/clang-O3-hydrogen-key-only.cpp",
+            "line": "48"
+          },
+          {
+            "ip": "0x40015D0",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O3-hydrogen-key-only",
+            "fn": "main",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/clang-O3-hydrogen-key-only.cpp",
+            "line": "90"
+          }
+        ],
+        "origin": []
+      }
+    ],
+    "xml": "clang-O3-hydrogen-key-only.xml",
+    "log": "clang-O3-hydrogen-key-only.log",
+    "binary": "/tmp/memcheck-diagnostics-520kyf0a/clang-O3-hydrogen-key-only",
+    "binary_sha256": "1df8cf5701c1a09c759fcbf3da7c205860bd5a4b3955de56e99ece63905d7efc",
+    "library": "hydrogen"
+  },
+  {
+    "id": "clang-O3-hydrogen-encryption-only-taint",
+    "category": "diagnostic-encryption-only-taint",
+    "compiler": "clang",
+    "optimization": "O3",
+    "exit": 0,
+    "seconds": 0.4666135059997032,
+    "xml_completed": true,
+    "error_contexts": 0,
+    "error_occurrences": 0,
+    "errors": [],
+    "xml": "clang-O3-hydrogen-encryption-only-taint.xml",
+    "log": "clang-O3-hydrogen-encryption-only-taint.log",
+    "binary": "/tmp/memcheck-diagnostics-520kyf0a/clang-O3-hydrogen-encryption-only-taint",
+    "binary_sha256": "f66fcd6d90c9e58d0550c49ade651dca4127038b61e11a73e40ec244eb54842f",
+    "library": "hydrogen"
+  },
+  {
+    "id": "clang-O3-monocypher-encryption-only-taint",
+    "category": "diagnostic-encryption-only-taint",
+    "compiler": "clang",
+    "optimization": "O3",
+    "exit": 0,
+    "seconds": 0.47010754700022517,
+    "xml_completed": true,
+    "error_contexts": 0,
+    "error_occurrences": 0,
+    "errors": [],
+    "xml": "clang-O3-monocypher-encryption-only-taint.xml",
+    "log": "clang-O3-monocypher-encryption-only-taint.log",
+    "binary": "/tmp/memcheck-diagnostics-520kyf0a/clang-O3-monocypher-encryption-only-taint",
+    "binary_sha256": "5cc2e7a0dea1080df999d25c0218fdbba6119a1f3c6976d9d0b4c8632b85e41a",
+    "library": "monocypher"
+  },
+  {
+    "id": "clang-O3-hydrogen-mac-word--1",
+    "category": "diagnostic-mac-word",
+    "compiler": "clang",
+    "optimization": "O3",
+    "exit": 99,
+    "seconds": 0.48339027800011536,
+    "xml_completed": true,
+    "error_contexts": 4,
+    "error_occurrences": 4,
+    "errors": [
+      {
+        "unique": "0x0",
+        "kind": "UninitCondition",
+        "what": "Conditional jump or move depends on uninitialised value(s)",
+        "occurrences": 1,
+        "stack": [
+          {
+            "ip": "0x4006D48",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O3-mac-word-probe",
+            "fn": "hydro_secretbox_decrypt",
+            "dir": "third_party/libhydrogen/impl",
+            "file": "secretbox.h",
+            "line": "231"
+          },
+          {
+            "ip": "0x400132E",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O3-mac-word-probe",
+            "fn": "main",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp",
+            "line": "21"
+          },
+          {
+            "ip": "0x4001303",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O3-mac-word-probe",
+            "fn": "main",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp",
+            "line": "20"
+          }
+        ],
+        "origin": []
+      },
+      {
+        "unique": "0x1",
+        "kind": "UninitCondition",
+        "what": "Conditional jump or move depends on uninitialised value(s)",
+        "occurrences": 1,
+        "stack": [
+          {
+            "ip": "0x4006D4E",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O3-mac-word-probe",
+            "fn": "hydro_secretbox_decrypt",
+            "dir": "third_party/libhydrogen/impl",
+            "file": "secretbox.h",
+            "line": "231"
+          },
+          {
+            "ip": "0x400132E",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O3-mac-word-probe",
+            "fn": "main",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp",
+            "line": "21"
+          },
+          {
+            "ip": "0x4001303",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O3-mac-word-probe",
+            "fn": "main",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp",
+            "line": "20"
+          }
+        ],
+        "origin": []
+      },
+      {
+        "unique": "0x2",
+        "kind": "UninitCondition",
+        "what": "Conditional jump or move depends on uninitialised value(s)",
+        "occurrences": 1,
+        "stack": [
+          {
+            "ip": "0x4006D54",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O3-mac-word-probe",
+            "fn": "hydro_secretbox_decrypt",
+            "dir": "third_party/libhydrogen/impl",
+            "file": "secretbox.h",
+            "line": "231"
+          },
+          {
+            "ip": "0x400132E",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O3-mac-word-probe",
+            "fn": "main",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp",
+            "line": "21"
+          },
+          {
+            "ip": "0x4001303",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O3-mac-word-probe",
+            "fn": "main",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp",
+            "line": "20"
+          }
+        ],
+        "origin": []
+      },
+      {
+        "unique": "0x3",
+        "kind": "UninitCondition",
+        "what": "Conditional jump or move depends on uninitialised value(s)",
+        "occurrences": 1,
+        "stack": [
+          {
+            "ip": "0x4006D5C",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O3-mac-word-probe",
+            "fn": "hydro_secretbox_decrypt",
+            "dir": "third_party/libhydrogen/impl",
+            "file": "secretbox.h",
+            "line": "231"
+          },
+          {
+            "ip": "0x400132E",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O3-mac-word-probe",
+            "fn": "main",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp",
+            "line": "21"
+          },
+          {
+            "ip": "0x4001303",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O3-mac-word-probe",
+            "fn": "main",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp",
+            "line": "20"
+          }
+        ],
+        "origin": []
+      }
+    ],
+    "xml": "clang-O3-hydrogen-mac-word--1.xml",
+    "log": "clang-O3-hydrogen-mac-word--1.log",
+    "binary": "/tmp/memcheck-diagnostics-520kyf0a/clang-O3-mac-word-probe",
+    "binary_sha256": "c15a6d00cf0ad34c6ea6ce9178bb4466a6d1df27eaebbcfd7238136e2d08fb16",
+    "library": "hydrogen",
+    "modified_mac_word": -1
+  },
+  {
+    "id": "clang-O3-hydrogen-mac-word-0",
+    "category": "diagnostic-mac-word",
+    "compiler": "clang",
+    "optimization": "O3",
+    "exit": 99,
+    "seconds": 0.47463162600070063,
+    "xml_completed": true,
+    "error_contexts": 1,
+    "error_occurrences": 1,
+    "errors": [
+      {
+        "unique": "0x0",
+        "kind": "UninitCondition",
+        "what": "Conditional jump or move depends on uninitialised value(s)",
+        "occurrences": 1,
+        "stack": [
+          {
+            "ip": "0x4006D48",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O3-mac-word-probe",
+            "fn": "hydro_secretbox_decrypt",
+            "dir": "third_party/libhydrogen/impl",
+            "file": "secretbox.h",
+            "line": "231"
+          },
+          {
+            "ip": "0x400132E",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O3-mac-word-probe",
+            "fn": "main",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp",
+            "line": "21"
+          },
+          {
+            "ip": "0x4001303",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O3-mac-word-probe",
+            "fn": "main",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp",
+            "line": "20"
+          }
+        ],
+        "origin": []
+      }
+    ],
+    "xml": "clang-O3-hydrogen-mac-word-0.xml",
+    "log": "clang-O3-hydrogen-mac-word-0.log",
+    "binary": "/tmp/memcheck-diagnostics-520kyf0a/clang-O3-mac-word-probe",
+    "binary_sha256": "c15a6d00cf0ad34c6ea6ce9178bb4466a6d1df27eaebbcfd7238136e2d08fb16",
+    "library": "hydrogen",
+    "modified_mac_word": 0
+  },
+  {
+    "id": "clang-O3-hydrogen-mac-word-1",
+    "category": "diagnostic-mac-word",
+    "compiler": "clang",
+    "optimization": "O3",
+    "exit": 99,
+    "seconds": 0.49928828199972486,
+    "xml_completed": true,
+    "error_contexts": 2,
+    "error_occurrences": 2,
+    "errors": [
+      {
+        "unique": "0x0",
+        "kind": "UninitCondition",
+        "what": "Conditional jump or move depends on uninitialised value(s)",
+        "occurrences": 1,
+        "stack": [
+          {
+            "ip": "0x4006D48",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O3-mac-word-probe",
+            "fn": "hydro_secretbox_decrypt",
+            "dir": "third_party/libhydrogen/impl",
+            "file": "secretbox.h",
+            "line": "231"
+          },
+          {
+            "ip": "0x400132E",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O3-mac-word-probe",
+            "fn": "main",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp",
+            "line": "21"
+          },
+          {
+            "ip": "0x4001303",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O3-mac-word-probe",
+            "fn": "main",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp",
+            "line": "20"
+          }
+        ],
+        "origin": []
+      },
+      {
+        "unique": "0x1",
+        "kind": "UninitCondition",
+        "what": "Conditional jump or move depends on uninitialised value(s)",
+        "occurrences": 1,
+        "stack": [
+          {
+            "ip": "0x4006D4E",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O3-mac-word-probe",
+            "fn": "hydro_secretbox_decrypt",
+            "dir": "third_party/libhydrogen/impl",
+            "file": "secretbox.h",
+            "line": "231"
+          },
+          {
+            "ip": "0x400132E",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O3-mac-word-probe",
+            "fn": "main",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp",
+            "line": "21"
+          },
+          {
+            "ip": "0x4001303",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O3-mac-word-probe",
+            "fn": "main",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp",
+            "line": "20"
+          }
+        ],
+        "origin": []
+      }
+    ],
+    "xml": "clang-O3-hydrogen-mac-word-1.xml",
+    "log": "clang-O3-hydrogen-mac-word-1.log",
+    "binary": "/tmp/memcheck-diagnostics-520kyf0a/clang-O3-mac-word-probe",
+    "binary_sha256": "c15a6d00cf0ad34c6ea6ce9178bb4466a6d1df27eaebbcfd7238136e2d08fb16",
+    "library": "hydrogen",
+    "modified_mac_word": 1
+  },
+  {
+    "id": "clang-O3-hydrogen-mac-word-2",
+    "category": "diagnostic-mac-word",
+    "compiler": "clang",
+    "optimization": "O3",
+    "exit": 99,
+    "seconds": 0.4766939410001214,
+    "xml_completed": true,
+    "error_contexts": 3,
+    "error_occurrences": 3,
+    "errors": [
+      {
+        "unique": "0x0",
+        "kind": "UninitCondition",
+        "what": "Conditional jump or move depends on uninitialised value(s)",
+        "occurrences": 1,
+        "stack": [
+          {
+            "ip": "0x4006D48",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O3-mac-word-probe",
+            "fn": "hydro_secretbox_decrypt",
+            "dir": "third_party/libhydrogen/impl",
+            "file": "secretbox.h",
+            "line": "231"
+          },
+          {
+            "ip": "0x400132E",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O3-mac-word-probe",
+            "fn": "main",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp",
+            "line": "21"
+          },
+          {
+            "ip": "0x4001303",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O3-mac-word-probe",
+            "fn": "main",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp",
+            "line": "20"
+          }
+        ],
+        "origin": []
+      },
+      {
+        "unique": "0x1",
+        "kind": "UninitCondition",
+        "what": "Conditional jump or move depends on uninitialised value(s)",
+        "occurrences": 1,
+        "stack": [
+          {
+            "ip": "0x4006D4E",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O3-mac-word-probe",
+            "fn": "hydro_secretbox_decrypt",
+            "dir": "third_party/libhydrogen/impl",
+            "file": "secretbox.h",
+            "line": "231"
+          },
+          {
+            "ip": "0x400132E",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O3-mac-word-probe",
+            "fn": "main",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp",
+            "line": "21"
+          },
+          {
+            "ip": "0x4001303",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O3-mac-word-probe",
+            "fn": "main",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp",
+            "line": "20"
+          }
+        ],
+        "origin": []
+      },
+      {
+        "unique": "0x2",
+        "kind": "UninitCondition",
+        "what": "Conditional jump or move depends on uninitialised value(s)",
+        "occurrences": 1,
+        "stack": [
+          {
+            "ip": "0x4006D54",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O3-mac-word-probe",
+            "fn": "hydro_secretbox_decrypt",
+            "dir": "third_party/libhydrogen/impl",
+            "file": "secretbox.h",
+            "line": "231"
+          },
+          {
+            "ip": "0x400132E",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O3-mac-word-probe",
+            "fn": "main",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp",
+            "line": "21"
+          },
+          {
+            "ip": "0x4001303",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O3-mac-word-probe",
+            "fn": "main",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp",
+            "line": "20"
+          }
+        ],
+        "origin": []
+      }
+    ],
+    "xml": "clang-O3-hydrogen-mac-word-2.xml",
+    "log": "clang-O3-hydrogen-mac-word-2.log",
+    "binary": "/tmp/memcheck-diagnostics-520kyf0a/clang-O3-mac-word-probe",
+    "binary_sha256": "c15a6d00cf0ad34c6ea6ce9178bb4466a6d1df27eaebbcfd7238136e2d08fb16",
+    "library": "hydrogen",
+    "modified_mac_word": 2
+  },
+  {
+    "id": "clang-O3-hydrogen-mac-word-3",
+    "category": "diagnostic-mac-word",
+    "compiler": "clang",
+    "optimization": "O3",
+    "exit": 99,
+    "seconds": 0.504479072000322,
+    "xml_completed": true,
+    "error_contexts": 4,
+    "error_occurrences": 4,
+    "errors": [
+      {
+        "unique": "0x0",
+        "kind": "UninitCondition",
+        "what": "Conditional jump or move depends on uninitialised value(s)",
+        "occurrences": 1,
+        "stack": [
+          {
+            "ip": "0x4006D48",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O3-mac-word-probe",
+            "fn": "hydro_secretbox_decrypt",
+            "dir": "third_party/libhydrogen/impl",
+            "file": "secretbox.h",
+            "line": "231"
+          },
+          {
+            "ip": "0x400132E",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O3-mac-word-probe",
+            "fn": "main",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp",
+            "line": "21"
+          },
+          {
+            "ip": "0x4001303",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O3-mac-word-probe",
+            "fn": "main",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp",
+            "line": "20"
+          }
+        ],
+        "origin": []
+      },
+      {
+        "unique": "0x1",
+        "kind": "UninitCondition",
+        "what": "Conditional jump or move depends on uninitialised value(s)",
+        "occurrences": 1,
+        "stack": [
+          {
+            "ip": "0x4006D4E",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O3-mac-word-probe",
+            "fn": "hydro_secretbox_decrypt",
+            "dir": "third_party/libhydrogen/impl",
+            "file": "secretbox.h",
+            "line": "231"
+          },
+          {
+            "ip": "0x400132E",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O3-mac-word-probe",
+            "fn": "main",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp",
+            "line": "21"
+          },
+          {
+            "ip": "0x4001303",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O3-mac-word-probe",
+            "fn": "main",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp",
+            "line": "20"
+          }
+        ],
+        "origin": []
+      },
+      {
+        "unique": "0x2",
+        "kind": "UninitCondition",
+        "what": "Conditional jump or move depends on uninitialised value(s)",
+        "occurrences": 1,
+        "stack": [
+          {
+            "ip": "0x4006D54",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O3-mac-word-probe",
+            "fn": "hydro_secretbox_decrypt",
+            "dir": "third_party/libhydrogen/impl",
+            "file": "secretbox.h",
+            "line": "231"
+          },
+          {
+            "ip": "0x400132E",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O3-mac-word-probe",
+            "fn": "main",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp",
+            "line": "21"
+          },
+          {
+            "ip": "0x4001303",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O3-mac-word-probe",
+            "fn": "main",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp",
+            "line": "20"
+          }
+        ],
+        "origin": []
+      },
+      {
+        "unique": "0x3",
+        "kind": "UninitCondition",
+        "what": "Conditional jump or move depends on uninitialised value(s)",
+        "occurrences": 1,
+        "stack": [
+          {
+            "ip": "0x4006D5C",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O3-mac-word-probe",
+            "fn": "hydro_secretbox_decrypt",
+            "dir": "third_party/libhydrogen/impl",
+            "file": "secretbox.h",
+            "line": "231"
+          },
+          {
+            "ip": "0x400132E",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O3-mac-word-probe",
+            "fn": "main",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp",
+            "line": "21"
+          },
+          {
+            "ip": "0x4001303",
+            "obj": "/tmp/memcheck-diagnostics-520kyf0a/clang-O3-mac-word-probe",
+            "fn": "main",
+            "dir": "/home/jack/Projects/Crypto_50877_Group2",
+            "file": "/tmp/memcheck-diagnostics-520kyf0a/mac_word_probe.cpp",
+            "line": "20"
+          }
+        ],
+        "origin": []
+      }
+    ],
+    "xml": "clang-O3-hydrogen-mac-word-3.xml",
+    "log": "clang-O3-hydrogen-mac-word-3.log",
+    "binary": "/tmp/memcheck-diagnostics-520kyf0a/clang-O3-mac-word-probe",
+    "binary_sha256": "c15a6d00cf0ad34c6ea6ce9178bb4466a6d1df27eaebbcfd7238136e2d08fb16",
+    "library": "hydrogen",
+    "modified_mac_word": 3
+  }
+]

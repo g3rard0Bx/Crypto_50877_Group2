@@ -1,0 +1,114 @@
+<?xml version="1.0"?>
+
+<valgrindoutput>
+
+<protocolversion>6</protocolversion>
+<protocoltool>memcheck</protocoltool>
+
+<preamble>
+  <line>Memcheck, a memory error detector</line>
+  <line>Copyright (C) 2002-2024, and GNU GPL'd, by Julian Seward et al.</line>
+  <line>Using Valgrind-3.26.0 and LibVEX; rerun with -h for copyright info</line>
+  <line>Command: /tmp/memcheck-diagnostics-520kyf0a/gcc-O2-mac-word-probe 3</line>
+</preamble>
+
+<pid>97</pid>
+<ppid>2</ppid>
+<tool>memcheck</tool>
+
+<args>
+  <vargv>
+    <exe>/usr/bin/valgrind.bin</exe>
+    <arg>--tool=memcheck</arg>
+    <arg>--track-origins=yes</arg>
+    <arg>--num-callers=20</arg>
+    <arg>--error-exitcode=99</arg>
+    <arg>--leak-check=full</arg>
+    <arg>--show-leak-kinds=all</arg>
+    <arg>--xml=yes</arg>
+    <arg>--xml-file=/home/jack/Projects/Crypto_50877_Group2/logs/memcheck-matrix-20261201/gcc-O2-hydrogen-mac-word-3.xml</arg>
+  </vargv>
+  <argv>
+    <exe>/tmp/memcheck-diagnostics-520kyf0a/gcc-O2-mac-word-probe</exe>
+    <arg>3</arg>
+  </argv>
+</args>
+
+<status>
+  <state>RUNNING</state>
+  <time>00:00:00:00.040 </time>
+</status>
+
+<error>
+  <unique>0x0</unique>
+  <tid>1</tid>
+  <kind>UninitCondition</kind>
+  <what>Conditional jump or move depends on uninitialised value(s)</what>
+  <stack>
+    <frame>
+      <ip>0x40505A</ip>
+      <obj>/tmp/memcheck-diagnostics-520kyf0a/gcc-O2-mac-word-probe</obj>
+      <fn>hydro_secretbox_decrypt</fn>
+      <dir>/home/jack/Projects/Crypto_50877_Group2/third_party/libhydrogen/impl</dir>
+      <file>secretbox.h</file>
+      <line>231</line>
+    </frame>
+    <frame>
+      <ip>0x4012E8</ip>
+      <obj>/tmp/memcheck-diagnostics-520kyf0a/gcc-O2-mac-word-probe</obj>
+      <fn>main</fn>
+      <dir>/tmp/memcheck-diagnostics-520kyf0a</dir>
+      <file>mac_word_probe.cpp</file>
+      <line>21</line>
+    </frame>
+  </stack>
+  <auxwhat>Uninitialised value was created by a client request</auxwhat>
+  <stack>
+    <frame>
+      <ip>0x4012C4</ip>
+      <obj>/tmp/memcheck-diagnostics-520kyf0a/gcc-O2-mac-word-probe</obj>
+      <fn>main</fn>
+      <dir>/tmp/memcheck-diagnostics-520kyf0a</dir>
+      <file>mac_word_probe.cpp</file>
+      <line>21</line>
+    </frame>
+  </stack>
+</error>
+
+<status>
+  <state>FINISHED</state>
+  <time>00:00:00:00.482 </time>
+</status>
+
+<heap_summary>
+  <memory_in_use_at_exit>
+    <bytes>0</bytes>
+    <blocks>0</blocks>
+  </memory_in_use_at_exit>
+  <total_heap_usage>
+    <allocs>2</allocs>
+    <frees>2</frees>
+    <bytes_allocated>77,824</bytes_allocated>
+  </total_heap_usage>
+</heap_summary>
+
+<all_heap_blocks_freed>true</all_heap_blocks_freed>
+
+<errorcounts>
+  <pair>
+    <count>1</count>
+    <unique>0x0</unique>
+  </pair>
+</errorcounts>
+
+<suppcounts>
+</suppcounts>
+
+<error_summary>
+  <errors>1</errors>
+  <error_contexts>1</error_contexts>
+  <suppressed>0</suppressed>
+  <suppressed_contexts>0</suppressed_contexts>
+</error_summary>
+
+</valgrindoutput>

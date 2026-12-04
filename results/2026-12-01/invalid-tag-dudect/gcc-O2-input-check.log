@@ -1,0 +1,5 @@
+$ /tmp/invalid-tag-preflight-jrsj31fd/gcc-O2-checker
+Started UTC: 2026-12-02T01:54:17.957334+00:00
+PASS: all four comparisons, 4000 actual prepared samples, exact mutation/public matching, identical rejection, cleared output, callback/sink.
+
+Exit: 0

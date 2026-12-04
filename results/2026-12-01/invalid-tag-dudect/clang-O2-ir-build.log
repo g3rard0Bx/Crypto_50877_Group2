@@ -1,0 +1,4 @@
+$ /home/jack/opt/llvm-23.1.0/bin/clang -O2 -g -Wall -Wextra -S -emit-llvm third_party/libhydrogen/hydrogen.c -o /home/jack/Projects/Crypto_50877_Group2/results/2026-12-01/invalid-tag-dudect/clang-O2.ll
+Started UTC: 2026-12-02T01:54:24.466689+00:00
+
+Exit: 0

@@ -1,0 +1,5 @@
+$ build/clang-23.1.0/x86_64-unknown-linux-gnu/O2/correctness-hydrogen-iv
+Started UTC: 2026-12-02T00:26:56.404647+00:00
+PASS: explicit-IV determinism, round trips, header/payload tamper and wrong-key rejection.
+
+Exit: 0

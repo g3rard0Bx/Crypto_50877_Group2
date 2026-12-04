@@ -1,0 +1,32 @@
+[
+  {
+    "configuration": "gcc-O2",
+    "exit": 3,
+    "seconds": 0.016075776000434416,
+    "started_utc": "2026-12-02T02:00:49.943774+00:00"
+  },
+  {
+    "configuration": "gcc-O3",
+    "exit": 3,
+    "seconds": 0.014981412999986787,
+    "started_utc": "2026-12-02T02:00:49.959922+00:00"
+  },
+  {
+    "configuration": "clang-O1",
+    "exit": 3,
+    "seconds": 0.010914201999185025,
+    "started_utc": "2026-12-02T02:00:49.974939+00:00"
+  },
+  {
+    "configuration": "clang-O2",
+    "exit": 3,
+    "seconds": 0.013043033999565523,
+    "started_utc": "2026-12-02T02:00:49.985911+00:00"
+  },
+  {
+    "configuration": "clang-O3",
+    "exit": 3,
+    "seconds": 0.013303319999977248,
+    "started_utc": "2026-12-02T02:00:49.998994+00:00"
+  }
+]

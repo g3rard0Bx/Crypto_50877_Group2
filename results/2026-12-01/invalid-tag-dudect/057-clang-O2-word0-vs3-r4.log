@@ -1,0 +1,70 @@
+$ taskset -c 0 build/clang-23.1.0/x86_64-unknown-linux-gnu/O2/timing-hydrogen-invalid-tag 3 2000
+Started UTC: 2026-12-02T02:03:23.875178+00:00
+Libhydrogen invalid tags: word 0 vs word 3; both reject; fixed zero key; plaintext_bytes=5; max_batches=2000; samples_per_batch=500.
+meas:    0.00 M, not enough measurements (9511 still to go).
+meas:    0.00 M, not enough measurements (9022 still to go).
+meas:    0.00 M, not enough measurements (8533 still to go).
+meas:    0.00 M, not enough measurements (8044 still to go).
+meas:    0.00 M, not enough measurements (7555 still to go).
+meas:    0.00 M, not enough measurements (7066 still to go).
+meas:    0.00 M, not enough measurements (6577 still to go).
+meas:    0.00 M, not enough measurements (6088 still to go).
+meas:    0.00 M, not enough measurements (5599 still to go).
+meas:    0.00 M, not enough measurements (5110 still to go).
+meas:    0.01 M, not enough measurements (4621 still to go).
+meas:    0.01 M, not enough measurements (4132 still to go).
+meas:    0.01 M, not enough measurements (3643 still to go).
+meas:    0.01 M, not enough measurements (3154 still to go).
+meas:    0.01 M, not enough measurements (2665 still to go).
+meas:    0.01 M, not enough measurements (2176 still to go).
+meas:    0.01 M, not enough measurements (1687 still to go).
+meas:    0.01 M, not enough measurements (1198 still to go).
+meas:    0.01 M, not enough measurements (709 still to go).
+meas:    0.01 M, not enough measurements (220 still to go).
+meas:    0.01 M, max t:   +2.04, max tau: 2.01e-02, (5/tau)^2: 6.17e+04. For the moment, maybe constant time.
+meas:    0.01 M, max t:   +1.77, max tau: 1.71e-02, (5/tau)^2: 8.60e+04. For the moment, maybe constant time.
+meas:    0.01 M, max t:   +1.77, max tau: 1.67e-02, (5/tau)^2: 8.95e+04. For the moment, maybe constant time.
+meas:    0.01 M, max t:   +1.78, max tau: 1.64e-02, (5/tau)^2: 9.31e+04. For the moment, maybe constant time.
+meas:    0.01 M, max t:   +1.78, max tau: 1.61e-02, (5/tau)^2: 9.65e+04. For the moment, maybe constant time.
+meas:    0.01 M, max t:   +1.78, max tau: 1.58e-02, (5/tau)^2: 1.01e+05. For the moment, maybe constant time.
+meas:    0.01 M, max t:   +1.61, max tau: 1.40e-02, (5/tau)^2: 1.27e+05. For the moment, maybe constant time.
+meas:    0.01 M, max t:   +1.11, max tau: 9.45e-03, (5/tau)^2: 2.80e+05. For the moment, maybe constant time.
+meas:    0.01 M, max t:   +1.09, max tau: 9.18e-03, (5/tau)^2: 2.97e+05. For the moment, maybe constant time.
+meas:    0.01 M, max t:   +1.08, max tau: 8.96e-03, (5/tau)^2: 3.12e+05. For the moment, maybe constant time.
+meas:    0.02 M, max t:   +1.08, max tau: 8.73e-03, (5/tau)^2: 3.28e+05. For the moment, maybe constant time.
+meas:    0.02 M, max t:   +1.06, max tau: 8.47e-03, (5/tau)^2: 3.48e+05. For the moment, maybe constant time.
+meas:    0.02 M, max t:   +1.06, max tau: 8.33e-03, (5/tau)^2: 3.60e+05. For the moment, maybe constant time.
+meas:    0.02 M, max t:   +1.21, max tau: 9.41e-03, (5/tau)^2: 2.82e+05. For the moment, maybe constant time.
+meas:    0.02 M, max t:   +1.21, max tau: 9.21e-03, (5/tau)^2: 2.94e+05. For the moment, maybe constant time.
+meas:    0.02 M, max t:   +1.21, max tau: 9.15e-03, (5/tau)^2: 2.99e+05. For the moment, maybe constant time.
+meas:    0.02 M, max t:   +1.21, max tau: 9.02e-03, (5/tau)^2: 3.08e+05. For the moment, maybe constant time.
+meas:    0.02 M, max t:   +1.22, max tau: 8.95e-03, (5/tau)^2: 3.12e+05. For the moment, maybe constant time.
+meas:    0.02 M, max t:   +1.22, max tau: 8.84e-03, (5/tau)^2: 3.20e+05. For the moment, maybe constant time.
+meas:    0.02 M, max t:   +1.36, max tau: 9.76e-03, (5/tau)^2: 2.63e+05. For the moment, maybe constant time.
+meas:    0.02 M, max t:   +6.26, max tau: 4.42e-02, (5/tau)^2: 1.28e+04. For the moment, maybe constant time.
+meas:    0.02 M, max t:   +6.35, max tau: 4.43e-02, (5/tau)^2: 1.27e+04. For the moment, maybe constant time.
+meas:    0.02 M, max t:   +5.98, max tau: 4.13e-02, (5/tau)^2: 1.47e+04. For the moment, maybe constant time.
+meas:    0.02 M, max t:   +6.40, max tau: 4.36e-02, (5/tau)^2: 1.31e+04. For the moment, maybe constant time.
+meas:    0.02 M, max t:   +6.02, max tau: 4.06e-02, (5/tau)^2: 1.51e+04. For the moment, maybe constant time.
+meas:    0.02 M, max t:   +6.97, max tau: 4.65e-02, (5/tau)^2: 1.16e+04. For the moment, maybe constant time.
+meas:    0.02 M, max t:   +7.63, max tau: 5.04e-02, (5/tau)^2: 9.86e+03. For the moment, maybe constant time.
+meas:    0.02 M, max t:   +7.76, max tau: 5.07e-02, (5/tau)^2: 9.74e+03. For the moment, maybe constant time.
+meas:    0.02 M, max t:   +8.24, max tau: 5.33e-02, (5/tau)^2: 8.81e+03. For the moment, maybe constant time.
+meas:    0.02 M, max t:   +8.74, max tau: 5.59e-02, (5/tau)^2: 8.00e+03. For the moment, maybe constant time.
+meas:    0.02 M, max t:   +8.87, max tau: 5.62e-02, (5/tau)^2: 7.92e+03. For the moment, maybe constant time.
+meas:    0.03 M, max t:   +8.66, max tau: 5.43e-02, (5/tau)^2: 8.47e+03. For the moment, maybe constant time.
+meas:    0.03 M, max t:   +9.23, max tau: 5.74e-02, (5/tau)^2: 7.60e+03. For the moment, maybe constant time.
+meas:    0.03 M, max t:   +9.39, max tau: 5.78e-02, (5/tau)^2: 7.48e+03. For the moment, maybe constant time.
+meas:    0.03 M, max t:   +9.52, max tau: 5.81e-02, (5/tau)^2: 7.42e+03. For the moment, maybe constant time.
+meas:    0.03 M, max t:   +9.56, max tau: 5.78e-02, (5/tau)^2: 7.47e+03. For the moment, maybe constant time.
+meas:    0.03 M, max t:   +9.58, max tau: 5.74e-02, (5/tau)^2: 7.58e+03. For the moment, maybe constant time.
+meas:    0.03 M, max t:   +9.33, max tau: 5.54e-02, (5/tau)^2: 8.13e+03. For the moment, maybe constant time.
+meas:    0.03 M, max t:   +9.54, max tau: 5.62e-02, (5/tau)^2: 7.91e+03. For the moment, maybe constant time.
+meas:    0.03 M, max t:   +9.43, max tau: 5.51e-02, (5/tau)^2: 8.24e+03. For the moment, maybe constant time.
+meas:    0.03 M, max t:   +9.56, max tau: 5.54e-02, (5/tau)^2: 8.15e+03. For the moment, maybe constant time.
+meas:    0.03 M, max t:   +9.76, max tau: 5.61e-02, (5/tau)^2: 7.95e+03. For the moment, maybe constant time.
+meas:    0.03 M, max t:  +10.08, max tau: 5.74e-02, (5/tau)^2: 7.58e+03. Probably not constant time.
+Completed batches=64; generated classes=16068/15932; uncropped analyzed classes=15451/15356.
+Rejected-tag timing distinguisher reported; reproduce and investigate.
+
+Exit: 3

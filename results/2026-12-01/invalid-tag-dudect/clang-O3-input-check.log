@@ -1,0 +1,5 @@
+$ /tmp/invalid-tag-preflight-jrsj31fd/clang-O3-checker
+Started UTC: 2026-12-02T01:54:25.839071+00:00
+PASS: all four comparisons, 4000 actual prepared samples, exact mutation/public matching, identical rejection, cleared output, callback/sink.
+
+Exit: 0

@@ -1,0 +1,26 @@
+$ valgrind --tool=memcheck --track-origins=yes --error-exitcode=99 build/gcc-16.2.0/x86_64-pc-linux-gnu/O1/controls-test leaky
+Started UTC: 2026-12-02T00:26:43.161317+00:00
+==282== Memcheck, a memory error detector
+==282== Copyright (C) 2002-2024, and GNU GPL'd, by Julian Seward et al.
+==282== Using Valgrind-3.26.0 and LibVEX; rerun with -h for copyright info
+==282== Command: build/gcc-16.2.0/x86_64-pc-linux-gnu/O1/controls-test leaky
+==282== 
+==282== Conditional jump or move depends on uninitialised value(s)
+==282==    at 0x401511: workload (targets.c:9)
+==282==    by 0x401511: control_leaky (targets.c:21)
+==282==    by 0x40145E: main (correctness_memcheck.cpp:46)
+==282==  Uninitialised value was created by a client request
+==282==    at 0x401444: main (correctness_memcheck.cpp:45)
+==282== 
+Annotated target calls completed for both selector bits; inspect Memcheck reports.
+==282== 
+==282== HEAP SUMMARY:
+==282==     in use at exit: 0 bytes in 0 blocks
+==282==   total heap usage: 2 allocs, 2 frees, 77,824 bytes allocated
+==282== 
+==282== All heap blocks were freed -- no leaks are possible
+==282== 
+==282== For lists of detected and suppressed errors, rerun with: -s
+==282== ERROR SUMMARY: 3 errors from 1 contexts (suppressed: 0 from 0)
+
+Exit: 99

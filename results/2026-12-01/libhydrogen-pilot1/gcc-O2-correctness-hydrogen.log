@@ -1,0 +1,5 @@
+$ build/gcc-16.2.0/x86_64-pc-linux-gnu/O2/correctness-hydrogen
+Started UTC: 2026-12-02T00:26:29.148904+00:00
+Libhydrogen encryption/decryption succeeded.
+
+Exit: 0

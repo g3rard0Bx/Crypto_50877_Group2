@@ -1,0 +1,8 @@
+$ valgrind --tool=memcheck --track-origins=yes --num-callers=20 --error-exitcode=99 --leak-check=full --show-leak-kinds=all --xml=yes --xml-file=/home/jack/Projects/Crypto_50877_Group2/logs/memcheck-matrix-20261201/gcc-O0-monocypher-correctness.xml build/gcc-16.2.0/x86_64-pc-linux-gnu/O0/correctness-monocypher
+Started UTC: 2026-12-02T01:34:11.520658+00:00
+PASS: encryption/decryption round trip and plaintext equality
+PASS: modified ciphertext rejected
+PASS: modified authentication tag rejected
+PASS: wrong key rejected
+
+Exit: 0
