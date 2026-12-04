@@ -19,14 +19,14 @@ for OPTIMIZATION in "${OPTIMIZATION_LEVELS[@]}"; do
     rm -f hydrogen.o
 
     #compile object file
-    g++-16 "$OPTIMIZATION" -g -I. -c hydrogen.c -o hydrogen.o
-    g++-16 -std=c++17 "$OPTIMIZATION" -I . cryptoLibhydrogen.cpp hydrogen.o -lm -o "valgrind_lib_encrypt_gcc_${OPTIMIZATION}"
+    g++-14 "$OPTIMIZATION" -g -I. -c third_party/libhydrogen/ third_party/libhydrogen/hydrogen.c -o hydrogen.o
+    g++-14 -std=c++17 "$OPTIMIZATION" -I . cryptoLibhydrogen.cpp hydrogen.o -lm -o "valgrind_lib_encrypt_gcc_${OPTIMIZATION}"
     valgrind --tool=memcheck --track-origins=yes --error-exitcode=1 "./valgrind_lib_encrypt_gcc_${OPTIMIZATION}" 2>&1 | tee "${DIR_RESULT_GPP}/valgrind_g++_${OPTIMIZATION}.txt"
 
 
     # clang portion:
-    clang-21 -std=c11 "$OPTIMIZATION" -g -I. -c hydrogen.c -o hydrogen.o
-    clang++-21 -std=c++17 "$OPTIMIZATION" -g -I. cryptoLibhydrogen.cpp hydrogen.o -lm -o "valgrind_lib_enc_clang_${OPTIMIZATION}"
+    clang-19 -std=c11 "$OPTIMIZATION" -g -I. -c third_party/libhydrogen/ third_party/libhydrogen/hydrogen.c -o hydrogen.o
+    clang++-19 -std=c++17 "$OPTIMIZATION" -g -I. cryptoLibhydrogen.cpp hydrogen.o -lm -o "valgrind_lib_enc_clang_${OPTIMIZATION}"
     valgrind --tool=memcheck --track-origins=yes --error-exitcode=1 "./valgrind_lib_enc_clang_${OPTIMIZATION}" 2>&1 | tee "${DIR_RESULT_CLANG}/valgrind_clang_${OPTIMIZATION}.txt"
 
 
@@ -46,5 +46,5 @@ done
 # clang++-21 -std=c++17 -O2 -g -I. cryptoLibhydrogen.cpp hydrogen.o -lm -o valgrind_lib_enc_clang
 # valgrind --tool=memcheck --track-origins=yes --error-exitcode=1 ./valgrind_lib_enc_clang 2>&1 | tee valgrind_clang_O2.txt
 
-# chmod +x libhydrogen_bash.sh
-# ./libhydrogen_bash.sh
+# chmod +x libhydro_raspPi.sh
+# ./libhydro_raspPi.sh

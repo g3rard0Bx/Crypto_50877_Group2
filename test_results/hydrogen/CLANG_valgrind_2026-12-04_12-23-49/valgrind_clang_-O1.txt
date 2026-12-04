@@ -1,0 +1,22 @@
+==646745== Memcheck, a memory error detector
+==646745== Copyright (C) 2002-2024, and GNU GPL'd, by Julian Seward et al.
+==646745== Using Valgrind-3.26.0 and LibVEX; rerun with -h for copyright info
+==646745== Command: ./valgrind_lib_enc_clang_-O1
+==646745== 
+==646745== Conditional jump or move depends on uninitialised value(s)
+==646745==    at 0x4006307: hydro_secretbox_decrypt (secretbox.h:231)
+==646745==    by 0x4001464: valgrind_phase(unsigned char*) (cryptoLibhydrogen.cpp:71)
+==646745==    by 0x40015D0: main (cryptoLibhydrogen.cpp:111)
+==646745==  Uninitialised value was created by a client request
+==646745==    at 0x400143A: valgrind_phase(unsigned char*) (cryptoLibhydrogen.cpp:68)
+==646745==    by 0x40015D0: main (cryptoLibhydrogen.cpp:111)
+==646745== 
+==646745== 
+==646745== HEAP SUMMARY:
+==646745==     in use at exit: 0 bytes in 0 blocks
+==646745==   total heap usage: 1 allocs, 1 frees, 73,728 bytes allocated
+==646745== 
+==646745== All heap blocks were freed -- no leaks are possible
+==646745== 
+==646745== For lists of detected and suppressed errors, rerun with: -s
+==646745== ERROR SUMMARY: 1 errors from 1 contexts (suppressed: 0 from 0)

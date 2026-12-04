@@ -15,6 +15,11 @@
 #include "third_party/monocypher/monocypher.h"
 #include <assert.h>
 
+// #include "third_party/monocypher/monocypher.h"
+// #define DUDECT_IMPLEMENTATION
+// #include "third_party/dudect/dudect.h"
+
+
 #define CONTEXT "Example"
 #define MESSAGE "test"
 #define MESSAGE_LEN (sizeof(MESSAGE))
@@ -93,5 +98,5 @@ int main(){
     valgrind_impl();
     
 
-    return;
+    return 0;
 }

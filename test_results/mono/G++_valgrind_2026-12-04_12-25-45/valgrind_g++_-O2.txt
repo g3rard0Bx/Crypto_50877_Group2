@@ -1,0 +1,23 @@
+==647518== Memcheck, a memory error detector
+==647518== Copyright (C) 2002-2024, and GNU GPL'd, by Julian Seward et al.
+==647518== Using Valgrind-3.26.0 and LibVEX; rerun with -h for copyright info
+==647518== Command: ./valgrind_mono_gcc_-O2
+==647518== 
+==647518== Conditional jump or move depends on uninitialised value(s)
+==647518==    at 0x400BD15: crypto_aead_read (monocypher.c:2953)
+==647518==    by 0x400BF4C: crypto_aead_unlock (monocypher.c:2980)
+==647518==    by 0x40015DB: valgrind_impl() (in /mnt/c/Users/herna/OneDrive/Desktop/Cryptography Code Quiz/Crypto_50877_Group2/valgrind_mono_gcc_-O2)
+==647518==    by 0x400112C: main (in /mnt/c/Users/herna/OneDrive/Desktop/Cryptography Code Quiz/Crypto_50877_Group2/valgrind_mono_gcc_-O2)
+==647518==  Uninitialised value was created by a client request
+==647518==    at 0x40015A8: valgrind_impl() (in /mnt/c/Users/herna/OneDrive/Desktop/Cryptography Code Quiz/Crypto_50877_Group2/valgrind_mono_gcc_-O2)
+==647518==    by 0x400112C: main (in /mnt/c/Users/herna/OneDrive/Desktop/Cryptography Code Quiz/Crypto_50877_Group2/valgrind_mono_gcc_-O2)
+==647518== 
+==647518== 
+==647518== HEAP SUMMARY:
+==647518==     in use at exit: 0 bytes in 0 blocks
+==647518==   total heap usage: 1 allocs, 1 frees, 73,728 bytes allocated
+==647518== 
+==647518== All heap blocks were freed -- no leaks are possible
+==647518== 
+==647518== For lists of detected and suppressed errors, rerun with: -s
+==647518== ERROR SUMMARY: 1 errors from 1 contexts (suppressed: 0 from 0)
