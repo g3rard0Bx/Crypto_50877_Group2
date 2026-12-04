@@ -50,6 +50,39 @@ rejection, and control results. `make memcheck` expects zero errors for ordinary
 correctness checks. `make controls-memcheck` expects the positive controls to
 report taint (exit 99) and fixed-work to report no errors.
 
+## Build and test on Apple Silicon Macs
+
+Two Libhydrogen correctness checks run directly on macOS. From the repository
+root, use the Apple Clang compiler from the Xcode Command Line Tools.
+
+```bash
+bin_dir=$(make -s paths CC=/usr/bin/clang CXX=/usr/bin/clang++ OPT=O2)
+make -j2 CC=/usr/bin/clang CXX=/usr/bin/clang++ OPT=O2 \
+  "$bin_dir/correctness-hydrogen" "$bin_dir/correctness-hydrogen-iv" &&
+  "$bin_dir/correctness-hydrogen" &&
+  "$bin_dir/correctness-hydrogen-iv"
+```
+
+For the full build, use Docker with Colima. The `linux/amd64` container provides
+Linux and the x86 instruction used by the current dudect timer.
+
+```bash
+colima start
+docker run --rm --platform linux/amd64 -v "$PWD:/src" -w /src ubuntu:24.04 \
+  bash -lc 'apt-get update &&
+    apt-get install -y build-essential valgrind &&
+    make -j2 OPT=O2 &&
+    make test memcheck controls-memcheck OPT=O2 &&
+    make smoke OPT=O2'
+```
+
+Verified on an M5 Mac. Ordinary correctness checks should pass under Memcheck
+with zero errors. The deliberately leaky controls should report errors, and
+the fixed-work control should stay clean. Each timing smoke check runs one
+discarded warm-up batch, so zero analyzed samples are expected. The container
+runs x86-64 binaries and serves as a setup check. Native ARM64 timing requires
+a compatible timer and separate validation.
+
 ## Individual harnesses
 
 With the compiler variables above set:
