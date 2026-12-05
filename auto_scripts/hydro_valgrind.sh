@@ -9,8 +9,8 @@ set -o pipefail
 OPTIMIZATION_LEVELS=(-O0 -O1 -O2 -O3)
 
 TIMESTAMP=$(date +"%Y-%m-%d_%H-%M-%S")
-DIR_RESULT_GPP="test_results/hydrogen/G++_valgrind_${TIMESTAMP}"
-DIR_RESULT_CLANG="test_results/hydrogen/CLANG_valgrind_${TIMESTAMP}"
+DIR_RESULT_GPP="test_results_updated/hydrogen/G++_valgrind_${TIMESTAMP}"
+DIR_RESULT_CLANG="test_results_updated/hydrogen/CLANG_valgrind_${TIMESTAMP}"
 
 mkdir -p ./test_results
 mkdir -p "$DIR_RESULT_GPP"

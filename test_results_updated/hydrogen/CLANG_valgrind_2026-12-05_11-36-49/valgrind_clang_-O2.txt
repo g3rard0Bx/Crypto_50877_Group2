@@ -1,0 +1,46 @@
+==40793== Memcheck, a memory error detector
+==40793== Copyright (C) 2002-2024, and GNU GPL'd, by Julian Seward et al.
+==40793== Using Valgrind-3.26.0 and LibVEX; rerun with -h for copyright info
+==40793== Command: ./valgrind_lib_enc_clang_-O2
+==40793== 
+==40793== Conditional jump or move depends on uninitialised value(s)
+==40793==    at 0x4006C28: hydro_secretbox_decrypt (secretbox.h:231)
+==40793==    by 0x4001464: valgrind_phase(unsigned char*) (cryptoLibhydrogen.cpp:71)
+==40793==    by 0x40015D0: main (cryptoLibhydrogen.cpp:111)
+==40793==  Uninitialised value was created by a client request
+==40793==    at 0x400143A: valgrind_phase(unsigned char*) (cryptoLibhydrogen.cpp:68)
+==40793==    by 0x40015D0: main (cryptoLibhydrogen.cpp:111)
+==40793== 
+==40793== Conditional jump or move depends on uninitialised value(s)
+==40793==    at 0x4006C2E: hydro_secretbox_decrypt (secretbox.h:231)
+==40793==    by 0x4001464: valgrind_phase(unsigned char*) (cryptoLibhydrogen.cpp:71)
+==40793==    by 0x40015D0: main (cryptoLibhydrogen.cpp:111)
+==40793==  Uninitialised value was created by a client request
+==40793==    at 0x400143A: valgrind_phase(unsigned char*) (cryptoLibhydrogen.cpp:68)
+==40793==    by 0x40015D0: main (cryptoLibhydrogen.cpp:111)
+==40793== 
+==40793== Conditional jump or move depends on uninitialised value(s)
+==40793==    at 0x4006C34: hydro_secretbox_decrypt (secretbox.h:231)
+==40793==    by 0x4001464: valgrind_phase(unsigned char*) (cryptoLibhydrogen.cpp:71)
+==40793==    by 0x40015D0: main (cryptoLibhydrogen.cpp:111)
+==40793==  Uninitialised value was created by a client request
+==40793==    at 0x400143A: valgrind_phase(unsigned char*) (cryptoLibhydrogen.cpp:68)
+==40793==    by 0x40015D0: main (cryptoLibhydrogen.cpp:111)
+==40793== 
+==40793== Conditional jump or move depends on uninitialised value(s)
+==40793==    at 0x4006C3C: hydro_secretbox_decrypt (secretbox.h:231)
+==40793==    by 0x4001464: valgrind_phase(unsigned char*) (cryptoLibhydrogen.cpp:71)
+==40793==    by 0x40015D0: main (cryptoLibhydrogen.cpp:111)
+==40793==  Uninitialised value was created by a client request
+==40793==    at 0x400143A: valgrind_phase(unsigned char*) (cryptoLibhydrogen.cpp:68)
+==40793==    by 0x40015D0: main (cryptoLibhydrogen.cpp:111)
+==40793== 
+==40793== 
+==40793== HEAP SUMMARY:
+==40793==     in use at exit: 0 bytes in 0 blocks
+==40793==   total heap usage: 1 allocs, 1 frees, 73,728 bytes allocated
+==40793== 
+==40793== All heap blocks were freed -- no leaks are possible
+==40793== 
+==40793== For lists of detected and suppressed errors, rerun with: -s
+==40793== ERROR SUMMARY: 4 errors from 4 contexts (suppressed: 0 from 0)

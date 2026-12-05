@@ -1,0 +1,22 @@
+==41016== Memcheck, a memory error detector
+==41016== Copyright (C) 2002-2024, and GNU GPL'd, by Julian Seward et al.
+==41016== Using Valgrind-3.26.0 and LibVEX; rerun with -h for copyright info
+==41016== Command: ./valgrind_lib_encrypt_gcc_-O3
+==41016== 
+==41016== Conditional jump or move depends on uninitialised value(s)
+==41016==    at 0x4009D22: hydro_secretbox_decrypt (secretbox.h:231)
+==41016==    by 0x400169E: valgrind_phase(unsigned char*) (in /mnt/c/Users/herna/OneDrive/Desktop/Cryptography Code Quiz/Crypto_50877_Group2/valgrind_lib_encrypt_gcc_-O3)
+==41016==    by 0x4001270: main (in /mnt/c/Users/herna/OneDrive/Desktop/Cryptography Code Quiz/Crypto_50877_Group2/valgrind_lib_encrypt_gcc_-O3)
+==41016==  Uninitialised value was created by a client request
+==41016==    at 0x4001671: valgrind_phase(unsigned char*) (in /mnt/c/Users/herna/OneDrive/Desktop/Cryptography Code Quiz/Crypto_50877_Group2/valgrind_lib_encrypt_gcc_-O3)
+==41016==    by 0x4001270: main (in /mnt/c/Users/herna/OneDrive/Desktop/Cryptography Code Quiz/Crypto_50877_Group2/valgrind_lib_encrypt_gcc_-O3)
+==41016== 
+==41016== 
+==41016== HEAP SUMMARY:
+==41016==     in use at exit: 0 bytes in 0 blocks
+==41016==   total heap usage: 1 allocs, 1 frees, 73,728 bytes allocated
+==41016== 
+==41016== All heap blocks were freed -- no leaks are possible
+==41016== 
+==41016== For lists of detected and suppressed errors, rerun with: -s
+==41016== ERROR SUMMARY: 1 errors from 1 contexts (suppressed: 0 from 0)
