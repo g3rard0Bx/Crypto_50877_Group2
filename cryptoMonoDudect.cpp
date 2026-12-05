@@ -13,7 +13,8 @@
 #define TEXT_SIZE       12  
 #define MAC_SIZE        16
 
-
+// input size is just secret key and nonce
+#define CHUNK_SIZE      (SECRET_KEY_SIZE + NONCE_SIZE)
 
 static const uint8_t plain_text [TEXT_SIZE] = "Lorem ipsum";
 
@@ -86,7 +87,7 @@ void prepare_inputs(dudect_config_t *c, uint8_t *input_data, uint8_t *classes) {
 int run_test(void) {
 
   dudect_config_t config = {
-      // .chunk_size = SECRET_LEN_BYTES,
+      .chunk_size = CHUNK_SIZE,
       .number_measurements = 500,
   };
 
