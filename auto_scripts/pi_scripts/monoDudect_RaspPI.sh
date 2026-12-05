@@ -5,8 +5,8 @@ set -o pipefail
 OPTIMIZATION_LEVELS=(-O0 -O1 -O2 -O3)
 
 TIMESTAMP=$(date +"%Y-%m-%d_%H-%M-%S")
-DIR_RESULT_GPP="test_results/mono_PI/G++_${TIMESTAMP}"
-DIR_RESULT_CLANG="test_results/mono_PI/CLANG_${TIMESTAMP}"
+DIR_RESULT_GPP="test_results/mono_PI/dudect_G++_${TIMESTAMP}"
+DIR_RESULT_CLANG="test_results/mono_PI/dudect_CLANG_${TIMESTAMP}"
 
 mkdir -p ./test_results
 mkdir -p "$DIR_RESULT_GPP"
@@ -33,7 +33,3 @@ for OPTIMIZATION in "${OPTIMIZATION_LEVELS[@]}"; do
     rm -f "dudect_mono_clang_${OPTIMIZATION}"
 
 done
-
-    
-
-

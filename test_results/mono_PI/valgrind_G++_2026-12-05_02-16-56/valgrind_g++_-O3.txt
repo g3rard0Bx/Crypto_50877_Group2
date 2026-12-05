@@ -1,0 +1,23 @@
+==2929== Memcheck, a memory error detector
+==2929== Copyright (C) 2002-2024, and GNU GPL'd, by Julian Seward et al.
+==2929== Using Valgrind-3.24.0 and LibVEX; rerun with -h for copyright info
+==2929== Command: ./valgrind_mono_gcc_-O3
+==2929== 
+==2929== Conditional jump or move depends on uninitialised value(s)
+==2929==    at 0x11409C: crypto_aead_read (monocypher.c:2953)
+==2929==    by 0x1142B3: crypto_aead_unlock (monocypher.c:2980)
+==2929==    by 0x108C2F: valgrind_impl() (cryptoMonocypher.cpp:72)
+==2929==    by 0x10880B: main (cryptoMonocypher.cpp:97)
+==2929==  Uninitialised value was created by a client request
+==2929==    at 0x108BFC: valgrind_impl() (cryptoMonocypher.cpp:69)
+==2929==    by 0x10880B: main (cryptoMonocypher.cpp:97)
+==2929== 
+==2929== 
+==2929== HEAP SUMMARY:
+==2929==     in use at exit: 0 bytes in 0 blocks
+==2929==   total heap usage: 1 allocs, 1 frees, 73,728 bytes allocated
+==2929== 
+==2929== All heap blocks were freed -- no leaks are possible
+==2929== 
+==2929== For lists of detected and suppressed errors, rerun with: -s
+==2929== ERROR SUMMARY: 1 errors from 1 contexts (suppressed: 0 from 0)

@@ -1,0 +1,23 @@
+==8082== Memcheck, a memory error detector
+==8082== Copyright (C) 2002-2024, and GNU GPL'd, by Julian Seward et al.
+==8082== Using Valgrind-3.24.0 and LibVEX; rerun with -h for copyright info
+==8082== Command: ./valgrind_mono_gcc_-O0
+==8082== 
+==8082== Conditional jump or move depends on uninitialised value(s)
+==8082==    at 0x11AD98: crypto_aead_read (monocypher.c:2953)
+==8082==    by 0x11AF07: crypto_aead_unlock (monocypher.c:2980)
+==8082==    by 0x108D47: valgrind_impl() (cryptoMonocypher.cpp:72)
+==8082==    by 0x108EBF: main (cryptoMonocypher.cpp:97)
+==8082==  Uninitialised value was created by a client request
+==8082==    at 0x108D14: valgrind_impl() (cryptoMonocypher.cpp:69)
+==8082==    by 0x108EBF: main (cryptoMonocypher.cpp:97)
+==8082== 
+==8082== 
+==8082== HEAP SUMMARY:
+==8082==     in use at exit: 0 bytes in 0 blocks
+==8082==   total heap usage: 1 allocs, 1 frees, 73,728 bytes allocated
+==8082== 
+==8082== All heap blocks were freed -- no leaks are possible
+==8082== 
+==8082== For lists of detected and suppressed errors, rerun with: -s
+==8082== ERROR SUMMARY: 1 errors from 1 contexts (suppressed: 0 from 0)
