@@ -1,0 +1,23 @@
+==5856== Memcheck, a memory error detector
+==5856== Copyright (C) 2002-2024, and GNU GPL'd, by Julian Seward et al.
+==5856== Using Valgrind-3.24.0 and LibVEX; rerun with -h for copyright info
+==5856== Command: ./valgrind_mono_gcc_-O0
+==5856== 
+==5856== Conditional jump or move depends on uninitialised value(s)
+==5856==    at 0x11AD98: crypto_aead_read (monocypher.c:2953)
+==5856==    by 0x11AF07: crypto_aead_unlock (monocypher.c:2980)
+==5856==    by 0x108D47: valgrind_impl() (cryptoMonocypher.cpp:72)
+==5856==    by 0x108EBF: main (cryptoMonocypher.cpp:97)
+==5856==  Uninitialised value was created by a client request
+==5856==    at 0x108D14: valgrind_impl() (cryptoMonocypher.cpp:69)
+==5856==    by 0x108EBF: main (cryptoMonocypher.cpp:97)
+==5856== 
+==5856== 
+==5856== HEAP SUMMARY:
+==5856==     in use at exit: 0 bytes in 0 blocks
+==5856==   total heap usage: 1 allocs, 1 frees, 73,728 bytes allocated
+==5856== 
+==5856== All heap blocks were freed -- no leaks are possible
+==5856== 
+==5856== For lists of detected and suppressed errors, rerun with: -s
+==5856== ERROR SUMMARY: 1 errors from 1 contexts (suppressed: 0 from 0)
