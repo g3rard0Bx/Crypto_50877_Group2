@@ -36,8 +36,9 @@ uint8_t do_one_computation(uint8_t *data) {
   // arc4random_buf(nonce, 24);
 
   // using randombytes function to work across different systems 
-  randombytes(key, 32);
-  randombytes(nonce, 24);
+  // user randombytes and other random gen functions to inspect results
+  // getrandom(key, 32,0);
+  // getrandom(nonce, 24,0);
   
   // encryption:
   crypto_aead_lock(cipher_text, mac,
@@ -57,7 +58,7 @@ uint8_t do_one_computation(uint8_t *data) {
 void prepare_inputs(dudect_config_t *c, uint8_t *input_data, uint8_t *classes) {
     // c->chunk_size = TEXT_SIZE;
 
-    randombytes(input_data, c->number_measurements * c->chunk_size);
+    getrandom(input_data, c->number_measurements * c->chunk_size, 0);
 
     // // monocypher RNG impl:
     // getrandom(input_data, c->number_measurements * c->chunk_size, 0);
