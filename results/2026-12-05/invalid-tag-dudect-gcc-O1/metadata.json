@@ -1,0 +1,185 @@
+{
+  "created_utc": "2026-12-05T22:52:10.754783+00:00",
+  "base_commit": "af92b117abbd91d14f2b75032a03c4f33c440795",
+  "initial_status": "",
+  "source_state": "Committed harness/Makefile (b301517) at clean HEAD; measured sources hash-identical to 2026-12-01 invalid-tag-dudect source-sha256.json",
+  "gap_fill": "Adds missing GCC -O1 cell to 2026-12-01 invalid-tag-dudect; same protocol, separate seed/session; not pooled into that predeclared experiment",
+  "prior_runner_sha256": "76312cb8173ab5415d9e5fba2ac209cbec5f585ec6641a7e11a2a9378af125dc",
+  "runner_sha256": "28a86417ce7c1a7194a7bef9c0a2beafb745ad6e155c9dfd294d597294c342ba",
+  "environment": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+  "cpu": 0,
+  "configurations": {
+    "gcc-O1": {
+      "bindir": "build/gcc-16.2.0/x86_64-pc-linux-gnu/O1",
+      "flags": "/home/jack/opt/gcc-16.2.0/bin/gcc\n/home/jack/opt/gcc-16.2.0/bin/g++\n-Ithird_party/libhydrogen -Ithird_party/monocypher -Ithird_party/dudect -Icontrols -Isupport\n-g -Wall -Wextra\n-g -Wall -Wextra\nO1\n\n\n",
+      "binaries": {
+        "timing-hydrogen-invalid-tag": {
+          "path": "build/gcc-16.2.0/x86_64-pc-linux-gnu/O1/timing-hydrogen-invalid-tag",
+          "sha256": "3f066cb5cfdb8c6ab42c28bef3ac02e1ac4e62da4071225238d9ef808ef38e37"
+        },
+        "controls-timing": {
+          "path": "build/gcc-16.2.0/x86_64-pc-linux-gnu/O1/controls-timing",
+          "sha256": "4b4e67587a8c3253c5622785ef64404db81b2f9378c78828d4082676bb54e491"
+        }
+      },
+      "library_object": {
+        "path": "build/gcc-16.2.0/x86_64-pc-linux-gnu/O1/third_party/libhydrogen/hydrogen.o",
+        "sha256": "81640ff404a4eb92555325abe5c421da95d23225f5722b15b4dc2f53964583b5"
+      }
+    }
+  },
+  "compilers": {
+    "gcc": {
+      "cc": "/home/jack/opt/gcc-16.2.0/bin/gcc",
+      "cxx": "/home/jack/opt/gcc-16.2.0/bin/g++",
+      "cc_version": "gcc (GCC) 16.2.0\nCopyright (C) 2026 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.\n\n",
+      "cxx_version": "g++ (GCC) 16.2.0\nCopyright (C) 2026 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.\n\n"
+    }
+  },
+  "seed": 2026120501,
+  "schedule": [
+    [
+      "gcc",
+      "O1",
+      2,
+      1
+    ],
+    [
+      "gcc",
+      "O1",
+      2,
+      2
+    ],
+    [
+      "gcc",
+      "O1",
+      1,
+      4
+    ],
+    [
+      "gcc",
+      "O1",
+      0,
+      5
+    ],
+    [
+      "gcc",
+      "O1",
+      0,
+      4
+    ],
+    [
+      "gcc",
+      "O1",
+      3,
+      4
+    ],
+    [
+      "gcc",
+      "O1",
+      1,
+      3
+    ],
+    [
+      "gcc",
+      "O1",
+      1,
+      2
+    ],
+    [
+      "gcc",
+      "O1",
+      3,
+      3
+    ],
+    [
+      "gcc",
+      "O1",
+      0,
+      1
+    ],
+    [
+      "gcc",
+      "O1",
+      2,
+      4
+    ],
+    [
+      "gcc",
+      "O1",
+      3,
+      5
+    ],
+    [
+      "gcc",
+      "O1",
+      0,
+      2
+    ],
+    [
+      "gcc",
+      "O1",
+      2,
+      3
+    ],
+    [
+      "gcc",
+      "O1",
+      1,
+      5
+    ],
+    [
+      "gcc",
+      "O1",
+      0,
+      3
+    ],
+    [
+      "gcc",
+      "O1",
+      2,
+      5
+    ],
+    [
+      "gcc",
+      "O1",
+      3,
+      1
+    ],
+    [
+      "gcc",
+      "O1",
+      3,
+      2
+    ],
+    [
+      "gcc",
+      "O1",
+      1,
+      1
+    ]
+  ],
+  "operation": "hydro_secretbox_decrypt; rejected MACs only",
+  "class0": "Flip bit 0 of MAC byte 0 (32-bit word 0)",
+  "class1": "Flip bit 0 of first byte of chosen word 0/1/2/3",
+  "negative_control": "word 0 in both classes: identical ciphertext bytes",
+  "primary_comparison": "word 0 vs word 3; word 1/2 pairs are additional comparisons",
+  "key": "fixed 32 zero bytes",
+  "plaintext": "test plus NUL: five bytes",
+  "context": "Example plus NUL",
+  "message_id": 0,
+  "ciphertext_policy": "one valid ciphertext generated once per process; same SIV/payload in both classes; IV RNG outside timing; natural IV differs between processes",
+  "expected_authentication_status": "-1 in both classes; any other status invalidates the run",
+  "measurement_includes": "full public decrypt, status retention, five-byte cleared-output checksum/sink",
+  "batch_size": 500,
+  "max_batches": 2000,
+  "generated_budget": 1000000,
+  "full_budget_uncropped_analyzed": 977511,
+  "repetitions_per_comparison": 5,
+  "threshold_absolute_t": 10,
+  "minimum_count_gating": "unchanged bundled dudect",
+  "timeout_seconds": 180,
+  "stopping": "first finding or budget; no replacement trials/parameter changes",
+  "positive_control": "One fresh synthetic leaky trial/configuration; prior repeated method gates preserved separately",
+  "flags": "-g -Wall -Wextra -O<level>; C library/C++ harness; no LTO"
+}

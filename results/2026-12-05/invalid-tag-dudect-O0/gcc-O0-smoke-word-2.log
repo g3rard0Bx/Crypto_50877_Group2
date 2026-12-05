@@ -1,0 +1,8 @@
+$ build/gcc-16.2.0/x86_64-pc-linux-gnu/O0/timing-hydrogen-invalid-tag 2 2
+Started UTC: 2026-12-05T23:01:02.868765+00:00
+Libhydrogen invalid tags: word 0 vs word 2; both reject; fixed zero key; plaintext_bytes=5; max_batches=2; samples_per_batch=500.
+meas:    0.00 M, not enough measurements (9511 still to go).
+Completed batches=2; generated classes=510/490; uncropped analyzed classes=249/240.
+Budget exhausted without a finding; not proof of constant time.
+
+Exit: 0

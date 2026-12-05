@@ -1,0 +1,7 @@
+$ make CC=/home/jack/opt/gcc-16.2.0/bin/gcc CXX=/home/jack/opt/gcc-16.2.0/bin/g++ OPT=O1 CFLAGS=-g -Wall -Wextra CXXFLAGS=-g -Wall -Wextra LDFLAGS= LDLIBS= -j2 build/gcc-16.2.0/x86_64-pc-linux-gnu/O1/timing-hydrogen-invalid-tag build/gcc-16.2.0/x86_64-pc-linux-gnu/O1/controls-timing
+Started UTC: 2026-12-05T22:52:10.810198+00:00
+/home/jack/opt/gcc-16.2.0/bin/g++ -g -Wall -Wextra -O1  build/gcc-16.2.0/x86_64-pc-linux-gnu/O1/controls/timing.o build/gcc-16.2.0/x86_64-pc-linux-gnu/O1/controls/targets.o  -lm -o build/gcc-16.2.0/x86_64-pc-linux-gnu/O1/controls-timing
+/home/jack/opt/gcc-16.2.0/bin/g++ -Ithird_party/libhydrogen -Ithird_party/monocypher -Ithird_party/dudect -Icontrols -Isupport -g -Wall -Wextra -O1 -MMD -MP -c harnesses/timing/libhydrogen_invalid_tag.cpp -o build/gcc-16.2.0/x86_64-pc-linux-gnu/O1/harnesses/timing/libhydrogen_invalid_tag.o
+/home/jack/opt/gcc-16.2.0/bin/g++ -g -Wall -Wextra -O1  build/gcc-16.2.0/x86_64-pc-linux-gnu/O1/harnesses/timing/libhydrogen_invalid_tag.o build/gcc-16.2.0/x86_64-pc-linux-gnu/O1/third_party/libhydrogen/hydrogen.o  -lm -o build/gcc-16.2.0/x86_64-pc-linux-gnu/O1/timing-hydrogen-invalid-tag
+
+Exit: 0

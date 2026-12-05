@@ -1,0 +1,14 @@
+[
+  {
+    "configuration": "gcc-O0",
+    "exit": 3,
+    "seconds": 0.01750843500008159,
+    "started_utc": "2026-12-05T23:01:05.299823+00:00"
+  },
+  {
+    "configuration": "clang-O0",
+    "exit": 3,
+    "seconds": 0.015353760999914812,
+    "started_utc": "2026-12-05T23:01:05.317358+00:00"
+  }
+]

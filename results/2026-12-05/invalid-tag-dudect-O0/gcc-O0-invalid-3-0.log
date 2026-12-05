@@ -1,0 +1,5 @@
+$ build/gcc-16.2.0/x86_64-pc-linux-gnu/O0/timing-hydrogen-invalid-tag 3 0
+Started UTC: 2026-12-05T23:01:02.882310+00:00
+Usage: build/gcc-16.2.0/x86_64-pc-linux-gnu/O0/timing-hydrogen-invalid-tag [class-1 MAC word: 0..3] [batches: 1..100000]
+
+Exit: 2
