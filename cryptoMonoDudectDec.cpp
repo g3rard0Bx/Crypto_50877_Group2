@@ -70,7 +70,7 @@ uint8_t do_one_computation(uint8_t *data) {
   
   
   //not necessary but can also set to return value to 0
-  return memcmp(cipher_text, decrypted, TEXT_SIZE);
+  return memcmp(plain_text, decrypted, TEXT_SIZE);
 }
 
 
