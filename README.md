@@ -127,6 +127,22 @@ For timing validation, repeat each mode five times and save every output.
 Expect leaky findings (exit 3) and fixed-work budget completion (exit 0);
 investigate unexpected results. No finding does not prove constant time.
 
+## Summarize saved timing logs
+
+Use Python 3 to turn saved dudect logs into a Markdown table with one row per
+run. The script reads plain-text logs and ZIP archives directly.
+
+```bash
+python3 scripts/summarize_dudect.py run.log results.zip > timing-summary.md
+```
+
+For older logs without an experiment header, pass a label such as
+`--experiment "Monocypher encryption"`. The maximum absolute t-score comes
+from the complete measurement lines in the log. Exact generated and uncropped
+analyzed counts come from the run summary, when present. Dudect's rounded
+measurement count can describe a cropped subset. Logs that end during a run
+show their available measurements with the final outcome marked unavailable.
+
 ## Verification scripts
 
 Run these from the repository root. They require Bash, Make, Valgrind,and
